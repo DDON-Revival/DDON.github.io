@@ -7,7 +7,7 @@ blocks: [
 {t:'p', x:'Aqui estão todas as informações sobre a Temporada 3.1 e o Capítulo 1 [The Void]!'},
 
 {t:'h2', x:'Temporada 3.1'},
-{t:'img', src:'S3.1.png', alt:'Season 3.1'},
+{t:'img', src:'Season3.1.png', alt:'Season 3.1'},
 {t:'p', x:'A Temporada 3.1 adiciona 7 novas missões da história principal que vos levam à nova região de Feryana. Além disso, haverá novas World Quests, Personal Quests e Area Quests.'},
 
 {t:'h2', x:'A nova região: Feryana Wilderness'},
@@ -59,17 +59,17 @@ blocks: [
 {t:'h3', x:'Armas Relíquia'},
 {t:'p', x:'As armas Relíquia são novas armas lendárias forjadas a partir do eco do Black Knight. São as armas mais fortes da S3.1 e trazem uma nova era de armas!'},
 {t:'h3', x:'O menu de Relíquias'},
-{t:'img', src:'Relikt_Menue.png', alt:'Relic Menu'},
+{t:'img', src:'Relikt Menü.png', alt:'Relic Menu'},
 {t:'p', x:'É aqui que melhoram as vossas armas. Funciona como o Vocation Emblem: sobem o nível da arma e tornam-na mais forte com atributos. O melhor: podem ter quantas armas Relíquia quiserem e criar builds diferentes para cada estilo de jogo!'},
 
 {t:'h2', x:'O sistema Master Rank'},
-{t:'img', src:'Master_Rank.png', alt:'Master Rank'},
+{t:'img', src:'Master Rank.png', alt:'Master Rank'},
 {t:'p', x:'O sistema Master Rank é basicamente um sistema Paragon: a partir do Lv 95 podem mudar para o novo modo, tal como o modo PP, e terão MR.1 na etiqueta. Recebem Master XP de TODOS os inimigos e de todo o tipo de EXMs. Cada subida de nível dá um Master Point, que podem gastar no menu Master Perk – já explicamos!'},
 {t:'p', x:'O Master Rank máximo é 100; depois disso não sobe mais. O Master Rank é comum a toda a personagem: podem jogar com qualquer vocação e continuar a aumentar o progresso da personagem.'},
 {t:'note', x:'Pequeno spoiler: depois do Master Rank 100 não haverá nada de novo por agora, mas no futuro vamos introduzir um sistema de Prestígio. Voltarão a começar em MR.1, mas mantêm todos os perks já ganhos e recebem um ícone de Prestígio ao lado da etiqueta MR. A etiqueta MR também deixará de ser verde e terá outra cor, para que todos vejam o vosso Prestígio!'},
 
 {t:'h2', x:'O sistema Master Perk'},
-{t:'img', src:'Master_Perk.png', alt:'Master Perk'},
+{t:'img', src:'Master Perk.png', alt:'Master Perk'},
 {t:'p', x:'A partir de MR.2, o sistema Master Perk permite aumentar os atributos da personagem, como HP, ganho de XP, ganho de BO e mais. Assim a personagem cresce sempre e sentem realmente o quão fortes ficaram! Também podem repor todos os perks para mudar de build.'},
 
 {t:'h2', x:'BBM 3.0!'},

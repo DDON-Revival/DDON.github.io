@@ -144,7 +144,7 @@ function renderBlock(b, root){
         var ul=el('ul'); b.items.forEach(function(i){ ul.appendChild(el('li',null,esc(i))); }); root.appendChild(ul); break;
     case 'img':
         var f=el('figure'); var img=document.createElement('img');
-        img.loading='lazy'; img.alt=b.alt||''; img.src=IMG_DIR+b.src;
+        img.loading='lazy'; img.alt=b.alt||''; img.src=IMG_DIR+encodeURIComponent(b.src);
         img.addEventListener('error',function(){ f.classList.add('missing'); });
         f.appendChild(img); root.appendChild(f); break;
     case 'groups':

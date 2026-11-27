@@ -7,7 +7,7 @@ blocks: [
 {t:'p', x:'Oto wszystkie informacje o Sezonie 3.1 i Rozdziale 1 [The Void]!'},
 
 {t:'h2', x:'Sezon 3.1'},
-{t:'img', src:'S3.1.png', alt:'Season 3.1'},
+{t:'img', src:'Season3.1.png', alt:'Season 3.1'},
 {t:'p', x:'Sezon 3.1 dodaje 7 nowych zadań fabularnych, które zaprowadzą was do nowego regionu Feryana. Oprócz tego pojawią się nowe World Questy, Personal Questy i Area Questy.'},
 
 {t:'h2', x:'Nowy region: Feryana Wilderness'},
@@ -59,17 +59,17 @@ blocks: [
 {t:'h3', x:'Bronie reliktowe'},
 {t:'p', x:'Bronie reliktowe to nowe legendarne bronie wykute z echa Czarnego Rycerza. To najsilniejsze bronie w S3.1, które rozpoczną nową erę broni!'},
 {t:'h3', x:'Menu reliktów'},
-{t:'img', src:'Relikt_Menue.png', alt:'Relic Menu'},
+{t:'img', src:'Relikt Menü.png', alt:'Relic Menu'},
 {t:'p', x:'Tutaj ulepszacie swoje bronie. Działa to podobnie jak Vocation Emblem: zwiększacie poziom broni i wzmacniacie ją statystykami. Najlepsze jest to, że możecie mieć dowolnie wiele broni reliktowych i tworzyć różne buildy pod swój styl gry!'},
 
 {t:'h2', x:'System Master Rank'},
-{t:'img', src:'Master_Rank.png', alt:'Master Rank'},
+{t:'img', src:'Master Rank.png', alt:'Master Rank'},
 {t:'p', x:'System Master Rank to w zasadzie system Paragon: od Lv 95 możecie przełączyć się na nowy tryb, tak jak na tryb PP, i na etykiecie pojawi się MR.1. Master XP zdobywacie od WSZYSTKICH wrogów i ze wszystkich rodzajów EXM. Za każdy awans dostajecie Master Point do wydania w menu Master Perk – o tym za chwilę!'},
 {t:'p', x:'Maksymalny Master Rank to 100; potem już nie rośnie. Master Rank jest wspólny dla całej postaci: możecie grać dowolną profesją i nadal zwiększać postęp postaci.'},
 {t:'note', x:'Mały spoiler: po Master Rank 100 na razie nie będzie nic nowego, ale w przyszłości wprowadzimy system Prestiżu. Zaczniecie znów od MR.1, ale zachowacie wszystkie zdobyte perki i otrzymacie ikonę Prestiżu obok etykiety MR. Etykieta MR nie będzie też już zielona, tylko w innym kolorze, aby każdy widział wasz Prestiż!'},
 
 {t:'h2', x:'System Master Perk'},
-{t:'img', src:'Master_Perk.png', alt:'Master Perk'},
+{t:'img', src:'Master Perk.png', alt:'Master Perk'},
 {t:'p', x:'Od MR.2 system Master Perk pozwala zwiększać statystyki postaci, takie jak HP, zdobywane XP, zdobywane BO i inne. Dzięki temu postać stale się rozwija, a wy wyraźnie czujecie, jak bardzo urośliście w siłę! Wszystkie perki można też zresetować, aby zmienić build.'},
 
 {t:'h2', x:'BBM 3.0!'},

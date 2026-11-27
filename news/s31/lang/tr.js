@@ -7,7 +7,7 @@ blocks: [
 {t:'p', x:'Sezon 3.1 ve Bölüm 1 [The Void] hakkındaki tüm bilgiler burada!'},
 
 {t:'h2', x:'Sezon 3.1'},
-{t:'img', src:'S3.1.png', alt:'Season 3.1'},
+{t:'img', src:'Season3.1.png', alt:'Season 3.1'},
 {t:'p', x:'Sezon 3.1, sizi yeni Feryana bölgesine götüren 7 yeni ana hikâye görevi ekliyor. Bunun yanında yeni World Quest\'ler, Personal Quest\'ler ve Area Quest\'ler de gelecek.'},
 
 {t:'h2', x:'Yeni bölge: Feryana Wilderness'},
@@ -59,17 +59,17 @@ blocks: [
 {t:'h3', x:'Relic silahlar'},
 {t:'p', x:'Relic silahlar, Kara Şövalye\'nin yankısından dövülmüş yeni efsanevi silahlardır. S3.1\'in en güçlü silahlarıdır ve silahlarda yeni bir çağ başlatacaklar!'},
 {t:'h3', x:'Relic menüsü'},
-{t:'img', src:'Relikt_Menue.png', alt:'Relic Menu'},
+{t:'img', src:'Relikt Menü.png', alt:'Relic Menu'},
 {t:'p', x:'Silahlarınızı burada geliştirirsiniz. Vocation Emblem\'e benzer: silahın seviyesini yükseltip istatistiklerle güçlendirirsiniz. En güzel yanı: istediğiniz kadar Relic silaha sahip olabilir ve oyun tarzınıza göre farklı buildler oluşturabilirsiniz!'},
 
 {t:'h2', x:'Master Rank sistemi'},
-{t:'img', src:'Master_Rank.png', alt:'Master Rank'},
+{t:'img', src:'Master Rank.png', alt:'Master Rank'},
 {t:'p', x:'Master Rank sistemi aslında bir Paragon sistemidir: Lv 95\'ten itibaren PP modunda olduğu gibi yeni moda geçebilir ve etiketinizde MR.1 görürsünüz. TÜM düşmanlardan ve her tür EXM\'den Master XP kazanırsınız. Her seviye atlayışta Master Perk menüsünde harcayabileceğiniz bir Master Point alırsınız – birazdan anlatıyoruz!'},
 {t:'p', x:'Maksimum Master Rank 100\'dür; sonrasında artmaz. Master Rank tüm karakter için geçerlidir: hangi meslekle oynarsanız oynayın karakterinizin ilerlemesi artar.'},
 {t:'note', x:'Küçük bir spoiler: Master Rank 100\'den sonra şimdilik yeni bir şey yok, ama gelecekte bir Prestij sistemi getireceğiz. Yeniden MR.1\'den başlayacaksınız ama kazandığınız tüm perkleri koruyacak ve MR etiketinizin yanında bir Prestij simgesi alacaksınız. MR etiketi de artık yeşil değil başka bir renkte olacak, böylece herkes Prestijinizi görebilecek!'},
 
 {t:'h2', x:'Master Perk sistemi'},
-{t:'img', src:'Master_Perk.png', alt:'Master Perk'},
+{t:'img', src:'Master Perk.png', alt:'Master Perk'},
 {t:'p', x:'Master Perk sistemi MR.2\'den itibaren karakterinizin HP, XP kazancı, BO kazancı gibi değerlerini artırmanızı sağlar. Böylece karakteriniz sürekli gelişir ve ne kadar güçlendiğinizi gerçekten hissedersiniz! Build\'inizi değiştirmek için tüm perkleri sıfırlayabilirsiniz.'},
 
 {t:'h2', x:'BBM 3.0!'},
