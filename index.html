@@ -33,6 +33,16 @@ footer{text-align:center;padding:20px;background:#1b1b25;}
 .discord-btn{display:inline-block;margin-top:20px;padding:14px 30px;background:#5865F2;color:#fff;font-weight:bold;text-decoration:none;border-radius:6px;transition:.3s;font-size:18px;}
 .discord-btn:hover{background:#4752C4;transform:scale(1.05);}
 
+/* ── NEWS: S3.1 card ── */
+.news-feature{width:440px;max-width:calc(100% - 40px);text-decoration:none;color:#e6e6e6;border-color:rgba(200,167,93,.45);cursor:pointer;}
+.news-feature h3{color:#ffd700;margin:10px 0 12px;}
+.news-feature p{margin:0 0 16px;}
+.nf-tag{font-size:11px;letter-spacing:3px;color:#c8a75d;}
+.nf-date{font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#e6e6e6;border-top:1px solid #2a2a35;padding-top:14px;}
+.nf-rel{font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#9a9aa8;margin-top:4px;}
+.nf-more{display:inline-block;margin-top:16px;color:#c8a75d;font-size:13px;letter-spacing:2px;}
+.news-feature:hover .nf-more{color:#ffd700;}
+
 /* ── ANNIVERSARY HERO ── */
 .anniv-hero{text-align:center;padding:80px 20px 60px;background:linear-gradient(to bottom,#1b1b25,#0f0f14);display:flex;flex-direction:column;align-items:center;gap:14px;}
 .anniv-emblem-wrap{display:inline-block;animation:pulse 3s ease-in-out infinite;}
@@ -118,14 +128,14 @@ const Anniversary_Design = false;
 
 <section id="news" class="section">
     <h2 data-key="newsTitle">Latest News</h2>
-    <div class="card">
-        <h3 data-key="news1Title">Server Opening</h3>
-        <p data-key="news1Text">DDON is now live!</p>
-    </div>
-    <div class="card">
-        <h3 data-key="news2Title">Hardcore Mode</h3>
-        <p data-key="news2Text">Hardcore Mode is now live!</p>
-    </div>
+    <a href="news-s31.html" class="card news-feature" id="s31Card">
+        <div class="nf-tag">SEASON 3.1 • CHAPTER 1</div>
+        <h3 id="s31Title">Season 3.1 &amp; Chapter 1 [The Void]</h3>
+        <p id="s31Text">All information about the next big update.</p>
+        <div class="nf-date" id="s31Date"></div>
+        <div class="nf-rel" id="s31Rel"></div>
+        <span class="nf-more" id="s31More">Read more</span>
+    </a>
 </section>
 
 <section id="status" class="section">
@@ -136,6 +146,7 @@ const Anniversary_Design = false;
 <footer>2023 DDON Revival • Unofficial Fan Project</footer>
 
 <script src="translations.js"></script>
+<script src="news/s31/common.js"></script>
 <script>
 /* ── Sparks ── */
 const pCont = document.getElementById('particles');
@@ -184,7 +195,20 @@ if(Anniversary_Design){
 }
 
 /* ── Language ── */
+/* ── S3.1 news card (texts + release time in the viewer's own time zone) ── */
+function renderS31Card(lang){
+    if(!window.S31) return;
+    const c=S31.CARD[lang]||S31.CARD.en;
+    document.getElementById('s31Title').textContent=c.title;
+    document.getElementById('s31Text').textContent=c.text;
+    document.getElementById('s31More').textContent=c.more+' →';
+    document.getElementById('s31Date').textContent=S31.releaseDate(lang);
+    document.getElementById('s31Rel').textContent=S31.releaseRelative(lang);
+}
+setInterval(()=>renderS31Card(localStorage.getItem('lang')||'en'),60000);
+
 function setLanguage(lang){
+    renderS31Card(lang);
     const t=translations&&translations[lang]; if(!t) return;
     document.querySelectorAll('[data-key]').forEach(el=>{
         const k=el.getAttribute('data-key'); if(t[k]) el.textContent=t[k];
