@@ -239,11 +239,11 @@ S31P.add("en", {
   {
    "t": "list",
    "items": [
-    "Clear 100 BBM 3.0 floors → Title \"Chaos Anfänger\"",
-    "Clear 500 BBM 3.0 floors → Title \"Chaos Anstifter\"",
-    "Clear 2000 BBM 3.0 floors → Title \"Chaos Erfahrener\"",
-    "Clear 5000 BBM 3.0 floors → Title \"Chaos Experte\"",
-    "Clear 10000 BBM 3.0 floors → Title \"Chaos Meister\""
+    "Clear 100 BBM 3.0 floors → Title \"Chaos Beginner\"",
+    "Clear 500 BBM 3.0 floors → Title \"Chaos Instigator\"",
+    "Clear 2000 BBM 3.0 floors → Title \"Chaos Veteran\"",
+    "Clear 5000 BBM 3.0 floors → Title \"Chaos Expert\"",
+    "Clear 10000 BBM 3.0 floors → Title \"Chaos Master\""
    ]
   }
  ]

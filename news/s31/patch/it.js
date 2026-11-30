@@ -239,11 +239,11 @@ S31P.add("it", {
   {
    "t": "list",
    "items": [
-    "Completa 100 piani del BBM 3.0 → Titolo \"Chaos Anfänger\"",
-    "Completa 500 piani del BBM 3.0 → Titolo \"Chaos Anstifter\"",
-    "Completa 2000 piani del BBM 3.0 → Titolo \"Chaos Erfahrener\"",
-    "Completa 5000 piani del BBM 3.0 → Titolo \"Chaos Experte\"",
-    "Completa 10000 piani del BBM 3.0 → Titolo \"Chaos Meister\""
+    "Completa 100 piani del BBM 3.0 → Titolo \"Principiante del Caos\"",
+    "Completa 500 piani del BBM 3.0 → Titolo \"Istigatore del Caos\"",
+    "Completa 2000 piani del BBM 3.0 → Titolo \"Veterano del Caos\"",
+    "Completa 5000 piani del BBM 3.0 → Titolo \"Esperto del Caos\"",
+    "Completa 10000 piani del BBM 3.0 → Titolo \"Maestro del Caos\""
    ]
   }
  ]

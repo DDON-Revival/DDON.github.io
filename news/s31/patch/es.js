@@ -239,11 +239,11 @@ S31P.add("es", {
   {
    "t": "list",
    "items": [
-    "Superar 100 pisos del BBM 3.0 → Título \"Chaos Anfänger\"",
-    "Superar 500 pisos del BBM 3.0 → Título \"Chaos Anstifter\"",
-    "Superar 2000 pisos del BBM 3.0 → Título \"Chaos Erfahrener\"",
-    "Superar 5000 pisos del BBM 3.0 → Título \"Chaos Experte\"",
-    "Superar 10000 pisos del BBM 3.0 → Título \"Chaos Meister\""
+    "Superar 100 pisos del BBM 3.0 → Título \"Novato del Caos\"",
+    "Superar 500 pisos del BBM 3.0 → Título \"Instigador del Caos\"",
+    "Superar 2000 pisos del BBM 3.0 → Título \"Veterano del Caos\"",
+    "Superar 5000 pisos del BBM 3.0 → Título \"Experto del Caos\"",
+    "Superar 10000 pisos del BBM 3.0 → Título \"Maestro del Caos\""
    ]
   }
  ]

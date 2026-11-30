@@ -239,11 +239,11 @@ S31P.add("pl", {
   {
    "t": "list",
    "items": [
-    "Ukończ 100 pięter BBM 3.0 → Tytuł \"Chaos Anfänger\"",
-    "Ukończ 500 pięter BBM 3.0 → Tytuł \"Chaos Anstifter\"",
-    "Ukończ 2000 pięter BBM 3.0 → Tytuł \"Chaos Erfahrener\"",
-    "Ukończ 5000 pięter BBM 3.0 → Tytuł \"Chaos Experte\"",
-    "Ukończ 10000 pięter BBM 3.0 → Tytuł \"Chaos Meister\""
+    "Ukończ 100 pięter BBM 3.0 → Tytuł \"Nowicjusz Chaosu\"",
+    "Ukończ 500 pięter BBM 3.0 → Tytuł \"Podżegacz Chaosu\"",
+    "Ukończ 2000 pięter BBM 3.0 → Tytuł \"Weteran Chaosu\"",
+    "Ukończ 5000 pięter BBM 3.0 → Tytuł \"Ekspert Chaosu\"",
+    "Ukończ 10000 pięter BBM 3.0 → Tytuł \"Mistrz Chaosu\""
    ]
   }
  ]

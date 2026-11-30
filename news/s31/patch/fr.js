@@ -239,11 +239,11 @@ S31P.add("fr", {
   {
    "t": "list",
    "items": [
-    "Terminer 100 étages du BBM 3.0 → Titre \"Chaos Anfänger\"",
-    "Terminer 500 étages du BBM 3.0 → Titre \"Chaos Anstifter\"",
-    "Terminer 2000 étages du BBM 3.0 → Titre \"Chaos Erfahrener\"",
-    "Terminer 5000 étages du BBM 3.0 → Titre \"Chaos Experte\"",
-    "Terminer 10000 étages du BBM 3.0 → Titre \"Chaos Meister\""
+    "Terminer 100 étages du BBM 3.0 → Titre \"Novice du Chaos\"",
+    "Terminer 500 étages du BBM 3.0 → Titre \"Instigateur du Chaos\"",
+    "Terminer 2000 étages du BBM 3.0 → Titre \"Vétéran du Chaos\"",
+    "Terminer 5000 étages du BBM 3.0 → Titre \"Expert du Chaos\"",
+    "Terminer 10000 étages du BBM 3.0 → Titre \"Maître du Chaos\""
    ]
   }
  ]

@@ -239,11 +239,11 @@ S31P.add("tr", {
   {
    "t": "list",
    "items": [
-    "100 BBM 3.0 katını geç → Unvan \"Chaos Anfänger\"",
-    "500 BBM 3.0 katını geç → Unvan \"Chaos Anstifter\"",
-    "2000 BBM 3.0 katını geç → Unvan \"Chaos Erfahrener\"",
-    "5000 BBM 3.0 katını geç → Unvan \"Chaos Experte\"",
-    "10000 BBM 3.0 katını geç → Unvan \"Chaos Meister\""
+    "100 BBM 3.0 katını geç → Unvan \"Kaos Acemisi\"",
+    "500 BBM 3.0 katını geç → Unvan \"Kaos Kışkırtıcısı\"",
+    "2000 BBM 3.0 katını geç → Unvan \"Kaos Deneyimlisi\"",
+    "5000 BBM 3.0 katını geç → Unvan \"Kaos Uzmanı\"",
+    "10000 BBM 3.0 katını geç → Unvan \"Kaos Ustası\""
    ]
   }
  ]

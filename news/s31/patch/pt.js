@@ -239,11 +239,11 @@ S31P.add("pt", {
   {
    "t": "list",
    "items": [
-    "Concluir 100 andares do BBM 3.0 → Título \"Chaos Anfänger\"",
-    "Concluir 500 andares do BBM 3.0 → Título \"Chaos Anstifter\"",
-    "Concluir 2000 andares do BBM 3.0 → Título \"Chaos Erfahrener\"",
-    "Concluir 5000 andares do BBM 3.0 → Título \"Chaos Experte\"",
-    "Concluir 10000 andares do BBM 3.0 → Título \"Chaos Meister\""
+    "Concluir 100 andares do BBM 3.0 → Título \"Iniciante do Caos\"",
+    "Concluir 500 andares do BBM 3.0 → Título \"Instigador do Caos\"",
+    "Concluir 2000 andares do BBM 3.0 → Título \"Veterano do Caos\"",
+    "Concluir 5000 andares do BBM 3.0 → Título \"Especialista do Caos\"",
+    "Concluir 10000 andares do BBM 3.0 → Título \"Mestre do Caos\""
    ]
   }
  ]
