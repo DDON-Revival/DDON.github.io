@@ -121,7 +121,7 @@ table.tt td.n{color:#e6e6e6;}
 
 <script src="translations.js"></script>
 <script src="news/s31/common.js"></script>
-<script src="news/s31/patch/card.js"></script>
+<script src="news/s31/patch/card.js?v=2"></script>
 <script>
 /* ── Sparks ── */
 (function(){
@@ -136,6 +136,7 @@ table.tt td.n{color:#e6e6e6;}
 })();
 
 var IMG_DIR = 'news/s31/img/';
+var PATCH_VER = '2';
 var current = null;
 
 function esc(s){ return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
@@ -247,7 +248,7 @@ function loadLang(lang){
     document.querySelectorAll('#languageList div').forEach(function(dv){ dv.classList.toggle('active', dv.dataset.code===lang); });
     if(S31P.content[lang]){ render(lang); return; }
     var s=document.createElement('script');
-    s.src='news/s31/patch/'+lang+'.js';
+    s.src='news/s31/patch/'+lang+'.js?v='+PATCH_VER; // bump PATCH_VER after text changes (browser/GitHub cache)
     s.onload=function(){ if(current===lang) render(lang); };
     s.onerror=function(){ if(lang!=='en') loadLang('en'); };
     document.head.appendChild(s);
