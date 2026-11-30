@@ -192,6 +192,11 @@ S31P.add("zh", {
    "alt": "Hydra"
   },
   {
+   "t": "video",
+   "src": "hydra.mp4",
+   "poster": "hydra_poster.jpg"
+  },
+  {
    "t": "note",
    "x": "你能打败它吗？？"
   },
@@ -203,7 +208,7 @@ S31P.add("zh", {
    "t": "list",
    "items": [
     "Hydra",
-    "ArchHydra",
+    "Archydra",
     "War Ready Hydra"
    ]
   },
@@ -240,10 +245,6 @@ S31P.add("zh", {
     "通关5000层BBM 3.0 → 称号 \"Chaos Experte\"",
     "通关10000层BBM 3.0 → 称号 \"Chaos Meister\""
    ]
-  },
-  {
-   "t": "credit",
-   "x": "曼德拉草资料基于 DDON Wiki（ddon.wikidot.com），CC BY-SA 3.0 许可。"
   }
  ]
 });

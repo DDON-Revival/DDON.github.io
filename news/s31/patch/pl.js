@@ -192,6 +192,11 @@ S31P.add("pl", {
    "alt": "Hydra"
   },
   {
+   "t": "video",
+   "src": "hydra.mp4",
+   "poster": "hydra_poster.jpg"
+  },
+  {
    "t": "note",
    "x": "Dacie radę ją pokonać??"
   },
@@ -203,7 +208,7 @@ S31P.add("pl", {
    "t": "list",
    "items": [
     "Hydra",
-    "ArchHydra",
+    "Archydra",
     "War Ready Hydra"
    ]
   },
@@ -240,10 +245,6 @@ S31P.add("pl", {
     "Ukończ 5000 pięter BBM 3.0 → Tytuł \"Chaos Experte\"",
     "Ukończ 10000 pięter BBM 3.0 → Tytuł \"Chaos Meister\""
    ]
-  },
-  {
-   "t": "credit",
-   "x": "Informacje o Mandragorach na podstawie DDON Wiki (ddon.wikidot.com), licencja CC BY-SA 3.0."
   }
  ]
 });

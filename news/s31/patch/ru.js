@@ -192,6 +192,11 @@ S31P.add("ru", {
    "alt": "Hydra"
   },
   {
+   "t": "video",
+   "src": "hydra.mp4",
+   "poster": "hydra_poster.jpg"
+  },
+  {
    "t": "note",
    "x": "Сможете ли вы её победить??"
   },
@@ -203,7 +208,7 @@ S31P.add("ru", {
    "t": "list",
    "items": [
     "Hydra",
-    "ArchHydra",
+    "Archydra",
     "War Ready Hydra"
    ]
   },
@@ -240,10 +245,6 @@ S31P.add("ru", {
     "Пройти 5000 этажей BBM 3.0 → Титул \"Chaos Experte\"",
     "Пройти 10000 этажей BBM 3.0 → Титул \"Chaos Meister\""
    ]
-  },
-  {
-   "t": "credit",
-   "x": "Информация о Мандрагорах основана на DDON Wiki (ddon.wikidot.com), лицензия CC BY-SA 3.0."
   }
  ]
 });

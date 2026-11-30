@@ -192,6 +192,11 @@ S31P.add("it", {
    "alt": "Hydra"
   },
   {
+   "t": "video",
+   "src": "hydra.mp4",
+   "poster": "hydra_poster.jpg"
+  },
+  {
    "t": "note",
    "x": "Riuscirete a sconfiggerla??"
   },
@@ -203,7 +208,7 @@ S31P.add("it", {
    "t": "list",
    "items": [
     "Hydra",
-    "ArchHydra",
+    "Archydra",
     "War Ready Hydra"
    ]
   },
@@ -240,10 +245,6 @@ S31P.add("it", {
     "Completa 5000 piani del BBM 3.0 → Titolo \"Chaos Experte\"",
     "Completa 10000 piani del BBM 3.0 → Titolo \"Chaos Meister\""
    ]
-  },
-  {
-   "t": "credit",
-   "x": "Informazioni sulle Mandragore basate sulla DDON Wiki (ddon.wikidot.com), licenza CC BY-SA 3.0."
   }
  ]
 });

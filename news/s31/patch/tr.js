@@ -192,6 +192,11 @@ S31P.add("tr", {
    "alt": "Hydra"
   },
   {
+   "t": "video",
+   "src": "hydra.mp4",
+   "poster": "hydra_poster.jpg"
+  },
+  {
    "t": "note",
    "x": "Onu yenebilecek misiniz??"
   },
@@ -203,7 +208,7 @@ S31P.add("tr", {
    "t": "list",
    "items": [
     "Hydra",
-    "ArchHydra",
+    "Archydra",
     "War Ready Hydra"
    ]
   },
@@ -240,10 +245,6 @@ S31P.add("tr", {
     "5000 BBM 3.0 katını geç → Unvan \"Chaos Experte\"",
     "10000 BBM 3.0 katını geç → Unvan \"Chaos Meister\""
    ]
-  },
-  {
-   "t": "credit",
-   "x": "Mandragora bilgileri DDON Wiki'ye (ddon.wikidot.com) dayanır, lisans CC BY-SA 3.0."
   }
  ]
 });

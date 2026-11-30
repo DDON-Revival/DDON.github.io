@@ -192,6 +192,11 @@ S31P.add("kr", {
    "alt": "Hydra"
   },
   {
+   "t": "video",
+   "src": "hydra.mp4",
+   "poster": "hydra_poster.jpg"
+  },
+  {
    "t": "note",
    "x": "여러분은 쓰러뜨릴 수 있을까요??"
   },
@@ -203,7 +208,7 @@ S31P.add("kr", {
    "t": "list",
    "items": [
     "Hydra",
-    "ArchHydra",
+    "Archydra",
     "War Ready Hydra"
    ]
   },
@@ -240,10 +245,6 @@ S31P.add("kr", {
     "BBM 3.0 층 5000회 클리어 → 칭호 \"Chaos Experte\"",
     "BBM 3.0 층 10000회 클리어 → 칭호 \"Chaos Meister\""
    ]
-  },
-  {
-   "t": "credit",
-   "x": "만드라고라 정보는 DDON Wiki(ddon.wikidot.com, CC BY-SA 3.0)를 바탕으로 했습니다."
   }
  ]
 });

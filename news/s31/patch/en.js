@@ -192,6 +192,11 @@ S31P.add("en", {
    "alt": "Hydra"
   },
   {
+   "t": "video",
+   "src": "hydra.mp4",
+   "poster": "hydra_poster.jpg"
+  },
+  {
    "t": "note",
    "x": "Can you defeat it??"
   },
@@ -203,7 +208,7 @@ S31P.add("en", {
    "t": "list",
    "items": [
     "Hydra",
-    "ArchHydra",
+    "Archydra",
     "War Ready Hydra"
    ]
   },
@@ -240,10 +245,6 @@ S31P.add("en", {
     "Clear 5000 BBM 3.0 floors → Title \"Chaos Experte\"",
     "Clear 10000 BBM 3.0 floors → Title \"Chaos Meister\""
    ]
-  },
-  {
-   "t": "credit",
-   "x": "Mandragora information based on the DDON Wiki (ddon.wikidot.com), licensed under CC BY-SA 3.0."
   }
  ]
 });

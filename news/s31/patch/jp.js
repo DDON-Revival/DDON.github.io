@@ -192,6 +192,11 @@ S31P.add("jp", {
    "alt": "Hydra"
   },
   {
+   "t": "video",
+   "src": "hydra.mp4",
+   "poster": "hydra_poster.jpg"
+  },
+  {
    "t": "note",
    "x": "あなたは倒せるか！？"
   },
@@ -203,7 +208,7 @@ S31P.add("jp", {
    "t": "list",
    "items": [
     "Hydra",
-    "ArchHydra",
+    "Archydra",
     "War Ready Hydra"
    ]
   },
@@ -240,10 +245,6 @@ S31P.add("jp", {
     "BBM 3.0のフロアを5000回クリア → 称号 \"Chaos Experte\"",
     "BBM 3.0のフロアを10000回クリア → 称号 \"Chaos Meister\""
    ]
-  },
-  {
-   "t": "credit",
-   "x": "マンドラゴラの情報は DDON Wiki（ddon.wikidot.com, CC BY-SA 3.0）を基にしています。"
   }
  ]
 });

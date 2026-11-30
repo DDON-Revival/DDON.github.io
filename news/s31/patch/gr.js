@@ -192,6 +192,11 @@ S31P.add("gr", {
    "alt": "Hydra"
   },
   {
+   "t": "video",
+   "src": "hydra.mp4",
+   "poster": "hydra_poster.jpg"
+  },
+  {
    "t": "note",
    "x": "Μπορείτε να τη νικήσετε;;"
   },
@@ -203,7 +208,7 @@ S31P.add("gr", {
    "t": "list",
    "items": [
     "Hydra",
-    "ArchHydra",
+    "Archydra",
     "War Ready Hydra"
    ]
   },
@@ -240,10 +245,6 @@ S31P.add("gr", {
     "Ολοκληρώστε 5000 ορόφους BBM 3.0 → Τίτλος \"Chaos Experte\"",
     "Ολοκληρώστε 10000 ορόφους BBM 3.0 → Τίτλος \"Chaos Meister\""
    ]
-  },
-  {
-   "t": "credit",
-   "x": "Πληροφορίες για τις Μανδραγόρες βάσει του DDON Wiki (ddon.wikidot.com), άδεια CC BY-SA 3.0."
   }
  ]
 });

@@ -192,6 +192,11 @@ S31P.add("es", {
    "alt": "Hydra"
   },
   {
+   "t": "video",
+   "src": "hydra.mp4",
+   "poster": "hydra_poster.jpg"
+  },
+  {
    "t": "note",
    "x": "¿¿Podréis derrotarla??"
   },
@@ -203,7 +208,7 @@ S31P.add("es", {
    "t": "list",
    "items": [
     "Hydra",
-    "ArchHydra",
+    "Archydra",
     "War Ready Hydra"
    ]
   },
@@ -240,10 +245,6 @@ S31P.add("es", {
     "Superar 5000 pisos del BBM 3.0 → Título \"Chaos Experte\"",
     "Superar 10000 pisos del BBM 3.0 → Título \"Chaos Meister\""
    ]
-  },
-  {
-   "t": "credit",
-   "x": "Información de Mandrágoras basada en la DDON Wiki (ddon.wikidot.com), licencia CC BY-SA 3.0."
   }
  ]
 });

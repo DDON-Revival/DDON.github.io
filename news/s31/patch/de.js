@@ -192,6 +192,11 @@ S31P.add("de", {
    "alt": "Hydra"
   },
   {
+   "t": "video",
+   "src": "hydra.mp4",
+   "poster": "hydra_poster.jpg"
+  },
+  {
    "t": "note",
    "x": "Könnt ihr sie besiegen??"
   },
@@ -203,7 +208,7 @@ S31P.add("de", {
    "t": "list",
    "items": [
     "Hydra",
-    "ArchHydra",
+    "Archydra",
     "War Ready Hydra"
    ]
   },
@@ -240,10 +245,6 @@ S31P.add("de", {
     "5000 BBM-3.0-Etagen schaffen → Titel \"Chaos Experte\"",
     "10000 BBM-3.0-Etagen schaffen → Titel \"Chaos Meister\""
    ]
-  },
-  {
-   "t": "credit",
-   "x": "Mandragora-Infos auf Basis des DDON Wiki (ddon.wikidot.com), Lizenz CC BY-SA 3.0."
   }
  ]
 });
