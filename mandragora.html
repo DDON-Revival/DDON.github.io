@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mandragora Dictionary – DDON Revival</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:;">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cinzel+Decorative:wght@700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;}
+body{margin:0;font-family:'Cinzel',serif;background:#0f0f14;color:#e6e6e6;overflow-x:hidden;}
+#particles{position:fixed;width:100%;height:100%;top:0;left:0;z-index:-1;background:#0f0f14;overflow:hidden;}
+.spark{position:absolute;width:4px;height:4px;background:#c8a75d;border-radius:50%;opacity:.7;animation:float 8s linear infinite;}
+@keyframes float{0%{transform:translateY(100vh);opacity:0;}20%{opacity:1;}100%{transform:translateY(-10vh);opacity:0;}}
+header{background:#1b1b25;padding:20px;display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #c8a75d;position:relative;z-index:10;flex-wrap:wrap;gap:10px;}
+nav a{color:#e6e6e6;text-decoration:none;margin:0 15px;}
+nav a:hover{color:#c8a75d;}
+.lang-selector{position:relative;}
+.lang-btn{background:#1b1b25;border:1px solid #c8a75d;color:#c8a75d;padding:6px 12px;cursor:pointer;font-family:'Cinzel',serif;}
+.lang-dropdown{display:none;position:absolute;right:0;background:#1b1b25;border:1px solid #c8a75d;z-index:999;min-width:160px;}
+.lang-dropdown div{padding:6px 12px;cursor:pointer;}
+.lang-dropdown div:hover{background:#2a2a35;}
+.lang-dropdown div.active{color:#c8a75d;}
+.lang-selector:hover .lang-dropdown{display:block;}
+footer{text-align:center;padding:20px;background:#1b1b25;margin-top:60px;}
+.wrap{max-width:1000px;margin:0 auto;padding:50px 20px 20px;}
+.back{display:inline-block;color:#c8a75d;text-decoration:none;font-size:14px;letter-spacing:2px;margin-bottom:30px;}
+.back:hover{color:#ffd700;}
+.head{text-align:center;border:1px solid rgba(200,167,93,.4);background:rgba(27,27,37,.85);padding:36px 25px;margin-bottom:30px;}
+.head h1{font-family:'Cinzel Decorative',serif;color:#ffd700;font-size:36px;margin:0 0 10px;text-shadow:0 0 25px rgba(255,215,0,.3);}
+.head .sub{color:#c8a75d;letter-spacing:3px;font-size:13px;margin:0 0 16px;}
+.head p.intro{font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.7;color:#d6d6de;margin:0 auto;max-width:720px;}
+.tools{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:18px;}
+.tools input{background:#14141c;border:1px solid #2a2a35;color:#e6e6e6;padding:10px 14px;font-size:15px;min-width:260px;font-family:Arial,Helvetica,sans-serif;}
+.tools input:focus{outline:none;border-color:#c8a75d;}
+.tools .count{font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#9a9aa8;}
+.grp{background:#1b1b25;border:1px solid #2a2a35;margin:0 0 22px;}
+.grp h2{margin:0;padding:14px 18px;color:#c8a75d;font-size:19px;border-bottom:1px solid #2a2a35;}
+.grp h2 small{color:#777;font-size:13px;margin-left:8px;font-family:Arial,Helvetica,sans-serif;}
+.tbl{overflow-x:auto;}
+table{width:100%;border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;}
+th{font-size:12px;color:#c8a75d;text-align:left;padding:8px 12px;border-bottom:1px solid #2a2a35;letter-spacing:1px;font-family:'Cinzel',serif;}
+td{font-size:14px;padding:7px 12px;border-bottom:1px solid #22222c;vertical-align:top;}
+td.no{color:#9a9aa8;width:60px;}
+td.jp{color:#b8b8c4;}
+tr.unk td{color:#555;}
+td a{color:#c8a75d;text-decoration:none;}
+td a:hover{color:#ffd700;}
+.r{display:inline-block;padding:1px 8px;font-size:12px;border:1px solid #3a3a48;white-space:nowrap;}
+.r-Common{color:#c9c9d2;}
+.r-Uncommon{color:#7fd17f;border-color:#2f5a2f;}
+.r-Rare{color:#6fb4ff;border-color:#2a4a72;}
+.r-Mystic{color:#d08cff;border-color:#5a2f72;}
+.r-Limited{color:#ffd700;border-color:#7a6420;}
+.credit{text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#777;margin-top:30px;}
+.credit a{color:#9a9aa8;}
+@media (max-width:600px){.head h1{font-size:26px;}nav a{margin:0 6px;}td.jp{display:none;}th.jp{display:none;}}
+</style>
+</head>
+<body>
+<div id="particles"></div>
+<header>
+    <h2 style="margin:0;">DDON Revival</h2>
+    <nav>
+        <a href="index.html" data-key="home">Home</a>
+        <a href="index.html#news" data-key="news">News</a>
+        <a href="index.html#status" data-key="status">Server Status</a>
+        <a href="wiki.html" data-key="wiki">Wiki</a>
+        <a href="custom.html" data-key="customFeatures">Custom Features</a>
+    </nav>
+    <div class="lang-selector">
+        <button class="lang-btn" id="langBtn">🌍</button>
+        <div class="lang-dropdown" id="languageList"></div>
+    </div>
+</header>
+<main class="wrap">
+    <a href="news-s31-patch.html" class="back" id="back">← Patch Notes</a>
+    <div class="head">
+        <h1 id="title">Mandragora Dictionary</h1>
+        <p class="sub" id="sub"></p>
+        <p class="intro" id="intro"></p>
+    </div>
+    <div class="tools">
+        <input type="search" id="q" autocomplete="off">
+        <span class="count" id="count"></span>
+    </div>
+    <div id="list"></div>
+    <p class="credit">Data: <a href="https://ddon.wikidot.com/mandragora:dictionary" target="_blank" rel="noopener">DDON Wiki – Mandragora Dictionary</a> (CC BY-SA 3.0)</p>
+</main>
+<footer>2023 DDON Revival • Unofficial Fan Project</footer>
+<script src="translations.js"></script>
+<script src="news/s31/common.js"></script>
+<script>
+(function(){
+    var c=document.getElementById('particles');
+    for(var i=0;i<40;i++){
+        var s=document.createElement('div'); s.className='spark';
+        s.style.left=Math.random()*100+'vw';
+        s.style.animationDuration=(5+Math.random()*5)+'s';
+        s.style.animationDelay=Math.random()*5+'s';
+        c.appendChild(s);
+    }
+})();
+var GROUPS=[{"en":"Normal Species","jp":"ノーマル種","rows":[["001","マンドラゴラ・幼生体","Mandragora Larva","Common"],["002","マンドラゴラ・成体","Mandragora Adult","Common"],["003","マンドラゴラ・観葉体","Mandragora Houseplant","Uncommon"],["004","マンドラフラワー","Mandraflower","Common"],["005","マンドラフラワー・フィンドブルー","Phindymian Blue Mandraflower","Rare"],["006","マンドラフラワー・レッド","Red Mandraflower","Uncommon"],["007","マンドラフラワー・イエロー","Yellow Mandraflower","Common"],["008","マンドラフラワー・ホワイト","White Mandraflower","Common"],["009","マンドラブーケ・フィンドブルー","Phindymian Blue Mandrabouquet","Mystic Rare"],["010","マンドラブーケ・レッド","Red Mandrabouquet","Rare"],["011","マンドラブーケ・イエロー","Yellow Mandrabouquet","Common"],["012","マンドラブーケ・ホワイト","White Mandrabouquet","Uncommon"],["013","マンドラマッシュルーム・ブルー","Blue Mandramushroom","Rare"],["014","マンドラマッシュルーム・レッド","Red Mandramushroom","Uncommon"],["015","マンドラマッシュルーム・イエロー","Yellow Mandramushroom","Common"],["016","マンドラマッシュルーム・ホワイト","White Mandramushroom","Common"],["017","マンドラマッシュルームズ・ブルー","Blue Mandramushrooms","Mystic Rare"],["018","マンドラマッシュルームズ・レッド","Red Mandramushrooms","Rare"],["019","マンドラマッシュルームズ・イエロー","Yellow Mandramushrooms","Common"],["020","マンドラマッシュルームズ・ホワイト","White Mandramushrooms","Common"],["021","マンドラフラワー・パープル","Purple Mandraflower","Common"],["022","マンドラブーケ・パープル","Purple Mandrabouquet","Common"],["023","マンドラツリー・枯れ木","Bare Mandratree","Uncommon"],["024","マンドラツリー・三分咲き","Third in Bloom Mandratree","Uncommon"],["025","マンドラツリー・満開","Full Bloom Mandratree","Mystic Rare"],["026","マンドラマッシュルーム・パープル","Purple Mandramushroom","Common"],["027","マンドラマッシュルーム・ブラック","Black Mandramushroom","Common"],["028","マンドラマッシュルーム・ブラウン","Brown Mandramushroom","Common"],["029","マンドラマッシュルームズ・パープル","Purple Mandramushrooms","Common"],["030","マンドラマッシュルームズ・ブラウン","Brown Mandramushrooms","Common"],["031","マンドラマッシュルームズ・ブラック","Black Mandramushrooms","Common"],["032","マンドラココナッツ・若木","Mandracoconut Sapling","Common"],["036","マンドレインジア・ピンク","Pink Mandrangea","Common"],["037","マンドレインジア・パープル","Purple Mandrangea","Common"],["038","マンドラローズ","Mandrarose","Common"],["039","マンドラローズ・ブルー","Blue Mandrarose","Rare"]]},{"en":"Chilli Species","jp":"チリ種","rows":[["101","チリマンドラゴラ・幼生体","Chilli Mandragora Larva","Common"],["102","チリマンドラゴラ・成体","Chilli Mandragora Adult","Common"],["103","チリマンドラゴラ・観葉体","Chilli Mandragora Houseplant","Uncommon"],["104","マンドラフラワー","Mandraflower","Uncommon"],["105","マンドラフラワー・ブルー","Blue Mandraflower","Common"],["106","マンドラフラワー・レッド","Red Mandraflower","Common"],["107","マンドラフラワー・イエロー","Yellow Mandraflower","Uncommon"],["108","マンドラフラワー・ホワイト","White Mandraflower","Rare"],["109","マンドラブーケ・ブルー","Blue Mandrabouquet","Common"],["110","マンドラブーケ・レッド","Red Mandrabouquet","Common"],["111","マンドラブーケ・イエロー","Yellow Mandrabouquet","Rare"],["112","マンドラブーケ・ホワイト","White Mandrabouquet","Mystic Rare"],["113","マンドラマッシュルーム・ブルー","Blue Mandramushroom","Common"],["114","マンドラマッシュルーム・レッド","Red Mandramushroom","Common"],["115","マンドラマッシュルーム・イエロー","Yellow Mandramushroom","Uncommon"],["116","マンドラマッシュルーム・ホワイト","White Mandramushroom","Rare"],["117","マッシュルームズ・ブルー","Blue Mandramushrooms","Common"],["118","マッシュルームズ・レッド","Red Mandramushrooms","Common"],["119","マッシュルームズ・イエロー","Yellow Mandramushrooms","Rare"],["120","マッシュルームズ・ホワイト","White Mandramushrooms","Mystic Rare"],["121","","",""],["122","","",""],["123","","",""]]},{"en":"Albino Species","jp":"アルビノ種","rows":[["201","アルビノマンドラゴラ・幼生体","Albino Mandragora Larva","Common"],["202","アルビノマンドラゴラ・成体","Albino Mandragora Adult","Common"],["203","アルビノマンドラゴラ・観葉体","Albino Mandragora Houseplant","Uncommon"],["220","マンドラマッシュルーム・パープル","Purple Mandramushroom","Rare"],["221","マンドラマッシュルーム・イエロ","Yellow Mandramushroom","Common"],["232","マンドレインジア・ブルー","Blue Mandrangea","Common"],["234","マンドレインジア・パープル","Purple Mandrangea","Common"]]},{"en":"Charcoal Species","jp":"チャコ種","rows":[["301","チャコマンドラゴラ・幼生体","Charcoal Mandragora Larva","Common"],["302","チャコマンドラゴラ・成体","Charcoal Mandragora Adult","Common"],["303","チャコマンドラゴラ・観葉体","Charcoal Mandragora Houseplant","Common"]]},{"en":"Bronze & Silver Species","jp":"【銅】・【銀】","rows":[["501","【銅】マンドラゴラ・幼生体","(Bronze) Mandragora Larva","Uncommon"],["502","【銅】マンドラゴラ・成体","(Bronze) Mandragora Adult","Common"],["503","【銅】マンドラフラワー","(Bronze) Mandraflower","Common"],["504","【銅】マンドラフラワー・ブルー","(Bronze) Blue Mandraflower","Common"],["505","【銅】マンドラフラワー・レッド","(Bronze) Red Mandraflower","Common"],["506","【銅】マンドラフラワー・イエロー","(Bronze) Yellow Mandraflower","Common"],["507","【銅】マンドラフラワー・ホワイト","(Bronze) White Mandraflower","Common"],["508","【銅】マンドラブーケ・ブルー","(Bronze) Blue Mandrabouquet","Uncommon"],["509","【銅】マンドラブーケ・レッド","(Bronze) Red Mandrabouquet","Common"],["510","【銅】マンドラブーケ・イエロー","(Bronze) Yellow Mandrabouquet","Common"],["511","【銅】マンドラブーケ・ホワイト","(Bronze) White Mandrabouquet","Common"],["512","【銅】マッシュルーム・ブルー","(Bronze) Blue Mushroom","Uncommon"],["513","【銅】マッシュルーム・レッド","(Bronze) Red Mushroom","Common"],["514","【銅】マッシュルーム・イエロー","(Bronze) Yellow Mushroom","Common"],["515","【銅】マッシュルーム・ホワイト","(Bronze) White Mushroom","Common"],["516","【銅】マッシュルームズ・ブルー","(Bronze) Blue Mushrooms","Uncommon"],["517","【銅】マッシュルームズ・レッド","(Bronze) Red Mushrooms","Common"],["518","【銅】マッシュルームズ・イエロー","(Bronze) Yellow Mushrooms","Common"],["519","【銅】マッシュルームズ・ホワイト","(Bronze) White Mushrooms","Common"],["520","","",""],["521","","",""],["522","","",""],["523","","",""],["524","","",""],["525","","",""],["526","","",""],["527","","",""],["528","","",""],["529","","",""],["530","","",""],["531","","",""],["532","","",""],["533","","",""],["534","","",""],["535","","",""],["536","","",""],["537","","",""],["538","","",""],["539","【銀】マッシュルーム・ブルー","(Silver) Blue Mushroom","Rare"],["540","【銀】マッシュルーム・レッド","(Silver) Red Mushroom","Uncommon"],["541","【銀】マッシュルーム・イエロー","(Silver) Yellow Mushroom","Uncommon"],["542","【銀】マッシュルーム・ホワイト","(Silver) White Mushroom","Uncommon"],["543","","",""],["544","","",""],["545","","",""],["546","【銀】マッシュルームズ・ホワイト","(Silver) White Mushrooms","Common"],["547","","",""],["548","","",""],["549","","",""],["550","","",""],["551","","",""],["552","","",""],["553","","",""],["554","","",""],["555","","",""],["556","","",""],["557","","",""],["558","","",""],["559","","",""],["560","","",""],["561","","",""],["562","","",""],["563","","",""],["564","","",""],["565","","",""],["566","","",""],["567","","",""],["568","","",""],["592","","",""]]},{"en":"Ice & Honey Species","jp":"【アイス】・【ハニー】","rows":[["601","【アイス】マンドラゴラ・幼生体","(Ice) Mandragora Larva","Uncommon"],["641","【ハニー】マンドラゴラ・幼生体","(Honey) Mandragora Larva","Uncommon"],["701","","",""],["702","","",""]]},{"en":"Mandrops & Clay Species","jp":"マンドラプス・土","rows":[["801","【青銅】マンドラプスフラワーブルー","(Bronze) Blue Mandrops Flower","Uncommon"],["802","【赤銅】マンドラプスフラワーレッド","(Red Copper) Red Mandrops Flower","Uncommon"],["851","【青土】マンドラフラワー・ブルー","(Blue Clay) Blue Mandraflower","Common"],["862","【赤土】マンドラローズ・レッド","(Red Clay) Red Mandrarose","Mystic Rare"]]},{"en":"Limited Species","jp":"限定種","rows":[["990","マンドラパンプキン","Mandrapumpkin","Limited Rare"],["991","マンドラバンパイア","Mandravampire","Limited Rare"],["992","マンドラトナカイ","Mandrareindeer","Limited Rare"],["993","マンドラサンタクロース","Mandrasanta Claus","Limited Rare"],["994","おばけマンドラゴラ","Ghost Mandragora","Limited Rare"],["995","ルミナスマンドラ･ランプ","Luminous Mandra Lamp","Limited Rare"],["996","おうさまマンドラゴラ","King Mandragora","Limited Rare"],["997","サマーマンドラゴラ","Summer Mandragora","Limited Rare"],["998","おまつりマンドラゴラ","Festival Mandragora","Limited Rare"]]}];
+var I18N={"en": {"title": "Mandragora Dictionary", "sub": "ALL KNOWN MANDRAGORA SPECIES", "intro": "All Mandragora species that can be grown in the Arisen's Room. Species marked ??? are not known yet. The species' recipes (fertiliser combinations) can be found on the linked wiki pages.", "search": "Search name…", "id": "No.", "jp": "Japanese name", "name": "Name", "rar": "Rarity", "recipe": "Recipe", "unknown": "Unknown species", "back": "← Patch Notes", "count": "{n} of {t} species known"}, "de": {"title": "Mandragora-Lexikon", "sub": "ALLE BEKANNTEN MANDRAGORA-ARTEN", "intro": "Alle Mandragora-Arten, die man im Arisen's Room züchten kann. Mit ??? markierte Arten sind noch unbekannt. Die Rezepte (Dünger-Kombinationen) findest du auf den verlinkten Wiki-Seiten.", "search": "Name suchen…", "id": "Nr.", "jp": "Japanischer Name", "name": "Name", "rar": "Seltenheit", "recipe": "Rezept", "unknown": "Unbekannte Art", "back": "← Patchnotes", "count": "{n} von {t} Arten bekannt"}, "jp": {"title": "マンドラゴラ図鑑", "sub": "判明しているマンドラゴラの全種類", "intro": "覚者の部屋で育てられるマンドラゴラの全種類です。??? の種類はまだ判明していません。育て方（肥料の組み合わせ）はリンク先のWikiページで確認できます。", "search": "名前で検索…", "id": "No.", "jp": "日本語名", "name": "名前", "rar": "レア度", "recipe": "レシピ", "unknown": "未判明の種類", "back": "← パッチノート", "count": "{t}種中{n}種が判明"}, "zh": {"title": "曼德拉草图鉴", "sub": "所有已知的曼德拉草种类", "intro": "可在觉者房间培育的全部曼德拉草种类。标记为 ??? 的种类尚未知晓。培育配方（肥料组合）请见链接的Wiki页面。", "search": "搜索名称…", "id": "编号", "jp": "日文名", "name": "名称", "rar": "稀有度", "recipe": "配方", "unknown": "未知种类", "back": "← 更新说明", "count": "已知 {n} / {t} 种"}, "pt": {"title": "Dicionário de Mandrágoras", "sub": "TODAS AS ESPÉCIES CONHECIDAS", "intro": "Todas as espécies de Mandrágora que se podem cultivar no Arisen's Room. As marcadas com ??? ainda são desconhecidas. As receitas (combinações de fertilizante) estão nas páginas da wiki ligadas.", "search": "Procurar nome…", "id": "N.º", "jp": "Nome japonês", "name": "Nome", "rar": "Raridade", "recipe": "Receita", "unknown": "Espécie desconhecida", "back": "← Notas do patch", "count": "{n} de {t} espécies conhecidas"}, "es": {"title": "Diccionario de Mandrágoras", "sub": "TODAS LAS ESPECIES CONOCIDAS", "intro": "Todas las especies de Mandrágora que se pueden cultivar en el Arisen's Room. Las marcadas con ??? aún son desconocidas. Las recetas (combinaciones de fertilizante) están en las páginas enlazadas de la wiki.", "search": "Buscar nombre…", "id": "N.º", "jp": "Nombre japonés", "name": "Nombre", "rar": "Rareza", "recipe": "Receta", "unknown": "Especie desconocida", "back": "← Notas del parche", "count": "{n} de {t} especies conocidas"}, "ru": {"title": "Справочник Мандрагор", "sub": "ВСЕ ИЗВЕСТНЫЕ ВИДЫ МАНДРАГОР", "intro": "Все виды Мандрагор, которых можно вырастить в комнате Пробуждённого. Виды с ??? пока неизвестны. Рецепты (сочетания удобрений) – на связанных страницах вики.", "search": "Поиск по имени…", "id": "№", "jp": "Японское имя", "name": "Название", "rar": "Редкость", "recipe": "Рецепт", "unknown": "Неизвестный вид", "back": "← Список изменений", "count": "Известно {n} из {t} видов"}, "tr": {"title": "Mandragora Sözlüğü", "sub": "BİLİNEN TÜM MANDRAGORA TÜRLERİ", "intro": "Arisen's Room'da yetiştirilebilen tüm Mandragora türleri. ??? ile işaretli türler henüz bilinmiyor. Tarifler (gübre kombinasyonları) bağlantılı wiki sayfalarında.", "search": "İsim ara…", "id": "No.", "jp": "Japonca adı", "name": "Ad", "rar": "Nadirlik", "recipe": "Tarif", "unknown": "Bilinmeyen tür", "back": "← Yama notları", "count": "{t} türden {n} tanesi biliniyor"}, "pl": {"title": "Słownik Mandragor", "sub": "WSZYSTKIE ZNANE GATUNKI MANDRAGOR", "intro": "Wszystkie gatunki Mandragor, które można hodować w Arisen's Room. Gatunki oznaczone ??? są jeszcze nieznane. Przepisy (kombinacje nawozów) znajdziesz na podlinkowanych stronach wiki.", "search": "Szukaj nazwy…", "id": "Nr", "jp": "Nazwa japońska", "name": "Nazwa", "rar": "Rzadkość", "recipe": "Przepis", "unknown": "Nieznany gatunek", "back": "← Lista zmian", "count": "Znane {n} z {t} gatunków"}, "kr": {"title": "만드라고라 도감", "sub": "알려진 모든 만드라고라 종류", "intro": "각성자의 방에서 키울 수 있는 모든 만드라고라 종류입니다. ??? 로 표시된 종류는 아직 알려지지 않았습니다. 레시피(비료 조합)는 링크된 위키 페이지에서 볼 수 있습니다.", "search": "이름 검색…", "id": "번호", "jp": "일본어 이름", "name": "이름", "rar": "희귀도", "recipe": "레시피", "unknown": "알 수 없는 종류", "back": "← 패치 노트", "count": "{t}종 중 {n}종 확인"}, "it": {"title": "Dizionario delle Mandragore", "sub": "TUTTE LE SPECIE CONOSCIUTE", "intro": "Tutte le specie di Mandragora coltivabili nell'Arisen's Room. Le specie segnate con ??? non sono ancora note. Le ricette (combinazioni di fertilizzante) sono nelle pagine wiki collegate.", "search": "Cerca nome…", "id": "N.", "jp": "Nome giapponese", "name": "Nome", "rar": "Rarità", "recipe": "Ricetta", "unknown": "Specie sconosciuta", "back": "← Note della patch", "count": "{n} di {t} specie conosciute"}, "fr": {"title": "Dictionnaire des Mandragores", "sub": "TOUTES LES ESPÈCES CONNUES", "intro": "Toutes les espèces de Mandragores cultivables dans l'Arisen's Room. Les espèces marquées ??? sont encore inconnues. Les recettes (combinaisons d'engrais) se trouvent sur les pages wiki liées.", "search": "Rechercher un nom…", "id": "N°", "jp": "Nom japonais", "name": "Nom", "rar": "Rareté", "recipe": "Recette", "unknown": "Espèce inconnue", "back": "← Notes de patch", "count": "{n} espèces connues sur {t}"}, "gr": {"title": "Λεξικό Μανδραγορών", "sub": "ΟΛΑ ΤΑ ΓΝΩΣΤΑ ΕΙΔΗ ΜΑΝΔΡΑΓΟΡΑΣ", "intro": "Όλα τα είδη Μανδραγόρας που καλλιεργούνται στο Arisen's Room. Τα είδη με ??? δεν είναι ακόμη γνωστά. Οι συνταγές (συνδυασμοί λιπάσματος) βρίσκονται στις συνδεδεμένες σελίδες του wiki.", "search": "Αναζήτηση ονόματος…", "id": "Αρ.", "jp": "Ιαπωνικό όνομα", "name": "Όνομα", "rar": "Σπανιότητα", "recipe": "Συνταγή", "unknown": "Άγνωστο είδος", "back": "← Σημειώσεις ενημέρωσης", "count": "Γνωστά {n} από {t} είδη"}};
+var current='en';
+function esc(s){ return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+function T(){ return I18N[current]||I18N.en; }
+function draw(){
+    var t=T(), q=document.getElementById('q').value.trim().toLowerCase(), out='', total=0, known=0;
+    GROUPS.forEach(function(g){
+        var rows='';
+        g.rows.forEach(function(r){
+            total++; if(r[2]) known++;
+            if(q && !(r[0].indexOf(q)>=0 || r[1].toLowerCase().indexOf(q)>=0 || r[2].toLowerCase().indexOf(q)>=0)) return;
+            if(!r[2]){ rows+='<tr class="unk"><td class="no">'+r[0]+'</td><td class="jp">???</td><td>???</td><td>–</td><td></td></tr>'; return; }
+            var rc=r[3].split(' ')[0];
+            rows+='<tr><td class="no">'+r[0]+'</td><td class="jp">'+esc(r[1])+'</td><td>'+esc(r[2])+'</td><td><span class="r r-'+rc+'">'+esc(r[3])+'</span></td>'
+                +'<td><a href="https://ddon.wikidot.com/mandragora:'+r[0]+'" target="_blank" rel="noopener">'+esc(t.recipe)+' ↗</a></td></tr>';
+        });
+        if(!rows) return;
+        out+='<div class="grp"><h2>'+esc(g.en)+'<small>'+esc(g.jp)+'</small></h2><div class="tbl"><table><thead><tr><th>'+esc(t.id)+'</th><th class="jp">'+esc(t.jp)+'</th><th>'+esc(t.name)+'</th><th>'+esc(t.rar)+'</th><th></th></tr></thead><tbody>'+rows+'</tbody></table></div></div>';
+    });
+    document.getElementById('list').innerHTML=out;
+    document.getElementById('count').textContent=t.count.replace('{n}',known).replace('{t}',total);
+}
+function setLang(lang){
+    current=lang; try{ localStorage.setItem('lang',lang); }catch(e){}
+    var t=T();
+    document.getElementById('title').textContent=t.title;
+    document.getElementById('sub').textContent=t.sub;
+    document.getElementById('intro').textContent=t.intro;
+    document.getElementById('back').textContent=t.back;
+    document.getElementById('q').placeholder=t.search;
+    document.title=t.title+' – DDON Revival';
+    var tr=(window.translations&&(translations[lang]||translations.en))||{};
+    document.querySelectorAll('[data-key]').forEach(function(e){ var k=e.getAttribute('data-key'); if(tr[k]) e.textContent=tr[k]; });
+    document.querySelectorAll('#languageList div').forEach(function(dv){ dv.classList.toggle('active', dv.dataset.code===lang); });
+    draw();
+}
+(window.S31?S31.LANGS:[{code:'en',name:'English',flag:'🇺🇸'}]).forEach(function(l){
+    var d=document.createElement('div'); d.dataset.code=l.code; d.textContent=l.flag+' '+l.name;
+    d.onclick=function(){ setLang(l.code); };
+    document.getElementById('languageList').appendChild(d);
+});
+document.getElementById('q').addEventListener('input',draw);
+var saved='en'; try{ saved=localStorage.getItem('lang')||'en'; }catch(e){}
+setLang(saved);
+</script>
+</body>
+</html>

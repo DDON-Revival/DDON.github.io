@@ -42,6 +42,9 @@ footer{text-align:center;padding:20px;background:#1b1b25;}
 .nf-rel{font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#9a9aa8;margin-top:4px;}
 .nf-more{display:inline-block;margin-top:16px;color:#c8a75d;font-size:13px;letter-spacing:2px;}
 .news-feature:hover .nf-more{color:#ffd700;}
+.news-row{display:flex;justify-content:center;align-items:stretch;flex-wrap:wrap;}
+.news-row .news-feature{display:flex;flex-direction:column;}
+.news-row .news-feature .nf-date{margin-top:auto;}
 
 /* ── ANNIVERSARY HERO ── */
 .anniv-hero{text-align:center;padding:80px 20px 60px;background:linear-gradient(to bottom,#1b1b25,#0f0f14);display:flex;flex-direction:column;align-items:center;gap:14px;}
@@ -128,6 +131,7 @@ const Anniversary_Design = false;
 
 <section id="news" class="section">
     <h2 data-key="newsTitle">Latest News</h2>
+    <div class="news-row">
     <a href="news-s31.html" class="card news-feature" id="s31Card">
         <div class="nf-tag">SEASON 3.1 • CHAPTER 1</div>
         <h3 id="s31Title">Season 3.1 &amp; Chapter 1 [The Void]</h3>
@@ -136,6 +140,15 @@ const Anniversary_Design = false;
         <div class="nf-rel" id="s31Rel"></div>
         <span class="nf-more" id="s31More">Read more</span>
     </a>
+    <a href="news-s31-patch.html" class="card news-feature" id="s31pCard">
+        <div class="nf-tag" id="s31pTag">SEASON 3.1 • PATCH NOTES</div>
+        <h3 id="s31pTitle">Season 3.1 Launch – Patch Notes</h3>
+        <p id="s31pText">Everything that didn't fit into the S3.1 post – plus a big announcement!</p>
+        <div class="nf-date" id="s31pDate"></div>
+        <div class="nf-rel" id="s31pRel"></div>
+        <span class="nf-more" id="s31pMore">Read more</span>
+    </a>
+    </div>
 </section>
 
 <section id="status" class="section">
@@ -147,6 +160,7 @@ const Anniversary_Design = false;
 
 <script src="translations.js"></script>
 <script src="news/s31/common.js"></script>
+<script src="news/s31/patch/card.js"></script>
 <script>
 /* ── Sparks ── */
 const pCont = document.getElementById('particles');
@@ -204,6 +218,16 @@ function renderS31Card(lang){
     document.getElementById('s31More').textContent=c.more+' →';
     document.getElementById('s31Date').textContent=S31.releaseDate(lang);
     document.getElementById('s31Rel').textContent=S31.releaseRelative(lang);
+    /* second card: S3.1 launch patch notes (same release date) */
+    if(window.S31P){
+        const p=S31P.CARD[lang]||S31P.CARD.en;
+        document.getElementById('s31pTag').textContent=p.tag;
+        document.getElementById('s31pTitle').textContent=p.title;
+        document.getElementById('s31pText').textContent=p.text;
+        document.getElementById('s31pMore').textContent=p.more+' →';
+        document.getElementById('s31pDate').textContent=S31.releaseDate(lang);
+        document.getElementById('s31pRel').textContent=S31.releaseRelative(lang);
+    }
 }
 setInterval(()=>renderS31Card(localStorage.getItem('lang')||'en'),60000);
 
