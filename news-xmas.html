@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Xmas Event 2026 – DDON Revival</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src https://api.ddon.org; img-src 'self' data:;">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cinzel+Decorative:wght@700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;}
+body{margin:0;font-family:'Cinzel',serif;background:#0f0f14;color:#e6e6e6;overflow-x:hidden;}
+#particles{position:fixed;width:100%;height:100%;top:0;left:0;z-index:-1;background:#0f0f14;overflow:hidden;}
+.spark{position:absolute;width:4px;height:4px;background:#c8a75d;border-radius:50%;opacity:.7;animation:float 8s linear infinite;}
+@keyframes float{0%{transform:translateY(100vh);opacity:0;}20%{opacity:1;}100%{transform:translateY(-10vh);opacity:0;}}
+header{background:#1b1b25;padding:20px;display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #c8a75d;position:relative;z-index:10;flex-wrap:wrap;gap:10px;}
+nav a{color:#e6e6e6;text-decoration:none;margin:0 15px;}
+nav a:hover{color:#c8a75d;}
+.lang-selector{position:relative;}
+.lang-btn{background:#1b1b25;border:1px solid #c8a75d;color:#c8a75d;padding:6px 12px;cursor:pointer;font-family:'Cinzel',serif;}
+.lang-dropdown{display:none;position:absolute;right:0;background:#1b1b25;border:1px solid #c8a75d;z-index:999;min-width:160px;}
+.lang-dropdown div{padding:6px 12px;cursor:pointer;}
+.lang-dropdown div:hover{background:#2a2a35;}
+.lang-dropdown div.active{color:#c8a75d;}
+.lang-selector:hover .lang-dropdown{display:block;}
+footer{text-align:center;padding:20px;background:#1b1b25;margin-top:60px;}
+
+/* ── ARTICLE ── */
+.article{max-width:900px;margin:0 auto;padding:50px 20px 20px;}
+.back{display:inline-block;color:#c8a75d;text-decoration:none;font-size:14px;letter-spacing:2px;margin-bottom:30px;}
+.back:hover{color:#ffd700;}
+.article-head{text-align:center;border:1px solid rgba(200,167,93,.4);background:rgba(27,27,37,.85);padding:40px 25px;margin-bottom:40px;}
+.article-head h1{font-family:'Cinzel Decorative',serif;color:#ffd700;font-size:38px;margin:0 0 12px;text-shadow:0 0 25px rgba(255,215,0,.3);line-height:1.25;}
+.article-head .sub{color:#c8a75d;letter-spacing:3px;font-size:13px;margin:0 0 20px;}
+.release{display:inline-block;border:1px solid #2a2a35;background:#14141c;padding:12px 22px;}
+.release .lbl{font-size:11px;color:#c8a75d;letter-spacing:3px;}
+.release .date{font-size:16px;margin-top:6px;font-family:Arial,Helvetica,sans-serif;}
+.release .rel{font-size:13px;color:#9a9aa8;margin-top:4px;font-family:Arial,Helvetica,sans-serif;}
+.article h2{color:#c8a75d;font-size:26px;margin:55px 0 18px;padding-bottom:10px;border-bottom:1px solid #2a2a35;}
+.article h3{color:#e6e6e6;font-size:19px;margin:30px 0 12px;}
+.article p,.article li,.article td,.article .skill-text{font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#d6d6de;}
+.article p{margin:0 0 16px;}
+.article ul{margin:0 0 18px;padding-left:22px;}
+.article li{margin:4px 0;}
+.article figure{margin:28px 0 30px;text-align:center;}
+.article figure img{max-width:100%;height:auto;border:1px solid #2a2a35;display:block;margin:0 auto;}
+.article figure.missing{display:none;}
+.article figure video{max-width:100%;width:100%;height:auto;border:1px solid #2a2a35;display:block;margin:0 auto;background:#000;}
+.note{border-left:3px solid #c8a75d;background:#1b1b25;padding:14px 18px;margin:20px 0;}
+.note p{margin:0;}
+.groups{display:flex;flex-wrap:wrap;gap:16px;margin:10px 0 20px;}
+.group{flex:1 1 250px;background:#1b1b25;border:1px solid #2a2a35;padding:16px 18px;}
+.group h4{margin:0 0 10px;color:#c8a75d;font-size:15px;letter-spacing:1px;}
+.group ul{margin:0;padding-left:18px;}
+.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;margin:16px 0 24px;}
+.skill{background:#1b1b25;border:1px solid #2a2a35;padding:14px 16px;}
+.skill .job{color:#c8a75d;font-size:14px;letter-spacing:1px;margin-bottom:4px;}
+.skill .name{font-size:16px;margin-bottom:10px;}
+.skill .ex{margin-top:8px;}
+.skill .ex b{display:block;color:#ffd700;font-family:'Cinzel',serif;font-size:13px;margin-bottom:2px;}
+.skill .skill-text{font-size:14px;line-height:1.55;}
+.cmds{margin:10px 0 20px;}
+.cmd{display:flex;gap:14px;align-items:flex-start;background:#1b1b25;border:1px solid #2a2a35;padding:10px 14px;margin-bottom:8px;}
+.cmd code{color:#ffd700;background:#14141c;padding:3px 8px;white-space:nowrap;font-size:14px;}
+.cmd span{font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.6;color:#d6d6de;}
+details.training{background:#1b1b25;border:1px solid #2a2a35;padding:12px 16px;margin:10px 0;}
+details.training summary{cursor:pointer;color:#c8a75d;}
+details.training .cnt{color:#777;font-size:13px;}
+.tbl-wrap{overflow-x:auto;margin-top:12px;}
+table.tt{width:100%;border-collapse:collapse;}
+table.tt th{font-size:12px;color:#c8a75d;text-align:left;padding:6px 8px;border-bottom:1px solid #2a2a35;letter-spacing:1px;}
+table.tt td{font-size:13px;line-height:1.45;padding:6px 8px;border-bottom:1px solid #22222c;vertical-align:top;}
+table.tt td small{display:block;color:#777;font-size:11px;}
+table.tt td.o{color:#9a9aa8;}
+table.tt td.n{color:#e6e6e6;}
+.outro{text-align:center;margin-top:50px;}
+.outro p{font-size:18px;color:#e6e6e6;}
+.linkbox{border:1px solid rgba(200,167,93,.45);background:#1b1b25;padding:18px 20px;margin:20px 0 26px;text-align:center;}
+.linkbox p{margin:0 0 12px;}
+.linkbox a{display:inline-block;color:#0a0b14;background:linear-gradient(135deg,#c8a75d,#ffd700);padding:10px 26px;text-decoration:none;font-family:'Cinzel',serif;font-weight:700;letter-spacing:2px;font-size:14px;}
+.linkbox a:hover{box-shadow:0 0 22px rgba(255,215,0,.45);}
+.credit{margin-top:40px;font-size:12px!important;color:#777!important;text-align:center;}
+.credit a{color:#9a9aa8;}
+.loading{text-align:center;color:#9a9aa8;font-family:Arial,Helvetica,sans-serif;}
+@media (max-width:600px){.article-head h1{font-size:26px;}.article h2{font-size:21px;}nav a{margin:0 6px;}}
+</style>
+</head>
+<body>
+
+<div id="particles"></div>
+
+<header>
+    <h2 style="margin:0;">DDON Revival</h2>
+    <nav>
+        <a href="index.html" data-key="home">Home</a>
+        <a href="index.html#news" data-key="news">News</a>
+        <a href="index.html#status" data-key="status">Server Status</a>
+        <a href="wiki.html" data-key="wiki">Wiki</a>
+        <a href="custom.html" data-key="customFeatures">Custom Features</a>
+    </nav>
+    <div class="lang-selector">
+        <button class="lang-btn" id="langBtn">🌍</button>
+        <div class="lang-dropdown" id="languageList"></div>
+    </div>
+</header>
+
+<main class="article" id="article">
+    <a href="index.html#news" class="back" id="backLink">← News</a>
+    <div class="article-head">
+        <h1 id="aTitle">Xmas Event 2026</h1>
+        <p class="sub" id="aSub"></p>
+        <div class="release">
+            <div class="lbl" id="relLabel">EVENT START</div>
+            <div class="date" id="relDate"></div>
+            <div class="rel" id="relRel"></div>
+        </div>
+    </div>
+    <div id="aBody"><p class="loading">…</p></div>
+</main>
+
+<footer>2023 DDON Revival • Unofficial Fan Project</footer>
+
+<script src="translations.js"></script>
+<script src="news/s31/common.js"></script>
+<script src="news/xmas/card.js?v=1"></script>
+<script>
+/* ── Sparks ── */
+(function(){
+    var c=document.getElementById('particles');
+    for(var i=0;i<40;i++){
+        var s=document.createElement('div'); s.className='spark';
+        s.style.left=Math.random()*100+'vw';
+        s.style.animationDuration=(5+Math.random()*5)+'s';
+        s.style.animationDelay=Math.random()*5+'s';
+        c.appendChild(s);
+    }
+})();
+
+var IMG_DIR = 'news/s31/img/';
+var PATCH_VER = '1';
+var current = null;
+
+function esc(s){ return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+function el(tag, cls, html){ var e=document.createElement(tag); if(cls) e.className=cls; if(html!=null) e.innerHTML=html; return e; }
+
+function renderBlock(b, root){
+    switch(b.t){
+    case 'h2': root.appendChild(el('h2',null,esc(b.x))); break;
+    case 'h3': root.appendChild(el('h3',null,esc(b.x))); break;
+    case 'p':  root.appendChild(el('p',null,esc(b.x))); break;
+    case 'note': var n=el('div','note'); n.appendChild(el('p',null,esc(b.x))); root.appendChild(n); break;
+    case 'list':
+        var ul=el('ul'); b.items.forEach(function(i){ ul.appendChild(el('li',null,esc(i))); }); root.appendChild(ul); break;
+    case 'img':
+        var f=el('figure'); var img=document.createElement('img');
+        img.loading='lazy'; img.alt=b.alt||''; img.src=IMG_DIR+encodeURIComponent(b.src);
+        img.addEventListener('error',function(){ f.classList.add('missing'); });
+        f.appendChild(img); root.appendChild(f); break;
+    case 'groups':
+        var g=el('div','groups');
+        b.items.forEach(function(gr){
+            var box=el('div','group'); box.appendChild(el('h4',null,esc(gr.h)));
+            var l=el('ul'); gr.list.forEach(function(i){ l.appendChild(el('li',null,esc(i))); });
+            box.appendChild(l); g.appendChild(box);
+        });
+        root.appendChild(g); break;
+    case 'skills':
+        var grid=el('div','skills');
+        b.items.forEach(function(s){
+            var card=el('div','skill');
+            card.appendChild(el('div','job',esc(s.job)));
+            card.appendChild(el('div','name',esc(s.skill)));
+            [[b.a,s.a],[b.b,s.b]].forEach(function(pair){
+                var ex=el('div','ex'); ex.appendChild(el('b',null,esc(pair[0])));
+                ex.appendChild(el('div','skill-text',esc(pair[1]))); card.appendChild(ex);
+            });
+            grid.appendChild(card);
+        });
+        root.appendChild(grid); break;
+    case 'cmds':
+        var box2=el('div','cmds');
+        b.items.forEach(function(c){
+            var row=el('div','cmd'); row.appendChild(el('code',null,esc(c.c))); row.appendChild(el('span',null,esc(c.x)));
+            box2.appendChild(row);
+        });
+        root.appendChild(box2); break;
+    case 'training':
+        // Data from news/s31/training.js (same for every language): one collapsible table per vocation.
+        var T=(window.S31_TRAINING&&S31_TRAINING.jobs)||[];
+        T.forEach(function(j){
+            if(!j.rows.length) return;
+            var d=el('details','training');
+            d.appendChild(el('summary',null,esc(j.job)+' <span class="cnt">('+j.rows.length+')</span>'));
+            d.addEventListener('toggle',function(){
+                if(!d.open||d.dataset.done) return; d.dataset.done='1';
+                var wrap=el('div','tbl-wrap'); var tb=el('table','tt');
+                tb.appendChild(el('thead',null,'<tr><th>'+esc(b.cols.skill)+'</th><th>'+esc(b.cols.lv)+'</th><th>'+esc(b.cols.old)+'</th><th>'+esc(b.cols.neu)+'</th></tr>'));
+                var body=el('tbody');
+                j.rows.forEach(function(r){
+                    var oldTxt=r[3]==='—'?b.newly:r[3], newTxt=r[4]==='—'?b.none:r[4];
+                    body.appendChild(el('tr',null,'<td>'+esc(r[1])+'<small>'+esc(b.types[r[0]])+'</small></td><td>'+r[2]+'</td><td class="o">'+esc(oldTxt)+'</td><td class="n">'+esc(newTxt)+'</td>'));
+                });
+                tb.appendChild(body); wrap.appendChild(tb); d.appendChild(wrap);
+            });
+            root.appendChild(d);
+        });
+        break;
+    case 'video':
+        // muted autoplay loop like a GIF, with controls so sound can be switched on
+        var vf=el('figure'); var v=document.createElement('video');
+        v.muted=true; v.autoplay=true; v.loop=true; v.controls=true; v.playsInline=true; v.preload='metadata';
+        v.setAttribute('muted',''); v.setAttribute('playsinline','');
+        if(b.poster) v.poster=IMG_DIR+encodeURIComponent(b.poster);
+        var src=document.createElement('source'); src.src=IMG_DIR+encodeURIComponent(b.src); src.type='video/mp4';
+        src.addEventListener('error',function(){ vf.classList.add('missing'); });
+        v.appendChild(src); vf.appendChild(v); root.appendChild(vf); break;
+    case 'link':
+        var lb=el('div','linkbox'); lb.appendChild(el('p',null,esc(b.x)));
+        var a=document.createElement('a'); a.href=b.href; a.textContent=b.label+' →'; lb.appendChild(a);
+        root.appendChild(lb); break;
+    case 'credit':
+        root.appendChild(el('p','credit',esc(b.x).replace('ddon.wikidot.com','<a href="https://ddon.wikidot.com/mandragora:dictionary" target="_blank" rel="noopener">ddon.wikidot.com</a>'))); break;
+    case 'outro':
+        var o=el('div','outro'); b.items.forEach(function(x){ o.appendChild(el('p',null,esc(x))); }); root.appendChild(o); break;
+    }
+}
+
+function render(lang){
+    var d=XMAS.content[lang]; if(!d) return;
+    document.documentElement.lang=S31.locale(lang).slice(0,2);
+    document.getElementById('aTitle').textContent=d.title;
+    document.getElementById('aSub').textContent=d.subtitle||'';
+    document.getElementById('relLabel').textContent=d.releaseLabel||'EVENT START';
+    document.getElementById('backLink').textContent='← '+(d.back||'News');
+    document.getElementById('relDate').textContent=S31.releaseDate(lang);
+    document.getElementById('relRel').textContent=S31.releaseRelative(lang);
+    document.title=d.title+' – DDON Revival';
+    var body=document.getElementById('aBody'); body.innerHTML='';
+    d.blocks.forEach(function(b){ renderBlock(b, body); });
+}
+
+function loadLang(lang){
+    if(!S31.LANGS.some(function(l){return l.code===lang;})) lang='en';
+    current=lang;
+    try{ localStorage.setItem('lang',lang); }catch(e){}
+    // nav labels from the site translations (no German there -> English)
+    var t=(window.translations&&(translations[lang]||translations.en))||{};
+    document.querySelectorAll('[data-key]').forEach(function(e){ var k=e.getAttribute('data-key'); if(t[k]) e.textContent=t[k]; });
+    document.querySelectorAll('#languageList div').forEach(function(dv){ dv.classList.toggle('active', dv.dataset.code===lang); });
+    if(XMAS.content[lang]){ render(lang); return; }
+    var s=document.createElement('script');
+    s.src='news/xmas/'+lang+'.js?v='+PATCH_VER; // bump PATCH_VER after text changes (browser/GitHub cache)
+    s.onload=function(){ if(current===lang) render(lang); };
+    s.onerror=function(){ if(lang!=='en') loadLang('en'); };
+    document.head.appendChild(s);
+}
+
+S31.LANGS.forEach(function(l){
+    var d=document.createElement('div'); d.dataset.code=l.code;
+    d.textContent=l.flag+' '+l.name;
+    d.onclick=function(){ loadLang(l.code); };
+    document.getElementById('languageList').appendChild(d);
+});
+
+var saved='en'; try{ saved=localStorage.getItem('lang')||'en'; }catch(e){}
+loadLang(saved);
+setInterval(function(){ if(current) document.getElementById('relRel').textContent=S31.releaseRelative(current); },60000);
+</script>
+<script src="xmas.js?v=1"></script>
+</body>
+</html>
