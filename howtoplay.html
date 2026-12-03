@@ -90,7 +90,7 @@
   <!-- 3 Neuer Launcher -->
   <div class="step reveal"><div class="num">3</div><div>
     <h2 data-key="rw_ht3T">Starting the new launcher</h2>
-    <div class="dl"><a id="launcherLink" class="btn btn-gold btn-sm" href="#"><span id="launcherBtn" data-key="rw_htDl">Download launcher</span></a></div>
+    <div class="dl"><a id="launcherLink" class="btn btn-gold btn-sm" href="#" target="_blank" rel="noopener"><span id="launcherBtn" data-key="rw_htDl">Download launcher</span></a></div>
     <p data-key="rw_ht3a"></p>
     <img class="shot" src="img/howto/launcher_main.jpg" alt="DDON Revival Launcher">
     <div class="alt">
@@ -162,7 +162,7 @@
 <script src="js/revival.js?v=2"></script>
 <script>
 /* Download-Link fuer den neuen Launcher: hier eintragen, sobald er feststeht. */
-const LAUNCHER_URL = "";
+const LAUNCHER_URL = "https://api.ddon.org/dl/launcher/DDO_Launcher.exe";
 
 function renderHowTo(){
   const t = RV.t(), en = (window.translations && translations.en) || {};
