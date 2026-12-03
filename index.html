@@ -1,69 +1,25 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DDON Revival</title>
+<title>DDON Revival | Dragon's Dogma Online</title>
+<meta name="description" content="DDON Revival, the biggest Dragon's Dogma Online server. Season 3.1, Master Rank, BBM 3.0, Hardcore Mode, Transmog and much more.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src https://api.ddon.org; img-src 'self' data:;">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cinzel+Decorative:wght@700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cinzel+Decorative:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/revival.css?v=2">
 <style>
-/* ── Toggle: set true for Anniversary, false for Normal ── */
-
-/* ── BASE ── */
-*{box-sizing:border-box;}
-body{margin:0;font-family:'Cinzel',serif;background:#0f0f14;color:#e6e6e6;overflow-x:hidden;}
-#particles{position:fixed;width:100%;height:100%;top:0;left:0;z-index:-1;background:#0f0f14;overflow:hidden;}
-.spark{position:absolute;width:4px;height:4px;background:#c8a75d;border-radius:50%;opacity:.7;animation:float 8s linear infinite;}
-@keyframes float{0%{transform:translateY(100vh);opacity:0;}20%{opacity:1;}100%{transform:translateY(-10vh);opacity:0;}}
-header{background:#1b1b25;padding:20px;display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #c8a75d;position:relative;z-index:10;}
-nav a{color:#e6e6e6;text-decoration:none;margin:0 15px;}
-nav a:hover{color:#c8a75d;}
-.hero{text-align:center;padding:120px 20px;background:linear-gradient(to bottom,#1b1b25,#0f0f14);}
-.hero h1{font-size:60px;color:#c8a75d;}
-.section{padding:80px 20px;text-align:center;}
-.card{background:#1b1b25;padding:30px;margin:20px;display:inline-block;width:300px;border:1px solid #2a2a35;transition:.3s;vertical-align:top;}
-.card:hover{border-color:#c8a75d;transform:translateY(-5px);}
-.lang-selector{position:relative;}
-.lang-btn{background:#1b1b25;border:1px solid #c8a75d;color:#c8a75d;padding:6px 12px;cursor:pointer;font-family:'Cinzel',serif;}
-.lang-dropdown{display:none;position:absolute;right:0;background:#1b1b25;border:1px solid #c8a75d;z-index:999;min-width:140px;}
-.lang-dropdown div{padding:6px 12px;cursor:pointer;}
-.lang-dropdown div:hover{background:#2a2a35;}
-.lang-selector:hover .lang-dropdown{display:block;}
-footer{text-align:center;padding:20px;background:#1b1b25;}
-.discord-btn{display:inline-block;margin-top:20px;padding:14px 30px;background:#5865F2;color:#fff;font-weight:bold;text-decoration:none;border-radius:6px;transition:.3s;font-size:18px;}
-.discord-btn:hover{background:#4752C4;transform:scale(1.05);}
-
-/* ── NEWS: S3.1 card ── */
-.news-feature{width:440px;max-width:calc(100% - 40px);text-decoration:none;color:#e6e6e6;border-color:rgba(200,167,93,.45);cursor:pointer;}
-.news-feature h3{color:#ffd700;margin:10px 0 12px;}
-.news-feature p{margin:0 0 16px;}
-.nf-tag{font-size:11px;letter-spacing:3px;color:#c8a75d;}
-.nf-date{font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#e6e6e6;border-top:1px solid #2a2a35;padding-top:14px;}
-.nf-rel{font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#9a9aa8;margin-top:4px;}
-.nf-more{display:inline-block;margin-top:16px;color:#c8a75d;font-size:13px;letter-spacing:2px;}
-.news-feature:hover .nf-more{color:#ffd700;}
-.news-row{display:flex;justify-content:center;align-items:stretch;flex-wrap:wrap;}
-.news-row .news-feature{display:flex;flex-direction:column;}
-.news-row .news-feature .nf-date{margin-top:auto;}
-
-/* ── ANNIVERSARY HERO ── */
-.anniv-hero{text-align:center;padding:80px 20px 60px;background:linear-gradient(to bottom,#1b1b25,#0f0f14);display:flex;flex-direction:column;align-items:center;gap:14px;}
-.anniv-emblem-wrap{display:inline-block;animation:pulse 3s ease-in-out infinite;}
-.anniv-emblem-wrap img{width:260px;height:auto;display:block;}
-@keyframes pulse{0%,100%{filter:drop-shadow(0 0 14px rgba(200,167,93,.5));}50%{filter:drop-shadow(0 0 30px rgba(255,215,0,.85));}}
-.anniv-title{font-family:'Cinzel Decorative',serif;font-size:52px;color:#ffd700;text-shadow:0 0 40px rgba(255,215,0,.4),0 2px 4px rgba(0,0,0,.8);margin:0;letter-spacing:3px;}
-.anniv-sub{font-size:16px;color:#c8a75d;letter-spacing:6px;margin:0;}
-.anniv-tag{font-size:12px;color:#aaa;letter-spacing:3px;margin:0;}
-
-/* ── COUNTDOWN ── */
-.countdown-box{border:1px solid rgba(200,167,93,.4);padding:20px 40px;background:rgba(10,8,20,.5);backdrop-filter:blur(4px);margin-top:10px;text-align:center;}
-.countdown-label{font-size:11px;color:#c8a75d;letter-spacing:4px;margin-bottom:8px;}
-.countdown-timer{font-family:'Cinzel Decorative',serif;font-size:36px;color:#ffd700;letter-spacing:4px;text-shadow:0 0 20px rgba(255,215,0,.4);}
-.countdown-date{font-size:10px;color:#555;letter-spacing:3px;margin-top:6px;}
-
-/* ── GOLD PARTICLES ── */
-.gp{position:absolute;border-radius:50%;background:radial-gradient(circle,#ffd700,#c8a75d);animation:gpFloat linear infinite;pointer-events:none;}
-@keyframes gpFloat{0%{opacity:0;transform:translateY(0) scale(0);}15%{opacity:.8;transform:translateY(-30px) scale(1);}100%{opacity:0;transform:translateY(-150px) scale(.2);}}
+/* Jubilaeums-Hero (nur aktiv, wenn Anniversary_Design = true) */
+#annivHero{display:none;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.anniv-hero{text-align:center;padding:80px 20px 60px;background:linear-gradient(to bottom,#1b1b25,#0f0f14);display:flex;flex-direction:column;align-items:center;gap:14px}
+.anniv-emblem-wrap{animation:pulse 3s ease-in-out infinite}
+.anniv-emblem-wrap img{width:260px}
+@keyframes pulse{0%,100%{filter:drop-shadow(0 0 14px rgba(200,167,93,.5))}50%{filter:drop-shadow(0 0 30px rgba(255,215,0,.85))}}
+.anniv-title{font-family:'Cinzel Decorative',serif;font-size:52px;color:#ffd700;margin:0;letter-spacing:3px}
+.anniv-sub{font-family:var(--head);color:var(--gold);letter-spacing:6px}
+.countdown-box{border:1px solid rgba(200,167,93,.4);padding:20px 40px;background:rgba(10,8,20,.5);margin-top:10px}
+.countdown-timer{font-family:'Cinzel Decorative',serif;font-size:36px;color:#ffd700;letter-spacing:4px}
 </style>
 </head>
 <body>
@@ -79,218 +35,231 @@ const Anniversary_Design = false;
 <div id="particles"></div>
 
 <header>
-    <h2 style="margin:0;">DDON Revival</h2>
-    <div id="totalPlayersBox" style="color:#c8a75d;font-weight:bold;">Total Players Online: 0</div>
-    <nav>
-        <a href="#home" data-key="home">Home</a>
-        <a href="#news" data-key="news">News</a>
-        <a href="#status" data-key="status">Server Status</a>
-        <a href="leaderboard.html" data-key="leaderboard">Leaderboard</a>
-        <a href="howtoplay.html" data-key="howToPlay">How To Play</a>
-        <a href="wiki.html" data-key="wiki">Wiki</a>
-        <a href="custom.html" data-key="customFeatures">Custom Features</a>
-        <a href="login.html" style="color:#c8a75d;font-weight:bold;">Login</a>
+  <div class="container nav-wrap">
+    <h2><a href="index.html">DDON Revival</a></h2>
+    <nav class="main" id="ddon-global-nav">
+      <a href="index.html" data-key="home" class="active">Home</a>
+      <a href="index.html#news" data-key="news">News</a>
+      <a href="index.html#status" data-key="status">Server Status</a>
+      <a href="leaderboard.html" data-key="leaderboard">Leaderboard</a>
+      <a href="howtoplay.html" data-key="howToPlay">How To Play</a>
+      <a href="wiki.html" data-key="wiki">Wiki</a>
+      <a href="custom.html" data-key="customFeatures">Custom Features</a>
+      <a href="login.html" class="nav-login">Login</a>
     </nav>
-    <div class="lang-selector">
-        <button class="lang-btn">🌍</button>
+    <div class="nav-right">
+      <a class="pill" id="totalPlayersBox" href="index.html#status"><span class="dot"></span><b>0</b> <span class="lbl">Online</span></a>
+      <div class="lang-selector">
+        <button class="lang-btn" aria-label="Language">🌍</button>
         <div class="lang-dropdown" id="languageList"></div>
+      </div>
+      <button class="menu-btn" aria-label="Menu">☰</button>
     </div>
+  </div>
 </header>
 
-<!-- NORMAL HERO -->
+
+<!-- ═══ HERO ═══ -->
 <section id="normalHero" class="hero">
-    <h1 data-key="title">Dragon's Dogma Online</h1>
-    <p data-key="subtitle">Biggest Server • Custom Content • Hardcore</p>
-    <a href="https://discord.gg/ub8Newzh95" target="_blank" rel="noopener" class="discord-btn">Join our Discord</a>
+  <div class="hero-bg"></div>
+  <div class="container">
+    <span class="eyebrow">Season 3.1 • Chapter 1: The Void</span>
+    <h1><span data-key="title">Dragon's Dogma Online</span></h1>
+    <p class="lead"><span data-key="subtitle">Biggest Server • Custom Content • Hardcore</span><br>
+      <span style="color:var(--muted);font-size:16px" data-key="rw_heroLead"></span></p>
+    <div class="hero-ctas">
+      <a href="howtoplay.html" class="btn btn-gold">▶ <span data-key="howToPlay">How To Play</span></a>
+      <a href="https://discord.gg/ub8Newzh95" target="_blank" rel="noopener" class="btn btn-discord" data-key="rw_joinDiscord">Join our Discord</a>
+      <a href="custom.html" class="btn btn-ghost" data-key="customFeatures">Custom Features</a>
+    </div>
+  </div>
 </section>
 
-<!-- ANNIVERSARY HERO -->
-<div id="annivHero" style="position:relative;overflow:hidden;">
-    <div class="anniv-hero">
-        <!-- Emblem: cropped from 3rd_annivb.png via CSS -->
-        <div class="anniv-emblem-wrap">
-            <img src="anniv_emblem.png" alt="3rd Anniversary Emblem">
-        </div>
-        <div class="anniv-title">DOGMA FESTIVAL</div>
-        <div class="anniv-sub">✦ THIRD ANNIVERSARY ✦</div>
-        <div class="anniv-tag">3 YEARS OF ADVENTURE • THANK YOU, ARISENS</div>
-
-        <!-- Countdown / Open button -->
-        <div class="countdown-box" id="countdownBox">
-            <div class="countdown-label">🎉 FESTIVAL OPENS IN</div>
-            <div class="countdown-timer" id="countdownTimer">··d ··h ··m ··s</div>
-            <div class="countdown-date">29 MAY 2026 · 22:30 CEST</div>
-        </div>
-        <a id="festOpenBtn" href="festival.html" style="display:none;padding:14px 40px;background:linear-gradient(135deg,#c8a75d,#ffd700);color:#0a0b14;font-family:'Cinzel',serif;font-size:14px;font-weight:700;letter-spacing:3px;text-decoration:none;margin-top:10px;"
-           onmouseover="this.style.boxShadow='0 0 28px rgba(255,215,0,.5)'"
-           onmouseout="this.style.boxShadow='none'">🎉 JOIN THE FESTIVAL</a>
-
-        <a href="https://discord.gg/ub8Newzh95" target="_blank" rel="noopener" class="discord-btn">Join our Discord</a>
-    </div>
+<!-- ═══ ANNIVERSARY HERO (Toggle oben) ═══ -->
+<div id="annivHero">
+  <div class="anniv-hero">
+    <div class="anniv-emblem-wrap"><img src="anniv_emblem.png" alt="3rd Anniversary Emblem"></div>
+    <div class="anniv-title">DOGMA FESTIVAL</div>
+    <div class="anniv-sub">✦ THIRD ANNIVERSARY ✦</div>
+    <div class="countdown-box" id="countdownBox"><div class="countdown-timer" id="countdownTimer">··d ··h ··m ··s</div></div>
+    <a id="festOpenBtn" href="festival.html" class="btn btn-gold" style="display:none">🎉 JOIN THE FESTIVAL</a>
+    <a href="https://discord.gg/ub8Newzh95" target="_blank" rel="noopener" class="btn btn-discord">Join our Discord</a>
+  </div>
 </div>
 
+<!-- ═══ NEWS ═══ -->
 <section id="news" class="section">
-    <h2 data-key="newsTitle">Latest News</h2>
-    <div class="news-row">
-    <a href="news-s31.html" class="card news-feature" id="s31Card">
-        <div class="nf-tag">SEASON 3.1 • CHAPTER 1</div>
-        <h3 id="s31Title">Season 3.1 &amp; Chapter 1 [The Void]</h3>
-        <p id="s31Text">All information about the next big update.</p>
-        <div class="nf-date" id="s31Date"></div>
-        <div class="nf-rel" id="s31Rel"></div>
-        <span class="nf-more" id="s31More">Read more</span>
-    </a>
-    <a href="news-s31-patch.html" class="card news-feature" id="s31pCard">
-        <div class="nf-tag" id="s31pTag">SEASON 3.1 • PATCH NOTES</div>
-        <h3 id="s31pTitle">Season 3.1 Launch – Patch Notes</h3>
-        <p id="s31pText">Everything that didn't fit into the S3.1 post – plus a big announcement!</p>
-        <div class="nf-date" id="s31pDate"></div>
-        <div class="nf-rel" id="s31pRel"></div>
-        <span class="nf-more" id="s31pMore">Read more</span>
-    </a>
+  <div class="container">
+    <div class="section-head reveal">
+      <div><span class="kicker">News</span><h2 data-key="newsTitle">Latest News</h2></div>
+      <a href="news-s31.html" class="btn btn-ghost btn-sm">Season 3.1 →</a>
     </div>
-    <div class="news-row">
-    <a href="news-xmas.html" class="card news-feature" id="xmasCard">
-        <div class="nf-tag" id="xmasTag">XMAS EVENT • SEASONAL</div>
-        <h3 id="xmasTitle">Xmas Event 2026</h3>
-        <p id="xmasText">New furniture, new fashion and 2 new quests from Santa – Merry Christmas!</p>
-        <div class="nf-date" id="xmasDate"></div>
-        <div class="nf-rel" id="xmasRel"></div>
-        <span class="nf-more" id="xmasMore">Read more</span>
-    </a>
+    <div class="grid grid-3">
+      <a href="news-xmas.html" class="card news-feature reveal" id="xmasCard">
+        <div class="media" style="background-image:url('img/rw/xmas.jpg')"></div>
+        <div class="body">
+          <span class="tag event" id="xmasTag">XMAS EVENT • SEASONAL</span>
+          <h3 id="xmasTitle">Xmas Event 2026</h3>
+          <p id="xmasText">New furniture, new fashion and 2 new quests from Santa, Merry Christmas!</p>
+          <div class="meta"><span><span id="xmasDate"></span> <span id="xmasRel" style="color:var(--dim)"></span></span><span class="more" id="xmasMore">Read more →</span></div>
+        </div>
+      </a>
+      <a href="news-s31.html" class="card news-feature reveal" id="s31Card">
+        <div class="media" style="background-image:url('img/rw/exm.jpg')"></div>
+        <div class="body">
+          <span class="tag new">SEASON 3.1 • CHAPTER 1</span>
+          <h3 id="s31Title">Season 3.1 &amp; Chapter 1 [The Void]</h3>
+          <p id="s31Text">All information about the next big update.</p>
+          <div class="meta"><span><span id="s31Date"></span> <span id="s31Rel" style="color:var(--dim)"></span></span><span class="more" id="s31More">Read more →</span></div>
+        </div>
+      </a>
+      <a href="news-s31-patch.html" class="card news-feature reveal" id="s31pCard">
+        <div class="media" style="background-image:url('img/rw/mandragora.jpg')"></div>
+        <div class="body">
+          <span class="tag" id="s31pTag">SEASON 3.1 • PATCH NOTES</span>
+          <h3 id="s31pTitle">Season 3.1 Launch: Patch Notes</h3>
+          <p id="s31pText">Everything that didn't fit into the S3.1 post, plus a big announcement!</p>
+          <div class="meta"><span><span id="s31pDate"></span> <span id="s31pRel" style="color:var(--dim)"></span></span><span class="more" id="s31pMore">Read more →</span></div>
+        </div>
+      </a>
     </div>
+  </div>
 </section>
 
-<section id="status" class="section">
-    <h2 data-key="serverStatusTitle">Server Status</h2>
-    <div id="serverStatusContainer"></div>
+<!-- ═══ HIGHLIGHTS ═══ -->
+<section class="section" style="padding-top:20px">
+  <div class="container">
+    <div class="section-head reveal">
+      <div><span class="kicker" data-key="rw_whyKicker">Only on Revival</span><h2 data-key="rw_whyTitle">Why play on DDON Revival?</h2>
+      <p data-key="rw_whyText">Everything the original game had, and a lot it never got.</p></div>
+      <a href="custom.html" class="btn btn-ghost btn-sm"><span data-key="customFeatures">Custom Features</span> →</a>
+    </div>
+    <div class="grid grid-3">
+      <a href="custom.html#master" class="card reveal"><div class="media" style="background-image:url('img/rw/s31.jpg')"></div><div class="body">
+        <span class="tag" data-key="rw_tagProg">Progression</span><h3 data-key="rw_mrTitle">Master Rank and Master Perks</h3>
+        <p data-key="rw_hiMr"></p></div></a>
+      <a href="custom.html#endgame" class="card reveal"><div class="media" style="background-image:url('img/rw/epitaph.jpg')"></div><div class="body">
+        <span class="tag" data-key="rw_tagEndgame">Endgame</span><h3 data-key="rw_bbmT">Bitterblack Maze 3.0</h3>
+        <p data-key="rw_bbmD"></p></div></a>
+      <a href="custom.html#void" class="card reveal"><div class="media" style="background-image:url('img/rw/relic.jpg')"></div><div class="body">
+        <span class="tag">Chapter 1</span><h3 data-key="rw_hiRelicT">Relic Weapons and The Void</h3>
+        <p data-key="rw_hiRelicD"></p></div></a>
+      <a href="custom.html#hydra" class="card reveal"><div class="media" style="background-image:url('img/rw/hydra.jpg')"></div><div class="body">
+        <span class="tag new" data-key="rw_tagNew">New</span><h3 data-key="rw_hydraT">Hydra</h3>
+        <p data-key="rw_hydraAvail"></p></div></a>
+      <a href="custom.html#fashion" class="card reveal"><div class="media" style="background-image:url('img/rw/transmog.jpg')"></div><div class="body">
+        <span class="tag" data-key="rw_tagFashion">Fashion</span><h3 data-key="rw_hiFashionT">Transmog and Fashion Shop</h3>
+        <p data-key="rw_hiFashionD"></p></div></a>
+      <a href="custom.html#comfort" class="card reveal"><div class="media" style="background-image:url('img/rw/storage.jpg')"></div><div class="body">
+        <span class="tag" data-key="rw_tagComfort">Comfort</span><h3 data-key="rw_storT">Expanded Storage</h3>
+        <p data-key="rw_storD"></p></div></a>
+    </div>
+
+    <div class="hc-band reveal" style="margin-top:28px">
+      <div><span class="kicker" data-key="rw_hcKicker">Only on DDON Revival</span>
+        <h2 data-key="hcTitle">Hardcore Mode</h2>
+        <p data-key="hcFullDescription"></p>
+        <p class="hc-how"><code>/hc on</code> <span data-key="rw_hcHow"></span></p></div>
+      <a href="leaderboard.html" class="btn btn-ghost"><span data-key="rw_hcBtn">Hardcore Leaderboard</span> →</a>
+    </div>
+  </div>
 </section>
 
-<footer>2023 DDON Revival • Unofficial Fan Project</footer>
+<!-- ═══ SERVER STATUS ═══ -->
+<section id="status" class="section" style="padding-top:20px">
+  <div class="container">
+    <div class="section-head reveal">
+      <div><span class="kicker">Live</span><h2 data-key="serverStatusTitle">Server Status</h2></div>
+      <div class="pill" style="font-size:14px"><span class="dot"></span><span data-key="totalPlayers">Total Players Online</span>: <b id="statusTotal">0</b></div>
+    </div>
+    <div class="status-grid" id="serverStatusContainer"></div>
+  </div>
+</section>
+
+<!-- ═══ CTA ═══ -->
+<section class="section" style="padding-top:10px">
+  <div class="container">
+    <div class="cta-band reveal">
+      <div><h2 data-key="rw_ctaHome">Your adventure starts now.</h2><p data-key="rw_ctaHomeText">Download the launcher, create your Arisen and join thousands of players in Lestania.</p></div>
+      <div class="hero-ctas">
+        <a href="howtoplay.html" class="btn btn-gold" data-key="howToPlay">How To Play</a>
+        <a href="https://discord.gg/ub8Newzh95" target="_blank" rel="noopener" class="btn btn-discord">Discord</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container foot">
+    <div>2023 DDON Revival • Unofficial Fan Project</div>
+    <nav>
+      <a href="howtoplay.html" data-key="howToPlay">How To Play</a>
+      <a href="wiki.html" data-key="wiki">Wiki</a>
+      <a href="leaderboard.html" data-key="leaderboard">Leaderboard</a>
+      <a href="https://discord.gg/ub8Newzh95" target="_blank" rel="noopener">Discord</a>
+    </nav>
+  </div>
+</footer>
+
 
 <script src="translations.js"></script>
+<script src="js/revival-i18n.js?v=1"></script>
 <script src="news/s31/common.js"></script>
 <script src="news/s31/patch/card.js?v=2"></script>
 <script src="news/xmas/card.js?v=1"></script>
+<script src="js/revival.js?v=2"></script>
 <script>
-/* ── Sparks ── */
-const pCont = document.getElementById('particles');
-for(let i=0;i<40;i++){
-    const s=document.createElement('div'); s.className='spark';
-    s.style.left=Math.random()*100+'vw';
-    s.style.animationDuration=(5+Math.random()*5)+'s';
-    s.style.animationDelay=Math.random()*5+'s';
-    pCont.appendChild(s);
-}
-
-/* ── Apply design toggle ── */
+/* ── Anniversary-Toggle ── */
 if(Anniversary_Design){
-    document.getElementById('normalHero').style.display = 'none';
-    document.getElementById('annivHero').style.display  = 'block';
-
-    // Gold floating particles in anniversary hero
-    const hero = document.getElementById('annivHero');
-    for(let i=0;i<20;i++){
-        const p=document.createElement('div'); p.className='gp';
-        const sz=3+Math.random()*5;
-        p.style.cssText=`width:${sz}px;height:${sz}px;left:${Math.random()*100}%;bottom:0;animation-duration:${3+Math.random()*4}s;animation-delay:${Math.random()*5}s;`;
-        hero.appendChild(p);
-    }
-
-    /* ── Countdown ── */
-    const OPEN = new Date('2026-05-29T20:30:00Z'); // 22:30 CEST
-    function tick(){
-        const diff = OPEN - Date.now();
-        if(diff <= 0){
-            document.getElementById('countdownBox').style.display = 'none';
-            document.getElementById('festOpenBtn').style.display  = 'inline-block';
-            return;
-        }
-        const d=Math.floor(diff/86400000);
-        const h=Math.floor(diff%86400000/3600000);
-        const m=Math.floor(diff%3600000/60000);
-        const s=Math.floor(diff%60000/1000);
-        const p=n=>String(n).padStart(2,'0');
-        document.getElementById('countdownTimer').textContent=`${p(d)}d ${p(h)}h ${p(m)}m ${p(s)}s`;
-    }
-    tick(); setInterval(tick,1000);
-} else {
-    document.getElementById('normalHero').style.display = 'block';
-    document.getElementById('annivHero').style.display  = 'none';
+  document.getElementById('normalHero').style.display='none';
+  document.getElementById('annivHero').style.display='block';
+  const OPEN=new Date('2026-05-29T20:30:00Z');
+  function tick(){
+    const diff=OPEN-Date.now();
+    if(diff<=0){document.getElementById('countdownBox').style.display='none';document.getElementById('festOpenBtn').style.display='inline-flex';return;}
+    const p=n=>String(n).padStart(2,'0');
+    document.getElementById('countdownTimer').textContent=`${p(Math.floor(diff/864e5))}d ${p(Math.floor(diff%864e5/36e5))}h ${p(Math.floor(diff%36e5/6e4))}m ${p(Math.floor(diff%6e4/1e3))}s`;
+  }
+  tick(); setInterval(tick,1000);
 }
 
-/* ── Language ── */
-/* ── S3.1 news card (texts + release time in the viewer's own time zone) ── */
+/* ── News-Karten (Texte + Release-Zeit in der Zeitzone des Besuchers) ── */
 function renderS31Card(lang){
-    if(!window.S31) return;
-    const c=S31.CARD[lang]||S31.CARD.en;
-    document.getElementById('s31Title').textContent=c.title;
-    document.getElementById('s31Text').textContent=c.text;
-    document.getElementById('s31More').textContent=c.more+' →';
-    document.getElementById('s31Date').textContent=S31.releaseDate(lang);
-    document.getElementById('s31Rel').textContent=S31.releaseRelative(lang);
-    /* second card: S3.1 launch patch notes (same release date) */
-    if(window.S31P){
-        const p=S31P.CARD[lang]||S31P.CARD.en;
-        document.getElementById('s31pTag').textContent=p.tag;
-        document.getElementById('s31pTitle').textContent=p.title;
-        document.getElementById('s31pText').textContent=p.text;
-        document.getElementById('s31pMore').textContent=p.more+' →';
-        document.getElementById('s31pDate').textContent=S31.releaseDate(lang);
-        document.getElementById('s31pRel').textContent=S31.releaseRelative(lang);
-    }
-    /* third card: Xmas event (starts together with the S3.1 launch) */
-    if(window.XMAS){
-        const x=XMAS.CARD[lang]||XMAS.CARD.en;
-        document.getElementById('xmasTag').textContent=x.tag;
-        document.getElementById('xmasTitle').textContent=x.title;
-        document.getElementById('xmasText').textContent=x.text;
-        document.getElementById('xmasMore').textContent=x.more+' →';
-        document.getElementById('xmasDate').textContent=S31.releaseDate(lang);
-        document.getElementById('xmasRel').textContent=S31.releaseRelative(lang);
-    }
+  if(!window.S31) return;
+  // Gedankenstriche aus den Kartentexten entfernen (Titel ':' , Text ',')
+  const nd=(v,title)=>String(v).replace(/\s*(――|——|—|–)\s*/g, title?': ':(lang==='jp'?'、':lang==='zh'?'，':', '));
+  const set=(id,v)=>{const e=document.getElementById(id); if(!e) return; e.textContent=nd(v,/Title$/.test(id));};
+  const c=S31.CARD[lang]||S31.CARD.en;
+  set('s31Title',c.title); set('s31Text',c.text); set('s31More',c.more+' →');
+  set('s31Date',S31.releaseDate(lang)); set('s31Rel',S31.releaseRelative(lang));
+  if(window.S31P){const p=S31P.CARD[lang]||S31P.CARD.en;
+    set('s31pTag',p.tag); set('s31pTitle',p.title); set('s31pText',p.text); set('s31pMore',p.more+' →');
+    set('s31pDate',S31.releaseDate(lang)); set('s31pRel',S31.releaseRelative(lang));}
+  if(window.XMAS){const x=XMAS.CARD[lang]||XMAS.CARD.en;
+    set('xmasTag',x.tag); set('xmasTitle',x.title); set('xmasText',x.text); set('xmasMore',x.more+' →');
+    set('xmasDate',S31.releaseDate(lang)); set('xmasRel',S31.releaseRelative(lang));}
 }
-setInterval(()=>renderS31Card(localStorage.getItem('lang')||'en'),60000);
+RV.hooks.push(renderS31Card);
+RV.hooks.push(()=>renderStatus());
+setInterval(()=>renderS31Card(RV.lang()),60000);
 
-function setLanguage(lang){
-    renderS31Card(lang);
-    const t=translations&&translations[lang]; if(!t) return;
-    document.querySelectorAll('[data-key]').forEach(el=>{
-        const k=el.getAttribute('data-key'); if(t[k]) el.textContent=t[k];
-    });
-    localStorage.setItem('lang',lang);
-    loadServerStatus();
+/* ── Server-Status-Kacheln ── */
+function renderStatus(){
+  const data=RV.status; if(!data) return;
+  const t=RV.t(), c=document.getElementById('serverStatusContainer'); c.innerHTML='';
+  const ids=Object.keys(RV.channels), counts=ids.map(id=>{const ch=data.find(x=>+x.server_id===+id);return ch?(+ch.players||0):0;});
+  const max=Math.max(10,...counts);
+  ids.forEach((id,i)=>{
+    const d=document.createElement('div'); d.className='chan';
+    d.innerHTML=`<div class="top"><span>${RV.channels[id]}</span><small>🟢 ${t.online||'Online'}</small></div>
+      <div class="n">${counts[i]} <small style="font-family:var(--body);font-size:12px;color:var(--dim)">${t.playersLabel||'Players'}</small></div>
+      <div class="bar"><i style="width:${Math.round(counts[i]/max*100)}%"></i></div>`;
+    c.appendChild(d);
+  });
+  document.getElementById('statusTotal').textContent=RV.total;
 }
-if(typeof languages!=='undefined'){
-    languages.forEach(l=>{
-        const d=document.createElement('div');
-        d.innerHTML=`${l.flag} ${l.name}`;
-        d.onclick=()=>setLanguage(l.code);
-        document.getElementById('languageList').appendChild(d);
-    });
-}
-setLanguage(localStorage.getItem('lang')||'en');
-
-/* ── Server Status ── */
-async function loadServerStatus(){
-    try{
-        const t=(translations&&translations[localStorage.getItem('lang')||'en'])||{};
-        const data=await(await fetch('https://api.ddon.org/api/channel-status',{credentials:'include'})).json();
-        const c=document.getElementById('serverStatusContainer'); c.innerHTML='';
-        const names={11:'Channel 1',20:'Channel 2',30:'Channel 3',40:'Channel 4',50:'Channel 5',60:'Channel 6',70:'Channel 7',80:'Channel 8',90:'Collab',100:'Custom Enemy',110:'Boss Rush'};
-        let total=0;
-        Object.keys(names).forEach(id=>{
-            const ch=data.find(x=>parseInt(x.server_id)===parseInt(id));
-            const pl=ch?parseInt(ch.players):0; total+=pl;
-            const div=document.createElement('div'); div.className='card';
-            div.innerHTML=`<h3>${names[id]}</h3><p>🟢 ${t.online||'Online'}</p><p>${t.playersLabel||'Players'}: ${pl}</p>`;
-            c.appendChild(div);
-        });
-        document.getElementById('totalPlayersBox').textContent=(t.totalPlayers||'Total Players Online')+': '+total;
-    }catch(e){console.error(e);}
-}
-loadServerStatus(); setInterval(loadServerStatus,5000);
+document.addEventListener('rv:status',renderStatus);
 </script>
-<script src="xmas.js?v=1"></script>
+<script src="xmas.js?v=2"></script>
 </body>
 </html>

@@ -3,229 +3,186 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>How To Play - DDON Revival</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
-
+<title>How To Play | DDON Revival</title>
+<meta name="description" content="How to install Dragon's Dogma Online with the DDON Revival launcher: download, account, server, settings, mods and your first steps.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src https://api.ddon.org; img-src 'self' data:;">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/revival.css?v=3">
 <style>
-body{
-    margin:0;
-    font-family:'Cinzel', serif;
-    color:#e6e6e6;
-    background:
-        linear-gradient(rgba(15,15,20,0.95), rgba(15,15,20,0.95)),
-        url("ddon-bg.jpg") center/cover no-repeat fixed;
-}
-
-/* HEADER */
-header{
-    background:#1b1b25;
-    padding:25px;
-    border-bottom:2px solid #c8a75d;
-    text-align:center;
-}
-
-h1{
-    color:#c8a75d;
-    margin:0;
-}
-
-/* LANGUAGE SELECT */
-#languageSelector{
-    margin-top:15px;
-    padding:6px 10px;
-    background:#111;
-    color:#c8a75d;
-    border:1px solid #c8a75d;
-}
-
-/* CONTAINER */
-.container{
-    max-width:1000px;
-    margin:60px auto;
-    padding:20px;
-}
-
-/* SECTION */
-.section{
-    margin-bottom:80px;
-}
-
-.section h2{
-    display:flex;
-    align-items:center;
-    gap:15px;
-    font-size:22px;
-    border-bottom:1px solid #2a2a35;
-    padding-bottom:10px;
-}
-
-/* STEP BOX */
-.step-box{
-    background:#c8a75d;
-    color:#0f0f14;
-    padding:6px 12px;
-    font-weight:bold;
-    border-radius:4px;
-}
-
-/* BOX */
-.box{
-    background:#1b1b25;
-    padding:20px;
-    border:1px solid #2a2a35;
-    margin-top:15px;
-    border-radius:6px;
-}
-
-/* BUTTON */
-.download-btn{
-    display:inline-block;
-    padding:10px 20px;
-    border:2px solid #c8a75d;
-    color:#c8a75d;
-    text-decoration:none;
-    transition:0.3s;
-    margin-top:8px;
-}
-
-.download-btn:hover{
-    background:#c8a75d;
-    color:#0f0f14;
-    transform:translateY(-2px);
-}
+.steps{display:flex;flex-direction:column;gap:22px;max-width:980px}
+.step{display:grid;grid-template-columns:56px minmax(0,1fr);gap:18px;background:linear-gradient(180deg,var(--surface),var(--bg2));border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.num{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;font:700 22px var(--head);color:#1a1408;background:linear-gradient(180deg,var(--gold3),var(--gold))}
+.step h2{font-size:22px;color:#fff;margin:6px 0 10px}
+.step p{color:#c9cdd4;margin:0 0 12px;max-width:72ch}
+.step .warn{color:#e8b4a0;font-size:14px;background:rgba(224,87,79,.08);border:1px solid rgba(224,87,79,.25);border-radius:10px;padding:10px 14px}
+.step .tip{color:#cfe8d8;font-size:14px;background:rgba(78,192,122,.08);border:1px solid rgba(78,192,122,.25);border-radius:10px;padding:10px 14px}
+.step .alt{margin-top:16px;border-top:1px solid var(--line);padding-top:16px}
+.step .alt h3{font-size:17px;color:var(--gold2);margin:0 0 8px}
+.shot{margin-top:14px;border:1px solid var(--line);border-radius:10px;max-width:100%;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.shots{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-start}
+.dl{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 12px}
+.btn[aria-disabled="true"]{opacity:.55;pointer-events:none}
+@media (max-width:600px){.step{grid-template-columns:1fr;padding:20px}.num{width:40px;height:40px;font-size:18px}}
 </style>
 </head>
-
 <body>
 
+<div id="particles"></div>
+
 <header>
-    <h1 id="howTitle"></h1>
-    <select id="languageSelector"></select>
+  <div class="container nav-wrap">
+    <h2><a href="index.html">DDON Revival</a></h2>
+    <nav class="main" id="ddon-global-nav">
+      <a href="index.html" data-key="home">Home</a>
+      <a href="index.html#news" data-key="news">News</a>
+      <a href="index.html#status" data-key="status">Server Status</a>
+      <a href="leaderboard.html" data-key="leaderboard">Leaderboard</a>
+      <a href="howtoplay.html" data-key="howToPlay" class="active">How To Play</a>
+      <a href="wiki.html" data-key="wiki">Wiki</a>
+      <a href="custom.html" data-key="customFeatures">Custom Features</a>
+      <a href="login.html" class="nav-login">Login</a>
+    </nav>
+    <div class="nav-right">
+      <a class="pill" id="totalPlayersBox" href="index.html#status"><span class="dot"></span><b>0</b> <span class="lbl">Online</span></a>
+      <div class="lang-selector">
+        <button class="lang-btn" aria-label="Language">🌍</button>
+        <div class="lang-dropdown" id="languageList"></div>
+      </div>
+      <button class="menu-btn" aria-label="Menu">☰</button>
+    </div>
+  </div>
 </header>
 
+
+<section class="page-hero">
+  <div class="container">
+    <span class="kicker">DDON Revival</span>
+    <h1 data-key="howToPlay">How To Play</h1>
+    <p data-key="rw_htIntro">From the download to your first steps in Lestania.</p>
+  </div>
+</section>
+
+<main class="section" style="padding-top:36px">
 <div class="container">
+<div class="steps">
 
-<div class="section">
-<h2><span class="step-box">1</span> <span id="step1Title"></span></h2>
-<p id="step1Text"></p>
+  <!-- 1 Download (Texte unveraendert aus translations.js) -->
+  <div class="step reveal"><div class="num">1</div><div>
+    <h2 id="s1t">Downloading</h2>
+    <p id="s1x"></p>
+    <div class="dl">
+      <a id="fullClientLink" class="btn btn-gold btn-sm" target="_blank" rel="noopener"><span id="fullClientText">Download Full Client</span></a>
+      <a id="multipartLink" class="btn btn-ghost btn-sm" target="_blank" rel="noopener"><span id="multipartText">Download Multipart Version</span></a>
+    </div>
+    <p class="warn" id="quota"></p>
+    <p class="tip" data-key="rw_ht1b"></p>
+  </div></div>
 
-<div class="box">
-    <p>
-        <strong id="fullClientText"></strong><br>
-        <a id="fullClientLink" target="_blank" class="download-btn">Download</a>
-    </p>
+  <!-- 2 Entpacken (unveraendert) -->
+  <div class="step reveal"><div class="num">2</div><div>
+    <h2 id="s2t">Unzipping</h2>
+    <p id="s2x"></p>
+    <p class="warn" id="unzipWarn"></p>
+    <img class="shot" src="fatal-error.png" alt="">
+  </div></div>
 
-    <p>
-        <strong id="multipartText"></strong><br>
-        <a id="multipartLink" target="_blank" class="download-btn">Download</a>
-    </p>
-</div>
-</div>
+  <!-- 3 Neuer Launcher -->
+  <div class="step reveal"><div class="num">3</div><div>
+    <h2 data-key="rw_ht3T">Starting the new launcher</h2>
+    <div class="dl"><a id="launcherLink" class="btn btn-gold btn-sm" href="#"><span id="launcherBtn" data-key="rw_htDl">Download launcher</span></a></div>
+    <p data-key="rw_ht3a"></p>
+    <img class="shot" src="img/howto/launcher_main.jpg" alt="DDON Revival Launcher">
+    <div class="alt">
+      <h3 data-key="rw_ht3bT">No game yet? Let the launcher download it</h3>
+      <p data-key="rw_ht3b"></p>
+    </div>
+  </div></div>
 
-<div class="section">
-<h2><span class="step-box">2</span> <span id="step2Title"></span></h2>
-<p id="step2Text"></p>
-<div style="margin-top:25px;">
-    <img src="fatal-error.png" style="max-width:100%; border:1px solid #2a2a35;">
-</div>
-</div>
+  <!-- 4 Account -->
+  <div class="step reveal"><div class="num">4</div><div>
+    <h2 data-key="rw_ht4T">Creating an account</h2>
+    <p data-key="rw_ht4"></p>
+    <img class="shot" src="img/howto/launcher_account.png" alt="Create account" style="width:429px">
+  </div></div>
 
-<div class="section">
-<h2><span class="step-box">3</span> <span id="step3Title"></span></h2>
-<p id="step3Text"></p>
-<div style="margin-top:25px;">
-    <img src="DDO_Launcher.png" style="max-width:100%; border:1px solid #2a2a35;">
-</div>
-</div>
+  <!-- 5 Server -->
+  <div class="step reveal"><div class="num">5</div><div>
+    <h2 data-key="rw_ht5T">Choosing a server</h2>
+    <p data-key="rw_ht5"></p>
+    <img class="shot" src="img/howto/launcher_server.png" alt="Server" style="width:326px">
+  </div></div>
 
-<div class="section">
-<h2><span class="step-box">4</span> <span id="step4Title"></span></h2>
-<p id="step4Text"></p>
-<div style="margin-top:25px;">
-    <img src="connection.png" style="max-width:100%; border:1px solid #2a2a35;">
-</div>
-</div>
+  <!-- 6 Einstellungen -->
+  <div class="step reveal"><div class="num">6</div><div>
+    <h2 data-key="rw_ht6T">Settings</h2>
+    <p data-key="rw_ht6"></p>
+    <img class="shot" src="img/howto/launcher_settings.png" alt="Settings" style="width:652px">
+  </div></div>
 
-<div class="section">
-<h2><span class="step-box">5</span> <span id="step5Title"></span></h2>
-<p id="step5Text"></p>
-</div>
+  <!-- 7 Mods -->
+  <div class="step reveal"><div class="num">7</div><div>
+    <h2 data-key="rw_ht7T">Mods</h2>
+    <p data-key="rw_ht7"></p>
+    <img class="shot" src="img/howto/launcher_mods.png" alt="Mods" style="width:729px">
+  </div></div>
 
-<div class="section">
-<h2><span class="step-box">6</span> <span id="step6Title"></span></h2>
-<p id="step6Text"></p>
-<div style="margin-top:25px;">
-    <img src="click.png" style="max-width:200px; border:1px solid #2a2a35;">
-</div>
-</div>
+  <!-- 8 Login -->
+  <div class="step reveal"><div class="num">8</div><div>
+    <h2 data-key="rw_ht8T">Logging in and playing</h2>
+    <p data-key="rw_ht8"></p>
+  </div></div>
 
-<div class="section">
-<h2><span class="step-box">7</span> <span id="step7Title"></span></h2>
-<p id="step7Text"></p>
-</div>
+  <!-- 9 Erste Schritte (Text unveraendert aus translations.js) -->
+  <div class="step reveal"><div class="num">9</div><div>
+    <h2 id="s9t">Beginning the Game</h2>
+    <p id="s9x"></p>
+    <p class="tip"><span data-key="rw_ht9b"></span><br><a href="custom.html#commands" style="font-weight:600">→ <span data-key="rw_cmdTitle">Chat Commands</span></a></p>
+  </div></div>
 
 </div>
+</div>
+</main>
+
+<footer>
+  <div class="container foot">
+    <div>2023 DDON Revival • Unofficial Fan Project</div>
+    <nav>
+      <a href="howtoplay.html" data-key="howToPlay">How To Play</a>
+      <a href="wiki.html" data-key="wiki">Wiki</a>
+      <a href="leaderboard.html" data-key="leaderboard">Leaderboard</a>
+      <a href="https://discord.gg/ub8Newzh95" target="_blank" rel="noopener">Discord</a>
+    </nav>
+  </div>
+</footer>
+
 
 <script src="translations.js"></script>
+<script src="js/revival-i18n.js?v=3"></script>
+<script src="js/revival.js?v=2"></script>
 <script>
+/* Download-Link fuer den neuen Launcher: hier eintragen, sobald er feststeht. */
+const LAUNCHER_URL = "";
 
-const selector = document.getElementById("languageSelector");
-
-window.languages.forEach(lang=>{
-    const option = document.createElement("option");
-    option.value = lang.code;
-    option.textContent = `${lang.flag} ${lang.name}`;
-    selector.appendChild(option);
-});
-
-function setLanguage(code){
-
-    const t = window.translations[code];
-    if(!t) return;
-
-    const ht = t.howto || {};
-
-    document.getElementById("howTitle").textContent = t.howToPlay || "How To Play";
-
-    document.getElementById("step1Title").textContent = ht.step1Title || "";
-    document.getElementById("step1Text").textContent = ht.step1Text || "";
-
-    document.getElementById("step2Title").textContent = ht.step2Title || "";
-    document.getElementById("step2Text").textContent = ht.step2Text || "";
-
-    document.getElementById("step3Title").textContent = ht.step3Title || "";
-    document.getElementById("step3Text").textContent = ht.step3Text || "";
-
-    document.getElementById("step4Title").textContent = ht.step4Title || "";
-    document.getElementById("step4Text").textContent = ht.step4Text || "";
-
-    document.getElementById("step5Title").textContent = ht.step5Title || "";
-    document.getElementById("step5Text").textContent = ht.step5Text || "";
-
-    document.getElementById("step6Title").textContent = ht.step6Title || "";
-    document.getElementById("step6Text").textContent = ht.step6Text || "";
-
-    document.getElementById("step7Title").textContent = ht.step7Title || "";
-    document.getElementById("step7Text").textContent = ht.step7Text || "";
-
-    document.getElementById("fullClientText").textContent = ht.fullClient || "Full Client";
-    document.getElementById("multipartText").textContent = ht.multiClient || "Multipart";
-
-    if(t.downloadLinks){
-        document.getElementById("fullClientLink").href = t.downloadLinks.full || "#";
-        document.getElementById("multipartLink").href = t.downloadLinks.multi || "#";
-    }
+function renderHowTo(){
+  const t = RV.t(), en = (window.translations && translations.en) || {};
+  const h = t.howto || en.howto || {}, he = en.howto || {};
+  const g = k => h[k] || he[k] || '';
+  const noNum = s => String(s).replace(/^\s*[0-9]️?⃣\s*/, '');   // "1️⃣ Downloading" -> "Downloading"
+  const set = (id, v) => { const e = document.getElementById(id); if (e) e.textContent = v; };
+  set('s1t', noNum(g('step1Title'))); set('s1x', g('step1Text'));
+  set('fullClientText', g('fullClient')); set('multipartText', g('multiClient')); set('quota', g('quotaInfo'));
+  set('s2t', noNum(g('step2Title'))); set('s2x', g('step2Text')); set('unzipWarn', g('unzipWarning'));
+  set('s9t', noNum(g('step7Title'))); set('s9x', g('step7Text'));
+  const links = t.downloadLinks || en.downloadLinks || {};
+  document.getElementById('fullClientLink').href = links.full || '#';
+  document.getElementById('multipartLink').href = links.multi || '#';
+  const ll = document.getElementById('launcherLink');
+  if (LAUNCHER_URL) { ll.href = LAUNCHER_URL; ll.removeAttribute('aria-disabled'); set('launcherBtn', t.rw_htDl); }
+  else { ll.setAttribute('aria-disabled', 'true'); set('launcherBtn', t.rw_htSoon); }
 }
-
-selector.addEventListener("change", e=>{
-    setLanguage(e.target.value);
-});
-
-setLanguage("en");
-
+RV.hooks.push(renderHowTo);
 </script>
-
-<script src="js/navbar.js"></script>
+<script src="xmas.js?v=2"></script>
 </body>
 </html>

@@ -6,7 +6,8 @@
    Included on: index.html, news-s31.html, news-s31-patch.html,
    news-xmas.html, mandragora.html  (<script src="xmas.js"></script>)
    Everything is drawn by code (canvas / CSS / inline SVG), no images. */
-var XMAS_DESIGN = true;
+// Automatisch jedes Jahr vom 1.12. bis 31.12. (Monat 11 = Dezember). Zum Testen: true / false.
+var XMAS_DESIGN = (new Date().getMonth() === 11);
 
 (function () {
     if (!XMAS_DESIGN) return;

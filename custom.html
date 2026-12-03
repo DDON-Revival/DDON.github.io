@@ -1,393 +1,318 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Custom Features - DDON Revival</title>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
-
+<title>Custom Features | DDON Revival</title>
+<meta name="description" content="All server exclusive features of DDON Revival: Chapter 1 The Void, Master Rank, Hydra, Exclusive Hardcore Mode, BBM 3.0, Transmog and more.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src https://api.ddon.org; img-src 'self' data:;">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/revival.css?v=2">
 <style>
-
-/* ================= GLOBAL ================= */
-
-body{
-    margin:0;
-    font-family:'Cinzel', serif;
-    background:#08080c;
-    color:#e6e6e6;
-    overflow-x:hidden;
-}
-
-/* DARK SCREEN PULSE */
-body::after{
-    content:"";
-    position:fixed;
-    inset:0;
-    background:radial-gradient(circle at center,rgba(255,0,0,.07),transparent 70%);
-    pointer-events:none;
-    animation:darkPulse 6s infinite;
-}
-
-@keyframes darkPulse{
-    0%{opacity:.4}
-    50%{opacity:.9}
-    100%{opacity:.4}
-}
-
-/* ================= HEADER ================= */
-
-header{
-    background:#14141c;
-    padding:20px;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    border-bottom:2px solid #c8a75d;
-}
-
-nav a{
-    color:#e6e6e6;
-    text-decoration:none;
-    margin:0 15px;
-    transition:.3s;
-}
-
-nav a:hover{
-    color:#c8a75d;
-}
-
-/* ================= EMBERS ================= */
-
-#embers{
-    position:fixed;
-    inset:0;
-    z-index:-3;
-    overflow:hidden;
-}
-
-.ember{
-    position:absolute;
-    width:4px;
-    height:4px;
-    background:#ff1e00;
-    border-radius:50%;
-    opacity:.8;
-    animation:rise 8s linear infinite;
-}
-
-@keyframes rise{
-    0%{transform:translateY(100vh);opacity:0;}
-    20%{opacity:1;}
-    100%{transform:translateY(-10vh);opacity:0;}
-}
-
-/* ================= SMOKE ================= */
-
-.smoke{
-    position:fixed;
-    bottom:0;
-    width:200%;
-    height:200px;
-    background:radial-gradient(circle,rgba(80,0,0,.4),transparent 70%);
-    animation:smokeMove 25s linear infinite;
-    z-index:-2;
-}
-
-@keyframes smokeMove{
-    0%{transform:translateX(0);}
-    100%{transform:translateX(-50%);}
-}
-
-/* ================= SECTION ================= */
-
-.section{
-    padding:100px 10%;
-    text-align:center;
-}
-
-.section h1{
-    color:#c8a75d;
-    font-size:42px;
-}
-
-.subtitle{
-    opacity:.7;
-    margin-bottom:60px;
-}
-
-/* ================= HARDCORE BANNER ================= */
-
-.hardcore-banner{
-    position:relative;
-    margin:100px auto;
-    max-width:1000px;
-    padding:80px;
-    background:linear-gradient(135deg,#2a0000,#5c0000);
-    border:3px solid #ff0000;
-    text-align:center;
-    box-shadow:0 0 80px rgba(255,0,0,.8);
-    animation:pulse 2.5s infinite;
-    overflow:hidden;
-}
-
-.hardcore-banner h2{
-    font-size:42px;
-    color:#ff0000;
-    margin-bottom:20px;
-    animation:flicker 3s infinite;
-}
-
-@keyframes pulse{
-    0%{box-shadow:0 0 40px rgba(255,0,0,.6);}
-    50%{box-shadow:0 0 120px rgba(255,0,0,1);}
-    100%{box-shadow:0 0 40px rgba(255,0,0,.6);}
-}
-
-@keyframes flicker{
-    0%,18%,22%,25%,53%,57%,100%{opacity:1;}
-    20%,24%,55%{opacity:.5;}
-}
-
-/* ================= BLOOD DRIPS ================= */
-
-.blood-drop{
-    position:absolute;
-    top:0;
-    width:6px;
-    height:20px;
-    background:#8b0000;
-    border-radius:50%;
-    animation:drip 4s infinite;
-}
-
-@keyframes drip{
-    0%{transform:translateY(0) scaleY(1);opacity:1;}
-    70%{transform:translateY(120px) scaleY(1.5);opacity:1;}
-    100%{transform:translateY(200px) scaleY(.5);opacity:0;}
-}
-
-/* ================= FEATURE BLOCK ================= */
-
-.feature-block{
-    max-width:1100px;
-    margin:80px auto;
-    background:#15151d;
-    padding:50px;
-    border:1px solid #2a2a35;
-    transition:.4s;
-}
-
-.feature-block:hover{
-    border-color:#c8a75d;
-    box-shadow:0 10px 40px rgba(200,167,93,.2);
-}
-
-.feature-block h2{
-    color:#c8a75d;
-    margin-bottom:20px;
-}
-
-.feature-block ul{
-    list-style:none;
-    padding:0;
-}
-
-.feature-block li{
-    padding:10px 0;
-    border-bottom:1px solid #2a2a35;
-}
-
-/* ================= BOSS RUSH GRID ================= */
-
-.dungeon-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-    gap:25px;
-    margin-top:40px;
-}
-
-.dungeon-card{
-    background:#1a1a22;
-    border:1px solid #2a2a35;
-    height:180px;
-    display:flex;
-    justify-content:center;   /* horizontal */
-    align-items:center;       /* vertical */
-    text-align:center;        /* text multi-line center */
-    padding:20px;
-    font-size:18px;
-    font-weight:600;
-    transition:0.3s;
-}
-
-.dungeon-card:hover{
-    transform:scale(1.05);
-    border-color:#ff0000;
-    box-shadow:0 20px 60px rgba(255,0,0,.4);
-}
-
-/* ================= LANGUAGE ================= */
-
-.lang-selector{position:relative;}
-.lang-btn{
-    background:#1b1b25;
-    border:1px solid #c8a75d;
-    color:#c8a75d;
-    padding:6px 12px;
-    cursor:pointer;
-}
-.lang-dropdown{
-    display:none;
-    position:absolute;
-    right:0;
-    background:#1b1b25;
-    border:1px solid #c8a75d;
-}
-.lang-dropdown div{
-    padding:6px 12px;
-    cursor:pointer;
-}
-.lang-dropdown div:hover{background:#2a2a35;}
-.lang-selector:hover .lang-dropdown{display:block;}
-
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.toc a{font-size:13px;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--muted)}
+.toc a:hover{border-color:var(--line2);color:var(--gold2)}
+.feat-group{scroll-margin-top:90px}
+.hc .spot{border-color:rgba(224,87,79,.45);background:linear-gradient(120deg,#1c1214,#120d0f)}
+.hc .kicker{color:#ff8c84}
+.caps{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-direction:column;gap:6px;color:var(--muted);font-size:14px}
 </style>
 </head>
-
 <body>
 
-<div id="embers"></div>
-<div class="smoke"></div>
+<div id="particles"></div>
 
 <header>
-    <h2>DDON Revival</h2>
-    <nav>
-        <a href="index.html" data-key="home"></a>
-        <a href="leaderboard.html" data-key="leaderboard"></a>
-        <a href="wiki.html" data-key="wiki"></a>
-        <a href="custom.html" style="color:#c8a75d;" data-key="customFeatures"></a>
+  <div class="container nav-wrap">
+    <h2><a href="index.html">DDON Revival</a></h2>
+    <nav class="main" id="ddon-global-nav">
+      <a href="index.html" data-key="home">Home</a>
+      <a href="index.html#news" data-key="news">News</a>
+      <a href="index.html#status" data-key="status">Server Status</a>
+      <a href="leaderboard.html" data-key="leaderboard">Leaderboard</a>
+      <a href="howtoplay.html" data-key="howToPlay">How To Play</a>
+      <a href="wiki.html" data-key="wiki">Wiki</a>
+      <a href="custom.html" data-key="customFeatures" class="active">Custom Features</a>
+      <a href="login.html" class="nav-login">Login</a>
     </nav>
-    <div class="lang-selector">
-        <button class="lang-btn">🌍</button>
+    <div class="nav-right">
+      <a class="pill" id="totalPlayersBox" href="index.html#status"><span class="dot"></span><b>0</b> <span class="lbl">Online</span></a>
+      <div class="lang-selector">
+        <button class="lang-btn" aria-label="Language">🌍</button>
         <div class="lang-dropdown" id="languageList"></div>
+      </div>
+      <button class="menu-btn" aria-label="Menu">☰</button>
     </div>
+  </div>
 </header>
 
-<section class="section">
 
-<div class="hardcore-banner" id="hardcoreBanner">
-    <h2 data-key="hcTitle"></h2>
-    <p data-key="hcFullDescription"></p>
-</div>
-
-<h1 data-key="customTitle"></h1>
-<p class="subtitle" data-key="customSubtitle"></p>
-
+<section class="page-hero">
+  <div class="container">
+    <span class="kicker">DDON Revival</span>
+    <h1 data-key="customTitle">Server Exclusive Features</h1>
+    <p data-key="customSubtitle">Features only available on DDON Revival</p>
+    <div class="toc">
+      <a href="#void" data-key="rw_tocVoid">Chapter 1: The Void</a>
+      <a href="#master" data-key="rw_tocMaster">Master Rank</a>
+      <a href="#hydra" data-key="rw_tocHydra">Hydra</a>
+      <a href="#hardcore" data-key="rw_tocHc">Hardcore</a>
+      <a href="#endgame" data-key="rw_tocEndgame">Endgame</a>
+      <a href="#fashion" data-key="rw_tocFashion">Fashion</a>
+      <a href="#comfort" data-key="rw_tocComfort">Comfort</a>
+      <a href="#qol" data-key="rw_tocQol">Quality of Life</a>
+      <a href="#channels" data-key="rw_tocChannels">Channels</a>
+      <a href="#commands" data-key="rw_cmdTitle">Chat Commands</a>
+    </div>
+  </div>
 </section>
 
-<!-- FEATURE BLOCKS -->
+<main class="section">
+<div class="container">
 
-<div class="feature-block">
-<h2 data-key="cf_block1"></h2>
-<ul>
-<li data-key="cf_1"></li>
-<li data-key="cf_2"></li>
-<li data-key="cf_3"></li>
-<li data-key="cf_4"></li>
-<li data-key="cf_5"></li>
-</ul>
-</div>
+  <!-- Chapter 1: The Void -->
+  <div class="feat-group" id="void">
+    <h2 data-key="rw_voidTitle">Chapter 1: The Void</h2>
+    <p class="intro" data-key="rw_voidIntro">An interlude story in a different timeline, one where the Black Knight has conquered all of Lestania.</p>
+    <div class="grid grid-3">
+      <div class="card reveal"><div class="media" style="background-image:url('img/rw/exm.jpg')"></div><div class="body">
+        <h3 data-key="rw_voidLestT">Void Lestania</h3><p data-key="rw_voidLestD"></p></div></div>
+      <div class="card reveal"><div class="media" style="background-image:url('img/rw/relic.jpg')"></div><div class="body">
+        <h3 data-key="rw_relicT">Relic Weapons</h3><p data-key="rw_relicD"></p></div></div>
+      <div class="card reveal"><div class="media" style="background-image:url('img/rw/epitaph.jpg')"></div><div class="body">
+        <h3 data-key="rw_voidWepT">Void Weapons</h3><p data-key="rw_voidWepD"></p></div></div>
+    </div>
+  </div>
 
-<div class="feature-block">
-<h2 data-key="cf_block2"></h2>
-<ul>
-<li data-key="cf_6"></li>
-<li data-key="cf_7"></li>
-<li data-key="cf_8"></li>
-</ul>
-</div>
+  <!-- Master Rank -->
+  <div class="feat-group" id="master">
+    <h2 data-key="rw_tocMaster">Master Rank</h2>
+    <div class="spot reveal">
+      <div class="media" style="background-image:url('img/rw/s31.jpg')"></div>
+      <div class="body">
+        <span class="kicker" data-key="rw_mrKicker">Paragon system</span>
+        <h2 data-key="rw_mrTitle">Master Rank and Master Perks</h2>
+        <p data-key="rw_mrP1"></p>
+        <p data-key="rw_mrP2"></p>
+        <a href="leaderboard.html" class="btn btn-gold btn-sm" style="margin-top:6px"><span data-key="rw_mrBtn">Master Rank Leaderboard</span> →</a>
+      </div>
+    </div>
+    <div class="grid grid-3" style="margin-top:20px">
+      <div class="card feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="10" r="2.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M14 20c0-2.4 1.3-4.5 3-5"/></svg></div>
+        <h3 data-key="rw_irT">IR System</h3><p data-key="rw_irD"></p></div>
+      <div class="card feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16v4a2 2 0 0 0 0 4v4H4v-4a2 2 0 0 0 0-4z"/></svg></div>
+        <h3 data-key="rw_bonusT">Bonus Dungeons and Tickets</h3><p data-key="rw_bonusD"></p></div>
+      <div class="card feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M5 8l7-5 7 5M5 16l7 5 7-5"/></svg></div>
+        <h3 data-key="rw_capsT">Raised Limits</h3>
+        <ul class="caps"><li data-key="cf_9">PP Cap increased from 2000 to 2,000,000</li><li data-key="cf_13">Golden Dragon Mark increased to 200</li><li data-key="cf_14">Silver Dragon Mark increased to 500</li></ul></div>
+    </div>
+  </div>
 
-<div class="feature-block">
-<h2 data-key="cf_block3"></h2>
-<ul>
-<li data-key="cf_9"></li>
-<li data-key="cf_10"></li>
-<li data-key="cf_11"></li>
-<li data-key="cf_12"></li>
-<li data-key="cf_13"></li>
-<li data-key="cf_14"></li>
-<li data-key="cf_15"></li>
-</ul>
-</div>
+  <!-- Hydra -->
+  <div class="feat-group" id="hydra">
+    <h2 data-key="rw_hydraT">Hydra</h2>
+    <div class="spot reveal">
+      <div class="media" style="background-image:url('img/rw/hydra.jpg')"></div>
+      <div class="body" style="display:flex;flex-direction:column;justify-content:center">
+        <p style="font-size:19px;color:#fff;margin:0" data-key="rw_hydraAvail">The Hydra is available from the Season 1 finale.</p>
+      </div>
+    </div>
+  </div>
 
-<div class="feature-block">
-<h2 data-key="cf_block4"></h2>
-<ul>
-<li data-key="cf_16"></li>
-<li data-key="cf_17"></li>
-<li data-key="cf_18"></li>
-</ul>
-</div>
+  <!-- Hardcore (ohne Bild) -->
+  <div class="feat-group hc" id="hardcore">
+    <h2 data-key="hcTitle">Hardcore Mode</h2>
+    <div class="spot noimg reveal">
+      <div class="body">
+        <span class="kicker" data-key="rw_hcKicker">Only on DDON Revival</span>
+        <h2 data-key="rw_hcHead">One life. No second chances.</h2>
+        <p data-key="hcFullDescription"></p>
+        <p class="hc-how"><code>/hc on</code> <span data-key="rw_hcHow"></span></p>
+        <div class="mini-grid"><span data-key="rw_hc1">Permanent death</span><span data-key="rw_hc2">Own Hardcore leaderboard</span><span data-key="rw_hc3">Hall of Fame</span><span data-key="rw_hc4">Deathless weapons for HC Tickets</span></div>
+        <a href="leaderboard.html" class="btn btn-ghost btn-sm" style="margin-top:18px"><span data-key="rw_hcBtn">Hardcore Leaderboard</span> →</a>
+      </div>
+    </div>
+  </div>
 
-<div class="feature-block">
-<h2 data-key="cf_block5"></h2>
-<ul>
-<li data-key="cf_19"></li>
-<li data-key="cf_20"></li>
-<li data-key="cf_21"></li>
-<li data-key="cf_22"></li>
-<li data-key="cf_23"></li>
-</ul>
-</div>
+  <!-- Endgame -->
+  <div class="feat-group" id="endgame">
+    <h2 data-key="rw_endTitle">Endgame</h2>
+    <div class="grid grid-2">
+      <div class="card reveal"><div class="media" style="background-image:url('img/rw/epitaph.jpg')"></div><div class="body">
+        <span class="tag new" data-key="rw_tagNew">New</span><h3 data-key="rw_bbmT">Bitterblack Maze 3.0</h3><p data-key="rw_bbmD"></p></div></div>
+      <div class="card reveal"><div class="media" style="background-image:url('img/rw/feryana.jpg')"></div><div class="body">
+        <h3 data-key="rw_brT">Boss Rush Dungeons</h3>
+        <p data-key="bossRushDescription"></p>
+        <div class="mini-grid"><span data-key="dungeon1">Shadolean Great Temple</span><span data-key="dungeon2">Hadin Underground Old Road</span><span data-key="dungeon3">Mysree Barrow</span><span data-key="dungeon4">The Tunnel Across the Bridge</span><span data-key="dungeon5">Erte Deenan</span></div></div></div>
+    </div>
 
-<div class="feature-block">
-<h2>Boss Rush Dungeons</h2>
-<p data-key="bossRushDescription"></p>
-<div class="dungeon-grid">
-<div class="dungeon-card" data-key="dungeon1"></div>
-<div class="dungeon-card" data-key="dungeon2"></div>
-<div class="dungeon-card" data-key="dungeon3"></div>
-<div class="dungeon-card" data-key="dungeon4"></div>
-<div class="dungeon-card" data-key="dungeon5"></div>
+    <h3 style="font-size:22px;margin:40px 0 6px" data-key="rw_jtTitle">Job Training Reworked</h3>
+    <p class="intro" style="color:var(--muted);margin:0 0 18px;max-width:780px" data-key="rw_jtD"></p>
+    <div id="jtList"></div>
+  </div>
+
+  <!-- Fashion -->
+  <div class="feat-group" id="fashion">
+    <h2 data-key="rw_fashionTitle">Fashion</h2>
+    <div class="spot reveal">
+      <div class="media" style="background-image:url('img/rw/transmog.jpg')"></div>
+      <div class="body">
+        <h3 style="font-size:20px;color:#fff" data-key="rw_tmT">Transmog System</h3><p data-key="rw_tmD"></p>
+        <h3 style="font-size:20px;color:#fff;margin-top:22px" data-key="rw_fsT">Ophelia's Fashion Shop</h3><p data-key="rw_fsD"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Comfort -->
+  <div class="feat-group" id="comfort">
+    <h2 data-key="rw_comfortTitle">Comfort</h2>
+    <div class="grid grid-3">
+      <div class="card reveal"><div class="media" style="background-image:url('img/rw/storage.jpg')"></div><div class="body">
+        <h3 data-key="rw_storT">Expanded Storage</h3><p data-key="rw_storD"></p></div></div>
+      <div class="card feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v3h16v-3"/></svg></div>
+        <h3 data-key="rw_alT">AutoLoot</h3><p data-key="rw_alD2"></p></div>
+      <div class="card feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></div>
+        <h3 data-key="rw_langT">Language System</h3><p data-key="rw_langD"></p>
+        <div class="mini-grid"><span>EN</span><span>DE</span><span>JP</span><span>CN</span><span>PT</span><span>ES</span><span>RU</span><span>TR</span><span>PL</span><span>KR</span><span>IT</span><span>FR</span><span>GR</span><span>UK</span><span>VI</span></div></div>
+    </div>
+  </div>
+
+  <!-- Chat-Commands fuer normale Spieler -->
+  <div class="feat-group" id="commands">
+    <h2 data-key="rw_cmdTitle">Chat Commands</h2>
+    <p class="intro" data-key="rw_cmdIntro"></p>
+    <h3 class="cmd-h" data-key="rw_cg1">General</h3>
+    <div class="cmds reveal">
+      <div class="cmd"><code>/help</code><span data-key="rw_c_help"></span></div>
+      <div class="cmd"><code>/info</code><span data-key="rw_c_info"></span></div>
+      <div class="cmd"><code>/time</code><span data-key="rw_c_time"></span></div>
+      <div class="cmd"><code>/schedule</code><span data-key="rw_c_schedule"></span></div>
+      <div class="cmd"><code>/wallet</code><span data-key="rw_c_wallet"></span></div>
+      <div class="cmd"><code>/lang &lt;code&gt;</code><span data-key="rw_c_lang"></span></div>
+      <div class="cmd"><code>/locale &lt;region&gt;</code><span data-key="rw_c_locale"></span></div>
+    </div>
+    <h3 class="cmd-h" data-key="rw_cg2">Party and Pawns</h3>
+    <div class="cmds reveal">
+      <div class="cmd"><code>/party</code><span data-key="rw_c_party"></span></div>
+      <div class="cmd"><code>/invite &lt;name&gt;</code><span data-key="rw_c_invite"></span></div>
+      <div class="cmd"><code>/affection</code><span data-key="rw_c_affection"></span></div>
+      <div class="cmd"><code>/pawntime</code><span data-key="rw_c_pawntime"></span></div>
+      <div class="cmd"><code>/gc help|list|join|create</code><span data-key="rw_c_gc"></span></div>
+    </div>
+    <h3 class="cmd-h" data-key="rw_cg3">Endgame</h3>
+    <div class="cmds reveal">
+      <div class="cmd"><code>/ir</code><span data-key="rw_c_ir"></span></div>
+      <div class="cmd"><code>/bbminfo</code><span data-key="rw_c_bbminfo"></span></div>
+      <div class="cmd"><code>/bbm3 info</code><span data-key="rw_c_bbm3info"></span></div>
+      <div class="cmd"><code>/pause</code><span data-key="rw_c_pause"></span></div>
+      <div class="cmd"><code>/hc on</code><span data-key="rw_c_hc"></span></div>
+    </div>
+    <h3 class="cmd-h" data-key="rw_cg4">Fashion</h3>
+    <div class="cmds reveal">
+      <div class="cmd"><code>/fashion help|check|reset|add|save|load|apply</code><span data-key="rw_c_fashion"></span></div>
+    </div>
+    <h3 class="cmd-h" data-key="rw_alCmdT">AutoLoot commands</h3>
+    <div class="cmds reveal">
+      <div class="cmd"><code>/autoloot</code><span data-key="rw_al_show"></span></div>
+      <div class="cmd"><code>/autoloot off</code><span data-key="rw_al_off"></span></div>
+      <div class="cmd"><code>/autoloot inventory</code><span data-key="rw_al_inv"></span></div>
+      <div class="cmd"><code>/autoloot storage</code><span data-key="rw_al_st"></span></div>
+      <div class="cmd"><code>/autoloot invfirst</code><span data-key="rw_al_invfirst"></span></div>
+      <div class="cmd"><code>/autoloot stfirst</code><span data-key="rw_al_stfirst"></span></div>
+      <div class="cmd"><code>/autoloot block &lt;itemId&gt;</code><span data-key="rw_al_block"></span></div>
+      <div class="cmd"><code>/autoloot unblock &lt;itemId&gt;</code><span data-key="rw_al_unblock"></span></div>
+      <div class="cmd"><code>/autoloot list</code><span data-key="rw_al_list"></span></div>
+    </div>
+  </div>
+
+  <!-- Quality of life -->
+  <div class="feat-group" id="qol">
+    <h2 data-key="cf_block3">Quality of Life Systems</h2>
+    <ul class="qol reveal">
+      <li data-key="cf_1">Courses available!</li>
+      <li data-key="cf_2">Storage Course permanently active (expanded storage &amp; remote access)</li>
+      <li data-key="cf_3">Free refill for Green Revive Gems (no daily limit)</li>
+      <li data-key="cf_4">All Storage Boxes visible in Crafting Rooms</li>
+      <li data-key="cf_5">Party up with 8 players using /invite</li>
+      <li data-key="rw_q1">Player search, clan and friend lists show players of every channel</li>
+      <li data-key="rw_q2">Whispers and clan messages reach every channel</li>
+      <li data-key="rw_q3">Private and online mode, pawns can be set to private</li>
+      <li data-key="cf_10">Bazaar expiration increased from 3 to 30 days</li>
+      <li data-key="cf_11">CraftConsumableProductionTimesMax increased to 100</li>
+      <li data-key="cf_12">CraftItemRecycleMax increased to 50</li>
+      <li data-key="cf_15">Pawns now gain Quest EXP and JP</li>
+      <li data-key="cf_6">Bonus Dungeons are now Endgame Dungeons</li>
+      <li data-key="cf_7">Bonus Dungeon Tickets obtainable via PP Shop</li>
+    </ul>
+  </div>
+
+  <!-- Channels -->
+  <div class="feat-group" id="channels">
+    <h2 data-key="cf_block4">Custom Channels</h2>
+    <div class="grid grid-3">
+      <div class="card feature reveal"><h3 data-key="rw_chCollab">Collab Channel</h3><p data-key="cf_16">Collab Channel with exclusive EXMs</p>
+        <div class="mini-grid"><span data-key="cf_19">Ghosts &amp; Goblins Collab</span><span data-key="cf_20">Attack on Titan Collab</span><span data-key="cf_21">Monster Hunter Collab</span><span data-key="cf_22">Street Fighter Collab</span><span data-key="cf_23">Pijama Collab</span></div></div>
+      <div class="card feature reveal"><h3 data-key="rw_chEnemy">Custom Enemy Channel</h3><p data-key="cf_17">Custom Enemy Channel with old + new spawns</p></div>
+      <div class="card feature reveal"><h3 data-key="rw_chBoss">Boss Rush Channel</h3><p data-key="cf_18">Boss Rush Channel with exclusive rewards</p></div>
+    </div>
+  </div>
+
+  <div class="cta-band reveal">
+    <div><h2 data-key="rw_ctaTitle">Ready to see it yourself?</h2><p data-key="rw_ctaText">Get the launcher and jump in. It is free.</p></div>
+    <div class="hero-ctas"><a href="howtoplay.html" class="btn btn-gold" data-key="howToPlay">How To Play</a>
+      <a href="https://discord.gg/ub8Newzh95" target="_blank" rel="noopener" class="btn btn-discord">Discord</a></div>
+  </div>
+
 </div>
-</div>
+</main>
+
+<footer>
+  <div class="container foot">
+    <div>2023 DDON Revival • Unofficial Fan Project</div>
+    <nav>
+      <a href="howtoplay.html" data-key="howToPlay">How To Play</a>
+      <a href="wiki.html" data-key="wiki">Wiki</a>
+      <a href="leaderboard.html" data-key="leaderboard">Leaderboard</a>
+      <a href="https://discord.gg/ub8Newzh95" target="_blank" rel="noopener">Discord</a>
+    </nav>
+  </div>
+</footer>
+
 
 <script src="translations.js"></script>
-
+<script src="js/revival-i18n.js?v=1"></script>
+<script src="news/s31/training.js"></script>
+<script src="js/revival.js?v=2"></script>
 <script>
-function setLanguage(lang){
-    const t = translations[lang];
-    if(!t) return;
-
-    document.querySelectorAll("[data-key]").forEach(el=>{
-        const key = el.getAttribute("data-key");
-        if(t[key]) el.textContent = t[key];
-    });
-
-    localStorage.setItem("lang", lang);
+/* Job Training: vorher / nachher, Daten aus news/s31/training.js (wie im S3.1 Blogpost) */
+function renderJobTraining(){
+  const t = RV.t(), box = document.getElementById('jtList');
+  const jobs = (window.S31_TRAINING && S31_TRAINING.jobs) || [];
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const openJobs = new Set([...box.querySelectorAll('details[open]')].map(d => d.dataset.job));
+  box.innerHTML = '';
+  jobs.forEach(j => {
+    if (!j.rows.length) return;
+    const jobName = (t.jobs && t.jobs[j.job]) || j.job;
+    const d = document.createElement('details'); d.className = 'jt'; d.dataset.job = j.job;
+    d.innerHTML = `<summary><span>${esc(jobName)}<span class="cnt">(${j.rows.length})</span></span></summary>`;
+    const fill = () => {
+      if (d.dataset.done) return; d.dataset.done = '1';
+      const rows = j.rows.map(r => {
+        const oldTxt = r[3] === '—' ? t.rw_jtNewly : r[3], newTxt = r[4] === '—' ? t.rw_jtNone : r[4];
+        const type = r[0] === 'S' ? t.rw_jtTypeS : t.rw_jtTypeA;
+        return `<tr><td>${esc(r[1])}<small>${esc(type)}</small></td><td>${r[2]}</td><td class="o">${esc(oldTxt)}</td><td class="n">${esc(newTxt)}</td></tr>`;
+      }).join('');
+      d.insertAdjacentHTML('beforeend', `<div class="tbl"><table><thead><tr><th>${esc(t.rw_jtSkill)}</th><th>${esc(t.rw_jtLv)}</th><th>${esc(t.rw_jtOld)}</th><th>${esc(t.rw_jtNew)}</th></tr></thead><tbody>${rows}</tbody></table></div>`);
+    };
+    d.addEventListener('toggle', () => { if (d.open) fill(); });
+    if (openJobs.has(j.job)) { d.open = true; fill(); }
+    box.appendChild(d);
+  });
 }
-
-languages.forEach(lang=>{
-    const div=document.createElement("div");
-    div.innerHTML=`${lang.flag} ${lang.name}`;
-    div.onclick=()=>setLanguage(lang.code);
-    document.getElementById("languageList").appendChild(div);
-});
-
-const saved = localStorage.getItem("lang") || "en";
-setLanguage(saved);
-
-/* 🔥 EMBER EFFECT FIXED */
-const emberContainer = document.getElementById("embers");
-for(let i=0;i<60;i++){
-    let ember=document.createElement("div");
-    ember.classList.add("ember");
-    ember.style.left=Math.random()*100+"vw";
-    ember.style.animationDuration=(5+Math.random()*6)+"s";
-    ember.style.animationDelay=Math.random()*5+"s";
-    emberContainer.appendChild(ember);
-}
+RV.hooks.push(renderJobTraining);
 </script>
-
-<script src="js/navbar.js"></script>
+<script src="xmas.js?v=2"></script>
 </body>
 </html>

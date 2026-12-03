@@ -119,6 +119,9 @@ h1{ color:#c8a75d; }
     margin:15px;
 }
 
+.mr-line{color:#ffd700;font-size:20px;margin:6px 0;}
+.mr-soon{max-width:520px;margin:20px auto;border:1px solid #c8a75d;background:#1b1b25;padding:24px;line-height:1.6;}
+
 .dead-card{
     border:1px solid #8b0000;
     background:#1a0f0f;
@@ -135,6 +138,7 @@ h1{ color:#c8a75d; }
 <button class="btn" onclick="switchTab('normal')" data-key="normalTab">Normal</button>
 <button class="btn" onclick="switchTab('hc')" data-key="hcTab">Hardcore</button>
 <button class="btn" onclick="switchTab('hall')">Hall of Fame</button>
+<button class="btn" onclick="switchTab('master')">Master Rank</button>
 
 <br>
 
@@ -162,6 +166,7 @@ h1{ color:#c8a75d; }
 </div>
 
 <script src="translations.js"></script>
+<script src="js/revival-i18n.js?v=1"></script>
 
 <script>
 
@@ -239,6 +244,18 @@ function renderLeaderboard(){
     const container = document.getElementById("leaderboard");
     container.innerHTML = "";
 
+    /* Master Rank: kommt als "master" aus der API ({name, job, master_lv, master_exp}).
+       Solange die API das Feld nicht liefert -> Hinweis statt leerer Liste. */
+    if(currentTab === "master" && !Array.isArray(leaderboardData.master)){
+        const box = document.createElement("div");
+        box.className = "mr-soon";
+        box.innerHTML = "<h3>Master Rank</h3><p></p>";
+        box.querySelector("p").textContent = t.rw_mrSoon || "Coming soon! Reach Lv 95, switch to Master Rank mode and collect Master XP. The ranking will appear here.";
+        container.appendChild(box);
+        document.getElementById("pageInfo").innerText = "";
+        return;
+    }
+
     if(!filteredPlayers || filteredPlayers.length === 0){
         const p = document.createElement("p");
         p.textContent = t.noPlayersFound;
@@ -255,6 +272,30 @@ function renderLeaderboard(){
     const end = start + playersPerPage;
 
     const playersToShow = filteredPlayers.slice(start, end);
+
+    if(currentTab === "master"){
+        playersToShow.forEach((player, i) => {
+            const card = document.createElement("div");
+            card.className = "card";
+            const name = document.createElement("h3");
+            name.textContent = "#" + (start + i + 1) + " " + player.name;
+            card.appendChild(name);
+            const mr = document.createElement("p");
+            mr.className = "mr-line";
+            mr.textContent = "MR " + player.master_lv;
+            card.appendChild(mr);
+            const jobKey = jobMap[player.job] || player.job;
+            const job = document.createElement("p");
+            job.textContent = (t.jobs?.[jobKey] || jobKey);
+            card.appendChild(job);
+            const exp = document.createElement("p");
+            exp.textContent = "Master EXP: " + Number(player.master_exp || 0).toLocaleString();
+            card.appendChild(exp);
+            container.appendChild(card);
+        });
+        document.getElementById("pageInfo").innerText = "Page " + currentPage + " / " + totalPages;
+        return;
+    }
 
     playersToShow.forEach(player => {
 
@@ -341,7 +382,7 @@ function prevPage(){
 function switchTab(tab){
     currentTab = tab;
     currentPage = 1;
-    filteredPlayers = leaderboardData[currentTab];
+    filteredPlayers = leaderboardData[currentTab] || [];
     renderLeaderboard();
 }
 

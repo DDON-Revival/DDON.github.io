@@ -32,7 +32,7 @@ leaderboard:"Leaderboard",
 download:"Download",
 
 title:"Dragon's Dogma Online",
-subtitle:"Biggest Server • Custom Content • Hardcore",
+subtitle:"Biggest Server • Custom Content • Exclusive Hardcore Mode",
 
 newsTitle:"Latest News",
 news1Title:"Server Opening",
@@ -121,7 +121,7 @@ dungeon4:"The Tunnel Across the Bridge",
 dungeon5:"Erte Deenan",
 
 hcFullDescription:
-"Experience the biggest update in DDON history — the brand new Hardcore Game Mode! Exclusive to this server! Embark on a thrilling adventure and do not die — because one death means permanent death!",
+"Experience the biggest update in DDON history, the brand new Hardcore Game Mode! Exclusive to this server! Embark on a thrilling adventure and do not die, because one death means permanent death!",
 
 bossRushDescription:
 "Boss Rush Dungeons are Endgame Dungeons accessible only through the Boss Rush Channel. Currently available dungeons are: Shadolean Great Temple, Hadin Underground Old Road, Mysree Barrow (former Ancient Burial Mound), The Tunnel Across the Bridge and our newest dungeon Erte Deenan. Face an intense and challenging endgame experience!",
@@ -266,8 +266,8 @@ status:"サーバー状況",
 leaderboard:"ランキング",
 download:"ダウンロード",
 
-title:"ドラゴンズドグマオンライン",
-subtitle:"最大サーバー • カスタムコンテンツ • ハードコア",
+title:"Dragon's Dogma Online",
+subtitle:"最大サーバー • カスタムコンテンツ • 限定ハードコアモード",
 
 newsTitle:"最新ニュース",
 news1Title:"サーバー開始",
@@ -394,7 +394,7 @@ unknownError:"不明なエラー。",
 
 
 hcFullDescription:
-"DDON史上最大のアップデート、新ハードコアモードを体験せよ！このサーバー限定！スリリングな冒険を楽しみ、決して死なないでください — 一度の死が永久死亡を意味します。",
+"DDON史上最大のアップデート、新ハードコアモードを体験せよ！このサーバー限定！スリリングな冒険を楽しみ、決して死なないでください、一度の死が永久死亡を意味します。",
 
 bossRushDescription:
 "ボスラッシュダンジョンはエンドゲームダンジョンで、ボスラッシュチャンネルからのみ入場可能です。現在利用可能なダンジョンは、シャドリーン大神殿、ハディン地下旧道、ミスリー墓所（旧・古代埋葬塚）、橋向こうのトンネル、そして最新ダンジョン エルテ・ディーナンです。究極の高難易度エンドゲームに挑戦せよ！",
@@ -499,8 +499,8 @@ status:"服务器状态",
 leaderboard:"排行榜",
 download:"下载",
 
-title:"龙之信条 Online",
-subtitle:"最大服务器 • 自定义内容 • 硬核",
+title:"Dragon's Dogma Online",
+subtitle:"最大服务器 • 自定义内容 • 独家硬核模式",
 
 newsTitle:"最新消息",
 news1Title:"服务器开启",
@@ -627,7 +627,7 @@ unknownError:"未知错误。",
 
 
 hcFullDescription:
-"体验DDON历史上最大的更新——全新硬核模式！仅限本服务器！展开刺激的冒险，不要死亡——因为一次死亡即永久删除角色！",
+"体验DDON历史上最大的更新，全新硬核模式！仅限本服务器！展开刺激的冒险，不要死亡，因为一次死亡即永久删除角色！",
 
 bossRushDescription:
 "Boss Rush 地下城是终局地下城，仅可通过 Boss Rush 频道进入。目前开放的地下城包括：沙多琳大神殿、哈丁地下旧道、米斯里古墓（原古代墓丘）、桥对面的隧道，以及最新地下城 埃尔特·迪南。迎接紧张而极具挑战性的终局体验！",
@@ -737,7 +737,7 @@ leaderboard:"Classificação",
 download:"Download",
 
 title:"Dragon's Dogma Online",
-subtitle:"Maior Servidor • Hardcore",
+subtitle:"Maior Servidor • Modo Hardcore Exclusivo",
 
 newsTitle:"Últimas Notícias",
 news1Title:"Abertura do Servidor",
@@ -863,7 +863,7 @@ dungeon4:"O Túnel Além da Ponte",
 dungeon5:"Erte Deenan",
 
 hcFullDescription:
-"Experimente a maior atualização da história do DDON — o novo modo Hardcore! Exclusivo deste servidor! Viva uma aventura emocionante e não morra — pois uma morte significa morte permanente!",
+"Experimente a maior atualização da história do DDON, o novo modo Hardcore! Exclusivo deste servidor! Viva uma aventura emocionante e não morra, pois uma morte significa morte permanente!",
 
 bossRushDescription:
 "As Dungeons Boss Rush são Dungeons de Endgame acessíveis apenas pelo canal Boss Rush. Atualmente disponíveis: Grande Templo Shadolean, Antiga Estrada Subterrânea de Hadin, Túmulo Mysree (antigo Monte de Sepultamento Ancestral), O Túnel Além da Ponte e o mais novo dungeon Erte Deenan. Enfrente um desafio intenso e extremo de endgame!",
@@ -973,7 +973,7 @@ leaderboard:"Clasificación",
 download:"Descargar",
 
 title:"Dragon's Dogma Online",
-subtitle:"Servidor Más Grande • Hardcore",
+subtitle:"Servidor Más Grande • Modo Hardcore Exclusivo",
 
 newsTitle:"Últimas Noticias",
 news1Title:"Apertura del Servidor",
@@ -1100,7 +1100,7 @@ dungeon5:"Erte Deenan",
 
 
 hcFullDescription:
-"Vive la mayor actualización en la historia de DDON — el nuevo modo Hardcore. ¡Exclusivo aquí! Disfruta una aventura emocionante y no mueras — porque una sola muerte significa muerte permanente.",
+"Vive la mayor actualización en la historia de DDON, el nuevo modo Hardcore. ¡Exclusivo aquí! Disfruta una aventura emocionante y no mueras, porque una sola muerte significa muerte permanente.",
 
 bossRushDescription:
 "Las mazmorras Boss Rush son mazmorras de Endgame accesibles únicamente a través del canal Boss Rush. Actualmente disponibles: Gran Templo Shadolean, Antiguo Camino Subterráneo de Hadin, Túmulo Mysree (antiguo Montículo de Entierro Ancestral), El Túnel al Otro Lado del Puente y el nuevo dungeon Erte Deenan. ¡Enfrenta una experiencia de endgame intensa y desafiante!",
@@ -1210,7 +1210,7 @@ leaderboard:"Таблица лидеров",
 download:"Скачать",
 
 title:"Dragon's Dogma Online",
-subtitle:"Крупнейший сервер • Hardcore",
+subtitle:"Крупнейший сервер • Эксклюзивный режим Hardcore",
 
 newsTitle:"Последние новости",
 news1Title:"Открытие сервера",
@@ -1337,10 +1337,10 @@ dungeon5:"Эрте Динан",
 
 
 hcFullDescription:
-"Испытайте крупнейшее обновление в истории DDON — новый режим Hardcore! Эксклюзивно только здесь! Одно приключение — одна жизнь. Одна смерть означает окончательную смерть персонажа!",
+"Испытайте крупнейшее обновление в истории DDON, новый режим Hardcore! Эксклюзивно только здесь! Одно приключение, одна жизнь. Одна смерть означает окончательную смерть персонажа!",
 
 bossRushDescription:
-"Подземелья Boss Rush — это эндгейм-контент, доступный только через канал Boss Rush. В настоящее время доступны: Великий Храм Шадолеан, Старая Подземная Дорога Хадина, Курган Мисри (бывший Древний Погребальный Холм), Тоннель за Мостом и новейшее подземелье Эрте Динан. Испытайте напряжённое и по-настоящему сложное эндгейм-приключение!",
+"Подземелья Boss Rush это эндгейм-контент, доступный только через канал Boss Rush. В настоящее время доступны: Великий Храм Шадолеан, Старая Подземная Дорога Хадина, Курган Мисри (бывший Древний Погребальный Холм), Тоннель за Мостом и новейшее подземелье Эрте Динан. Испытайте напряжённое и по-настоящему сложное эндгейм-приключение!",
 
 customFeatures:"Пользовательские функции",
 customTitle:"Эксклюзивные функции сервера",
@@ -1447,7 +1447,7 @@ leaderboard:"Lider Tablosu",
 download:"İndir",
 
 title:"Dragon's Dogma Online",
-subtitle:"En Büyük Sunucu • Hardcore",
+subtitle:"En Büyük Sunucu • Özel Hardcore Modu",
 
 newsTitle:"Son Haberler",
 news1Title:"Sunucu Açılışı",
@@ -1573,7 +1573,7 @@ passwordsDontMatch:"Şifreler eşleşmiyor.",
 unknownError:"Bilinmeyen hata.",
 
 hcFullDescription:
-"DDON tarihinin en büyük güncellemesini deneyimle — yeni Hardcore oyun modu! Sadece burada! Heyecan dolu bir maceraya atıl ve ölme — çünkü bir ölüm kalıcı ölümdür!",
+"DDON tarihinin en büyük güncellemesini deneyimle, yeni Hardcore oyun modu! Sadece burada! Heyecan dolu bir maceraya atıl ve ölme, çünkü bir ölüm kalıcı ölümdür!",
 
 bossRushDescription:
 "Boss Rush Zindanları, yalnızca Boss Rush Kanalı üzerinden erişilebilen Endgame zindanlarıdır. Mevcut zindanlar: Shadolean Büyük Tapınağı, Hadin Yeraltı Eski Yolu, Mysree Höyüğü (eski Antik Mezar Höyüğü), Köprünün Ötesindeki Tünel ve en yeni zindan Erte Deenan. Yoğun ve zorlu bir endgame deneyimine hazır olun!",
@@ -1683,7 +1683,7 @@ leaderboard:"Ranking",
 download:"Pobierz",
 
 title:"Dragon's Dogma Online",
-subtitle:"Największy Serwer • Hardcore",
+subtitle:"Największy Serwer • Ekskluzywny Tryb Hardcore",
 
 newsTitle:"Najnowsze Wiadomości",
 news1Title:"Otwarcie Serwera",
@@ -1809,7 +1809,7 @@ dungeon4:"Tunel za Mostem",
 dungeon5:"Erte Deenan",
 
 hcFullDescription:
-"Przeżyj największą aktualizację w historii DDON — nowy tryb Hardcore! Dostępny wyłącznie tutaj! Jedna przygoda, jedno życie — jedna śmierć oznacza koniec postaci!",
+"Przeżyj największą aktualizację w historii DDON, nowy tryb Hardcore! Dostępny wyłącznie tutaj! Jedna przygoda, jedno życie, jedna śmierć oznacza koniec postaci!",
 
 bossRushDescription:
 "Lochy Boss Rush to zawartość Endgame dostępna wyłącznie przez kanał Boss Rush. Obecnie dostępne lochy: Wielka Świątynia Shadolean, Stara Podziemna Droga Hadina, Kurhan Mysree (dawny Starożytny Kopiec Pogrzebowy), Tunel za Mostem oraz najnowszy loch Erte Deenan. Zmierz się z intensywnym i wymagającym wyzwaniem endgame!",
@@ -1918,8 +1918,8 @@ status:"서버 상태",
 leaderboard:"리더보드",
 download:"다운로드",
 
-title:"드래곤즈 도그마 온라인",
-subtitle:"최대 서버 • 하드코어",
+title:"Dragon's Dogma Online",
+subtitle:"최대 서버 • 독점 하드코어 모드",
 
 newsTitle:"최신 뉴스",
 news1Title:"서버 오픈",
@@ -2034,7 +2034,7 @@ passwordsDontMatch:"비밀번호가 일치하지 않습니다.",
 unknownError:"알 수 없는 오류.",
 
 hcFullDescription:
-"DDON 역사상 가장 큰 업데이트를 경험하세요 — 새로운 하드코어 모드! 이 서버에서만 가능합니다! 단 하나의 생명으로 모험을 즐기세요 — 한 번의 죽음은 영구적인 죽음을 의미합니다.",
+"DDON 역사상 가장 큰 업데이트를 경험하세요, 새로운 하드코어 모드! 이 서버에서만 가능합니다! 단 하나의 생명으로 모험을 즐기세요, 한 번의 죽음은 영구적인 죽음을 의미합니다.",
 
 bossRushDescription:
 "보스 러시 던전은 보스 러시 채널을 통해서만 입장할 수 있는 엔드게임 던전입니다. 현재 이용 가능한 던전은 샤돌린 대사원, 하딘 지하 구도로, 미스리 고분(구 고대 매장지), 다리 건너 터널, 그리고 최신 던전 에르테 디난입니다. 긴장감 넘치고 도전적인 엔드게임을 경험하세요!",
@@ -2155,7 +2155,7 @@ leaderboard:"Classifica",
 download:"Scarica",
 
 title:"Dragon's Dogma Online",
-subtitle:"Server Più Grande • Hardcore",
+subtitle:"Server Più Grande • Modalità Hardcore Esclusiva",
 
 newsTitle:"Ultime Notizie",
 news1Title:"Apertura Server",
@@ -2281,7 +2281,7 @@ dungeon4:"Il Tunnel Oltre il Ponte",
 dungeon5:"Erte Deenan",
 
 hcFullDescription:
-"Vivi il più grande aggiornamento nella storia di DDON — la nuova modalità Hardcore! Esclusiva solo qui! Un'avventura intensa con una sola vita — una morte significa fine definitiva.",
+"Vivi il più grande aggiornamento nella storia di DDON, la nuova modalità Hardcore! Esclusiva solo qui! Un'avventura intensa con una sola vita, una morte significa fine definitiva.",
 
 bossRushDescription:
 "I Boss Rush Dungeon sono contenuti Endgame accessibili esclusivamente tramite il Boss Rush Channel. Attualmente disponibili: Grande Tempio Shadolean, Antica Strada Sotterranea di Hadin, Tumulo di Mysree (ex Antico Tumulo Funerario), Il Tunnel Oltre il Ponte e il nuovo dungeon Erte Deenan. Affronta un'esperienza endgame intensa e impegnativa!",
@@ -2391,7 +2391,7 @@ leaderboard:"Classement",
 download:"Télécharger",
 
 title:"Dragon's Dogma Online",
-subtitle:"Plus Grand Serveur • Hardcore",
+subtitle:"Plus Grand Serveur • Mode Hardcore Exclusif",
 
 newsTitle:"Dernières Actualités",
 news1Title:"Ouverture du Serveur",
@@ -2518,7 +2518,7 @@ dungeon5:"Erte Deenan",
 
 
 hcFullDescription:
-"Découvrez la plus grande mise à jour de l'histoire de DDON — le nouveau mode Hardcore ! Exclusif à ce serveur ! Une aventure intense avec une seule vie — une mort signifie la fin définitive.",
+"Découvrez la plus grande mise à jour de l'histoire de DDON, le nouveau mode Hardcore ! Exclusif à ce serveur ! Une aventure intense avec une seule vie, une mort signifie la fin définitive.",
 
 bossRushDescription:
 "Les Boss Rush Dungeons sont des donjons Endgame accessibles uniquement via le canal Boss Rush. Donjons actuellement disponibles : Grand Temple Shadolean, Ancienne Route Souterraine d'Hadin, Tumulus Mysree (ancien Tertre Funéraire Antique), Le Tunnel au-delà du Pont et le nouveau donjon Erte Deenan. Relevez un défi intense et exigeant en endgame !",
@@ -2628,7 +2628,7 @@ leaderboard:"Πίνακας Κατάταξης",
 download:"Λήψη",
 
 title:"Dragon's Dogma Online",
-subtitle:"Μεγαλύτερος Server • Hardcore",
+subtitle:"Μεγαλύτερος Server • Αποκλειστικό Hardcore Mode",
 
 newsTitle:"Τελευταία Νέα",
 news1Title:"Άνοιγμα Διακομιστή",
@@ -2754,7 +2754,7 @@ dungeon4:"Το Τούνελ Πέρα από τη Γέφυρα",
 dungeon5:"Erte Deenan",
 
 hcFullDescription:
-"Ζήσε το μεγαλύτερο update στην ιστορία του DDON — το νέο Hardcore Mode! Αποκλειστικά εδώ! Μία ζωή, μία ευκαιρία — ένας θάνατος σημαίνει οριστικό τέλος.",
+"Ζήσε το μεγαλύτερο update στην ιστορία του DDON, το νέο Hardcore Mode! Αποκλειστικά εδώ! Μία ζωή, μία ευκαιρία, ένας θάνατος σημαίνει οριστικό τέλος.",
 
 bossRushDescription:
 "Τα Boss Rush Dungeons είναι Endgame dungeons προσβάσιμα μόνο μέσω του Boss Rush Channel. Διαθέσιμα αυτή τη στιγμή: Μεγάλος Ναός Shadolean, Παλαιός Υπόγειος Δρόμος Hadin, Τύμβος Mysree (πρώην Αρχαίος Ταφικός Τύμβος), Το Τούνελ Πέρα από τη Γέφυρα και το νέο dungeon Erte Deenan. Αντιμετώπισε μια έντονη και απαιτητική endgame πρόκληση!",
