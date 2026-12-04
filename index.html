@@ -97,7 +97,16 @@ const Anniversary_Design = false;
       <div><span class="kicker">News</span><h2 data-key="newsTitle">Latest News</h2></div>
       <a href="news-s31.html" class="btn btn-ghost btn-sm">Season 3.1 →</a>
     </div>
-    <div class="grid grid-3">
+    <div class="grid grid-3" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))">
+      <a href="news-s31-final.html" class="card news-feature reveal" id="s31fCard">
+        <div class="media" style="background-image:url('img/rw/collabxmas.jpg')"></div>
+        <div class="body">
+          <span class="tag new" id="s31fTag">CHANGELOG • S3.1</span>
+          <h3 id="s31fTitle">Collab EXMs, Xmas Fashion &amp; Xmas EXMs</h3>
+          <p id="s31fText">The last announcement before the S3.1 launch: Collab EXMs on every channel, new Xmas fashion, Xmas EXMs and a first look at the HC weapons!</p>
+          <div class="meta"><span><span id="s31fDate"></span> <span id="s31fRel" style="color:var(--dim)"></span></span><span class="more" id="s31fMore">Read more →</span></div>
+        </div>
+      </a>
       <a href="news-xmas.html" class="card news-feature reveal" id="xmasCard">
         <div class="media" style="background-image:url('img/rw/xmas.jpg')"></div>
         <div class="body">
@@ -210,6 +219,7 @@ const Anniversary_Design = false;
 <script src="news/s31/common.js"></script>
 <script src="news/s31/patch/card.js?v=2"></script>
 <script src="news/xmas/card.js?v=1"></script>
+<script src="news/s31final/card.js?v=1"></script>
 <script src="js/revival.js?v=2"></script>
 <script>
 /* ── Anniversary-Toggle ── */
@@ -241,6 +251,9 @@ function renderS31Card(lang){
   if(window.XMAS){const x=XMAS.CARD[lang]||XMAS.CARD.en;
     set('xmasTag',x.tag); set('xmasTitle',x.title); set('xmasText',x.text); set('xmasMore',x.more+' →');
     set('xmasDate',S31.releaseDate(lang)); set('xmasRel',S31.releaseRelative(lang));}
+  if(window.S31F){const f=S31F.CARD[lang]||S31F.CARD.en;
+    set('s31fTag',f.tag); set('s31fTitle',f.title); set('s31fText',f.text); set('s31fMore',f.more+' →');
+    set('s31fDate',S31.releaseDate(lang)); set('s31fRel',S31.releaseRelative(lang));}
 }
 RV.hooks.push(renderS31Card);
 RV.hooks.push(()=>renderStatus());
