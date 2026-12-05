@@ -53,7 +53,7 @@
   }
 
   /* Status-Pille im Kopf: Spieler online (alle Seiten) */
-  RV.channels={11:'Channel 1',20:'Channel 2',30:'Channel 3',40:'Channel 4',50:'Channel 5',60:'Channel 6',70:'Channel 7',80:'Channel 8',90:'Collab',100:'Custom Enemy',110:'Boss Rush'};
+  RV.channels={11:'Channel 1',20:'Channel 2',30:'Channel 3',40:'Channel 4',50:'Channel 5',60:'Channel 6',70:'Channel 7',80:'Channel 8',100:'Custom Enemy',110:'Boss Rush'};
   RV.status=null;
   RV.loadStatus=function(){
     return fetch('https://api.ddon.org/api/channel-status',{credentials:'include'}).then(function(r){return r.json();}).then(function(data){
