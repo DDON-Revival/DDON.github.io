@@ -118,6 +118,7 @@ table.tt td.n{color:#e6e6e6;}
 <script src="translations.js"></script>
 <script src="news/s31/common.js"></script>
 <script src="news/s31/training.js"></script>
+<script src="news/s31/training_ja.js"></script>
 <script>
 /* ── Sparks ── */
 (function(){
@@ -180,7 +181,7 @@ function renderBlock(b, root){
         root.appendChild(box2); break;
     case 'training':
         // Data from news/s31/training.js (same for every language): one collapsible table per vocation.
-        var T=(window.S31_TRAINING&&S31_TRAINING.jobs)||[];
+        var T=(/^(jp|ja)/i.test(current||'')&&window.S31_TRAINING_JA&&S31_TRAINING_JA.jobs)||(window.S31_TRAINING&&S31_TRAINING.jobs)||[];
         T.forEach(function(j){
             if(!j.rows.length) return;
             var d=el('details','training');
