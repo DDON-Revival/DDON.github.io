@@ -35,14 +35,18 @@ let _spawnFilter = {
 };
 let _enemySearchText = '';
 
+// Auf der Karte ausgeblendete Gegner (nur Anzeige): Hydra-Kopf-Einheiten
+const MAP_HIDDEN_ENEMIES = new Set(['0x020607']);
+let _hiddenPos = new Set();   // "stageNo:groupId:posIdx" der ausgeblendeten Gegner
+
 // ── Channels ──────────────────────────────────────────────────────────────────
 const CHANNELS = {
     normal:   { label: 'Normal',    file: 'EnemySpawn.json',        gather: 'GatheringItem.json',        shop: 'ShopItems_normal.json' },
-    collab:   { label: 'Collab',    file: 'EnemySpawnCollab.json',  gather: 'GatheringItemCollab.json',  shop: 'ShopItems_collab.json' },
     custom:   { label: 'Custom',    file: 'EnemySpawnCustom.json',  gather: 'GatheringItemCustom.json',  shop: 'ShopItems_custom.json' },
     bossrush: { label: 'Boss Rush', file: 'EnemySpawnBR.json',      gather: 'GatheringItemBR.json',      shop: 'ShopItems_bossrush.json' },
 };
 let _activeChannel = localStorage.getItem('ddon-channel') || 'normal';
+if (!CHANNELS[_activeChannel]) _activeChannel = 'normal'; // Collab-Channel gibt es nicht mehr
 
 // StageId → StageNo mapping from stageIdToNo.json (561 entries, authoritative)
 // Merged with map_params.stage_ids as additional fallback
@@ -91,6 +95,7 @@ async function _loadChannelFile(fileName) {
     _dropsByDtid = {};
     _spawnByKey  = {};
     _spawnByPos  = {};
+    _hiddenPos   = new Set();
     data.dropsTables.forEach(dt => {
         _dropsByDtid[dt.id] = dt.items.map(it => [it[0], it[1], Math.round(it[5]*100*10)/10]);
     });
@@ -113,6 +118,11 @@ async function _loadChannelFile(fileName) {
             bloodAmt: e[idx.BloodOrbs]       ?? 0,
             highAmt:  e[idx.HighOrbs]        ?? 0,
         };
+        // Ausgeblendete Gegner (MAP_HIDDEN_ENEMIES): Platz merken, nicht in die Listen
+        if (MAP_HIDDEN_ENEMIES.has(String(entry.eid).toLowerCase())) {
+            _hiddenPos.add(`${sno}:${groupId}:${posIdx}`);
+            return;
+        }
         // Group-level lookup via mapped stageNo
         const gkey = `${sno}:${groupId}`;
         if (!_spawnByKey[gkey]) _spawnByKey[gkey] = [];
@@ -2030,6 +2040,20 @@ function loadEnemySpawns(info, stid = null) {
                     });
                 }
             }
+        }
+    }
+
+    // Karte: Gegner aus MAP_HIDDEN_ENEMIES nicht als eigene Punkte zeigen (z. B. Hydra-Koepfe,
+    // der Koerper reicht). Nur Anzeige -- EnemySpawn.json bleibt unveraendert.
+    if (_enemyDataReady) {
+        for (const [groupId, g] of byGroupId) {
+            const sno = g.sourceStageNo;
+            const kept = [], keptPts = [];
+            g.items.forEach((it, n) => {
+                if (_hiddenPos.has(`${sno}:${groupId}:${it.idx}`)) return;
+                kept.push(it); keptPts.push(g.pts[n]);
+            });
+            if (kept.length !== g.items.length) { g.items = kept; g.pts = keptPts; }
         }
     }
 

@@ -104572,6 +104572,16 @@
          "id": 25768,
          "old": "頑守のクレスト・改",
          "new": "Crest of Firm Protection+"
+      },
+      {
+         "id": 25791,
+         "old": "ヴォイドクリスタル",
+         "new": "Void Crystal"
+      },
+      {
+         "id": 25792,
+         "old": "ヴォイドスーパークリスタル",
+         "new": "Void Super Crystal"
       }
    ]
 }
