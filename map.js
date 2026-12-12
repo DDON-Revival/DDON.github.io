@@ -745,9 +745,11 @@ function _buildGlobalEnemyIndex() {
                     const baseLowerJP   = baseNameJP.toLowerCase();
                     if (!name || name === '?') continue;
                     const base = { mapName, stid, groupId, lv: entry.lv, boss: si.boss, cx: latlng.lng, cy: latlng.lat };
-                    results.push({ ...base, name, displayName });
-                    if (baseLower !== name && baseLower && baseLower !== '?')
-                        results.push({ ...base, name: baseLower, displayName: baseName });
+                    // Ein Eintrag pro Gegner. Der Grundname (z.B. "Hydra" bei "Archydra") ist nur
+                    // ein Suchbegriff, damit kein zweiter Eintrag fuer denselben Gegner entsteht.
+                    results.push({ ...base, name, nameJP, displayName, displayNameJP,
+                                   alias: baseLower !== name ? baseLower : '',
+                                   aliasJP: baseLowerJP !== nameJP ? baseLowerJP : '' });
                 }
             }
         }
@@ -846,7 +848,9 @@ function _renderSearchResults(q) {
     if (_searchMode === 'enemy') {
         if (!_enemyIndex) _enemyIndex = _buildGlobalEnemyIndex();
         const matches = _searchQuery.length < 2 ? []
-            : _enemyIndex.filter(r => tokenMatch(r.name, _searchQuery) || tokenMatch(r.nameJP, _searchQuery)).slice(0, 60);
+            : _enemyIndex.filter(r => tokenMatch(r.name, _searchQuery) || tokenMatch(r.nameJP, _searchQuery)
+                                   || (r.alias && tokenMatch(r.alias, _searchQuery))
+                                   || (r.aliasJP && tokenMatch(r.aliasJP, _searchQuery))).slice(0, 60);
 
         if (!_searchQuery || _searchQuery.length < 2) {
             listEl.innerHTML = '<div style="padding:12px 14px;font-size:0.78rem;color:var(--text-dim)">Type at least 2 characters...</div>';
@@ -860,8 +864,9 @@ function _renderSearchResults(q) {
         // Group by enemy name
         const byName = new Map();
         for (const r of matches) {
-            if (!byName.has(r.displayName)) byName.set(r.displayName, []);
-            byName.get(r.displayName).push(r);
+            const dn = (_lang === 'jp' && r.displayNameJP) ? r.displayNameJP : r.displayName;
+            if (!byName.has(dn)) byName.set(dn, []);
+            byName.get(dn).push(r);
         }
 
         for (const [eName, entries] of byName) {
