@@ -287,10 +287,6 @@ function renderLeaderboard(){
             mr.className = "mr-line";
             mr.textContent = "MR " + player.master_lv;
             card.appendChild(mr);
-            const jobKey = jobMap[player.job] || player.job;
-            const job = document.createElement("p");
-            job.textContent = (t.jobs?.[jobKey] || jobKey);
-            card.appendChild(job);
             const exp = document.createElement("p");
             exp.textContent = "Master EXP: " + Number(player.master_exp || 0).toLocaleString();
             card.appendChild(exp);

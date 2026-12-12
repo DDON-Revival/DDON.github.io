@@ -9,25 +9,30 @@ const DEBUG = false;
 const SPAWN_CHANNELS = [
     { label: "Normal Channel", key: "EnemySpawnNormal" },
     { label: "Boss Rush Channel", key: "EnemySpawnBR" },
-    { label: "Collab Channel", key: "EnemySpawnCollab" },
     { label: "Custom Channel", key: "EnemySpawnCustom" }
 ];
 
 const GATHERING_CHANNELS = [
     { label: "Normal Channel", key: "GatheringNormal" },
     { label: "Boss Rush Channel", key: "GatheringBR" },
-    { label: "Collab Channel", key: "GatheringCollab" },
     { label: "Custom Channel", key: "GatheringCustom" }
 ];
 
 const SHOP_CHANNELS = [
     { label: "Normal Channel", key: "ShopsNormal" },
     { label: "Boss Rush Channel", key: "ShopsBR" },
-    { label: "Collab Channel", key: "ShopsCollab" },
     { label: "Custom Channel", key: "ShopsCustom" }
 ];
 
 let currentTab = "monster";
+
+// Im Wiki ausgeblendete Gegner (wie auf der Karte): Hydra-Kopf-Einheiten
+const WIKI_HIDDEN_ENEMIES = new Set(["0x020607"]);
+function isHiddenEnemy(id) {
+    const n = Number(id);
+    if (isNaN(n)) return false;
+    return WIKI_HIDDEN_ENEMIES.has("0x" + n.toString(16).padStart(6, "0"));
+}
 let currentQuestCategory = "All";
 let currentLanguage = "en"; // en oder jp
 let currentChannelFilter = "all";
@@ -184,14 +189,13 @@ async function loadAll() {
 
     await loadJSON("EnemySpawnNormal", "/datas/EnemySpawn.json");
     await loadJSON("EnemySpawnBR", "/datas/EnemySpawnBR.json");
-    await loadJSON("EnemySpawnCollab", "/datas/EnemySpawnCollab.json");
     await loadJSON("EnemySpawnCustom", "/datas/EnemySpawnCustom.json");
     await loadJSON("EnemyNames", "/datas/enemy-names.json");
+    await loadJSON("NamedParams", "/datas/named_param_ndp.json");
     await loadJSON("StageNames", "/datas/stage-names.json");
     await loadJSON("Items", "/datas/item_names.json");
     await loadJSON("ShopsNormal", "/datas/Shop.json");
 	await loadJSON("ShopsBR", "/datas/ShopBR.json");
-	await loadJSON("ShopsCollab", "/datas/ShopCollab.json");
 	await loadJSON("ShopsCustom", "/datas/ShopCustom.json");
     await loadCSV("NpcNamesRaw", "/datas/npc_names.csv");
 	await loadCSV("MapDimensions", "/maps/dimensions.csv");
@@ -201,7 +205,6 @@ async function loadAll() {
     await loadJSON("CraftingPlus", "/datas/CraftingRecipesGradeUp.json");
     await loadCSV("GatheringNormal", "/datas/GatheringItem.csv");
     await loadCSV("GatheringBR", "/datas/GatheringItemBR.csv");
-    await loadCSV("GatheringCollab", "/datas/GatheringItemCollab.csv");
     await loadCSV("GatheringCustom", "/datas/GatheringItemCustom.csv");
 
     await loadQuests();
@@ -221,6 +224,16 @@ loadAll();
 
 async function loadQuests() {
     try {
+        // Bundle zuerst (eine Anfrage statt tausend)
+        try {
+            const b = await fetch("questwiki/all.json");
+            if (b.ok) {
+                const all = await b.json();
+                DATA.Quests = all.map(q => { q._fileId = (q._file || "").replace(".json",""); return q; });
+                return;
+            }
+        } catch {}
+
         const res = await fetch("questwiki/index.json");
         const list = await res.json();
         DATA.Quests = [];
@@ -282,6 +295,23 @@ function getEnemyName(id) {
         return enemy.jp;
 
     return enemy.en || hexUpper;
+}
+
+function getNamedEnemyName(id, ndpId) {
+    const base = getEnemyName(id);
+    if (!ndpId || ndpId === "0") return base;
+    if (!DATA._ndp) {
+        DATA._ndp = {};
+        (DATA.NamedParams?.namedParamList || []).forEach(p => DATA._ndp[p.ID] = p);
+    }
+    const p = DATA._ndp[Number(ndpId)];
+    if (!p) return base;
+    const n = (currentLanguage === "jp" && p.NameJP && p.NameJP.trim() && p.NameJP !== "\u200b") ? p.NameJP.trim() : (p.Name || "").trim();
+    if (!n) return base;
+    if (p.TypeName === "NAMED_TYPE_REPLACE") return n;
+    if (p.TypeName === "NAMED_TYPE_PREFIX") return n + " " + base;
+    if (p.TypeName === "NAMED_TYPE_SUFFIX") return base + " " + n;
+    return base;
 }
 
 function getStageName(id) {
@@ -478,6 +508,7 @@ function tokenMatch(text, query) {
 
 
 
+let searchTimeout = null; // fehlte -> Suche warf "searchTimeout is not defined"
 document.getElementById("searchBox")
 ?.addEventListener("input", () => {
 
@@ -529,6 +560,7 @@ function renderHome() {
 function renderMonsters(filter="") {
 
     const ids = new Set();
+    const namedVariants = new Map();
 
     SPAWN_CHANNELS.forEach(channel => {
 
@@ -537,15 +569,34 @@ function renderMonsters(filter="") {
         currentChannelFilter !== channel.label
     ) return;
         const data = DATA[channel.key];
-        data?.enemies?.forEach(e => ids.add(e[5]));
+        data?.enemies?.forEach(e => {
+            ids.add(e[5]);
+            if (e[6] && !isHiddenEnemy(e[5])) {
+                const nm = getNamedEnemyName(e[5], e[6]);
+                if (nm !== getEnemyName(e[5])) namedVariants.set(nm, e[5]);
+            }
+        });
     });
 
     let html = "";
 
     ids.forEach(id => {
+        if (isHiddenEnemy(id)) return;
         const name = getEnemyName(id);
         if (!name || !tokenMatch(name, filter)) return;
 
+        html += `
+            <div class="card">
+                <h3 onclick="navigate('?monster=${id}')"
+                    style="cursor:pointer">
+                    ${name}
+                </h3>
+            </div>
+        `;
+    });
+
+    namedVariants.forEach((id, name) => {
+        if (!tokenMatch(name, filter)) return;
         html += `
             <div class="card">
                 <h3 onclick="navigate('?monster=${id}')"
@@ -890,15 +941,18 @@ function openStage(id) {
         data.enemies.forEach(e => {
             if (String(e[0]) !== String(id)) return;
 
-            if (!map.has(e[5])) map.set(e[5], []);
-            map.get(e[5]).push(e[9]);
+            const k = e[5] + "|" + (e[6] || 0);
+            if (!map.has(k)) map.set(k, []);
+            map.get(k).push(e[9]);
         });
 
         if (map.size === 0) return;
 
         body += getChannelBadge(channel.label);
 
-        map.forEach((levels, enemyId) => {
+        map.forEach((levels, key) => {
+            const [enemyId, ndpId] = key.split("|");
+            if (isHiddenEnemy(enemyId)) return;
 
             levels.sort((a,b)=>a-b);
             const min = levels[0];
@@ -907,7 +961,7 @@ function openStage(id) {
             body += `
                 <div onclick="navigate('?monster=${enemyId}')"
                      style="cursor:pointer">
-                    ${getEnemyName(enemyId)}
+                    ${getNamedEnemyName(enemyId, ndpId)}
                     (Lv ${min}${min!==max?"-"+max:""})
                 </div>
             `;
@@ -1160,9 +1214,15 @@ function openQuest(id){
     let body = `
         <div style="font-size:12px;opacity:.6">
 <div class="quest-badge">${q.type || "Unknown"}</div>
-        <div>${UI[currentLanguage].baseLevel}: ${q.base_level}</div>
+        ${q.base_level != null ? `<div>${UI[currentLanguage].baseLevel}: ${q.base_level}</div>` : ""}
         <br>
     `;
+
+    if (q.description) {
+        const d = typeof q.description === "string" ? q.description
+            : ((currentLanguage === "jp" && q.description.jp) ? q.description.jp : (q.description.en || ""));
+        if (d) body += `<div style="white-space:pre-line;opacity:.85">${d.replace(/</g,"&lt;")}</div><br>`;
+    }
 
     if(q.rewards){
         body += `<strong>${UI[currentLanguage].rewards}:</strong>`;

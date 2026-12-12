@@ -1,0 +1,1 @@
+{"type": "Tutorial", "quest_id": 60399003, "base_level": 80, "rewards": [{"type": "wallet", "wallet_type": "Gold", "amount": 5000}, {"type": "exp", "amount": 20000}], "comment": {"en": "The Maze Reborn", "jp": "再誕の迷宮"}, "source": "script", "description": {"en": "Ophelia has news about\nthe Bitterblack Maze", "jp": "オフィーリアが黒呪の迷宮について\n話があるようだ"}}

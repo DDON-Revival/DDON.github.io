@@ -104582,6 +104582,336 @@
          "id": 25792,
          "old": "ヴォイドスーパークリスタル",
          "new": "Void Super Crystal"
+      },
+      {
+         "id": 25769,
+         "old": "レートアップチケット【XP】",
+         "new": "XP Rate Ticket"
+      },
+      {
+         "id": 25770,
+         "old": "レートアップチケット【ドロップ】",
+         "new": "Item Drop Rate Ticket"
+      },
+      {
+         "id": 25771,
+         "old": "レートアップチケット【ゴールド】",
+         "new": "Gold Rate Ticket"
+      },
+      {
+         "id": 25772,
+         "old": "レートアップチケット【BO】",
+         "new": "BO Rate Ticket"
+      },
+      {
+         "id": 25773,
+         "old": "レートアップチケット【HO】",
+         "new": "HO Rate Ticket"
+      },
+      {
+         "id": 25774,
+         "old": "レートアップチケット【JP】",
+         "new": "JP Rate Ticket"
+      },
+      {
+         "id": 25775,
+         "old": "レートアップチケット【AP】",
+         "new": "AP Rate Ticket"
+      },
+      {
+         "id": 25776,
+         "old": "レートアップチケット【PP】",
+         "new": "PP Rate Ticket"
+      },
+      {
+         "id": 25777,
+         "old": "レートアップチケット【リム】",
+         "new": "Rift Rate Ticket"
+      },
+      {
+         "id": 25778,
+         "old": "ヴォイドソード",
+         "new": "Voidborn Sword"
+      },
+      {
+         "id": 25779,
+         "old": "ヴォイドダガー",
+         "new": "Voidborn Daggers"
+      },
+      {
+         "id": 25780,
+         "old": "ヴォイドボウ",
+         "new": "Voidborn Bow"
+      },
+      {
+         "id": 25781,
+         "old": "ヴォイドスタッフ",
+         "new": "Voidborn Staff"
+      },
+      {
+         "id": 25782,
+         "old": "ヴォイドウォール",
+         "new": "Voidborn Wall"
+      },
+      {
+         "id": 25783,
+         "old": "ヴォイドワンズ",
+         "new": "Voidborn Wand"
+      },
+      {
+         "id": 25784,
+         "old": "ヴォイドセイバー",
+         "new": "Voidborn Saber"
+      },
+      {
+         "id": 25785,
+         "old": "ヴォイドスペル",
+         "new": "Voidborn Spell"
+      },
+      {
+         "id": 25786,
+         "old": "ヴォイドアームズ",
+         "new": "Voidborn Arm"
+      },
+      {
+         "id": 25787,
+         "old": "ヴォイドランス",
+         "new": "Voidborn Lance"
+      },
+      {
+         "id": 25788,
+         "old": "ヴォイドシミター",
+         "new": "Voidborn Scimitar"
+      },
+      {
+         "id": 25789,
+         "old": "ヴォイドシールド",
+         "new": "Voidborn Shield"
+      },
+      {
+         "id": 25790,
+         "old": "ヴォイドトーチ",
+         "new": "Voidborn Torch"
+      },
+      {
+         "id": 25793,
+         "old": "HCチケット",
+         "new": "HC Ticket"
+      },
+      {
+         "id": 25794,
+         "old": "黒呪のリングボックス",
+         "new": "Bitterblack Ring Chest"
+      },
+      {
+         "id": 25795,
+         "old": "雪だるまスーツ",
+         "new": "Snowman Suit"
+      },
+      {
+         "id": 25801,
+         "old": "不死王の聖剣",
+         "new": "Deathless Kingsblade"
+      },
+      {
+         "id": 25802,
+         "old": "不死王の断界剣",
+         "new": "Deathless Worldsplitter"
+      },
+      {
+         "id": 25803,
+         "old": "不死王の城壁",
+         "new": "Deathless Bastion"
+      },
+      {
+         "id": 25804,
+         "old": "不死王の双牙",
+         "new": "Deathless Twin Fangs"
+      },
+      {
+         "id": 25805,
+         "old": "不死王の星穿弓",
+         "new": "Deathless Starpiercer"
+      },
+      {
+         "id": 25806,
+         "old": "不死王の巨神拳",
+         "new": "Deathless Titan Fists"
+      },
+      {
+         "id": 25807,
+         "old": "不死王の陽光弓",
+         "new": "Deathless Sunshot"
+      },
+      {
+         "id": 25808,
+         "old": "不死王の光輪杖",
+         "new": "Deathless Halo"
+      },
+      {
+         "id": 25809,
+         "old": "不死王の蝕杖",
+         "new": "Deathless Eclipse"
+      },
+      {
+         "id": 25810,
+         "old": "不死王の天槍",
+         "new": "Deathless Skyspear"
+      },
+      {
+         "id": 25811,
+         "old": "不死王の月刃",
+         "new": "Deathless Crescent"
+      },
+      {
+         "id": 25812,
+         "old": "聖夜のホーリースティレット【氷雪】",
+         "new": "Holy Night's Holly Stiletto (Frost)"
+      },
+      {
+         "id": 25813,
+         "old": "聖夜のホーリースティレット【常緑】",
+         "new": "Holy Night's Holly Stiletto (Evergreen)"
+      },
+      {
+         "id": 25814,
+         "old": "聖夜のリースシールド【氷雪】",
+         "new": "Holy Night's Wreath Shield (Frost)"
+      },
+      {
+         "id": 25815,
+         "old": "聖夜のリースシールド【常緑】",
+         "new": "Holy Night's Wreath Shield (Evergreen)"
+      },
+      {
+         "id": 25816,
+         "old": "聖夜のキャンドルブレード【氷雪】",
+         "new": "Holy Night's Candle Blade (Frost)"
+      },
+      {
+         "id": 25817,
+         "old": "聖夜のキャンドルブレード【常緑】",
+         "new": "Holy Night's Candle Blade (Evergreen)"
+      },
+      {
+         "id": 25818,
+         "old": "聖夜のスレッドガード【氷雪】",
+         "new": "Holy Night's Sled Guard (Frost)"
+      },
+      {
+         "id": 25819,
+         "old": "聖夜のスレッドガード【常緑】",
+         "new": "Holy Night's Sled Guard (Evergreen)"
+      },
+      {
+         "id": 25820,
+         "old": "聖夜のスターロッド【氷雪】",
+         "new": "Holy Night's Star Rod (Frost)"
+      },
+      {
+         "id": 25821,
+         "old": "聖夜のスターロッド【常緑】",
+         "new": "Holy Night's Star Rod (Evergreen)"
+      },
+      {
+         "id": 25822,
+         "old": "聖夜のレッグスダガー【氷雪】",
+         "new": "Holy Night's Leg Daggers (Frost)"
+      },
+      {
+         "id": 25823,
+         "old": "聖夜のレッグスダガー【常緑】",
+         "new": "Holy Night's Leg Daggers (Evergreen)"
+      },
+      {
+         "id": 25824,
+         "old": "聖夜のタネンバウムボウ【氷雪】",
+         "new": "Holy Night's Tannenbaum Bow (Frost)"
+      },
+      {
+         "id": 25825,
+         "old": "聖夜のタネンバウムボウ【常緑】",
+         "new": "Holy Night's Tannenbaum Bow (Evergreen)"
+      },
+      {
+         "id": 25826,
+         "old": "聖夜のクロースガントレット【氷雪】",
+         "new": "Holy Night's Claus Gauntlet (Frost)"
+      },
+      {
+         "id": 25827,
+         "old": "聖夜のクロースガントレット【常緑】",
+         "new": "Holy Night's Claus Gauntlet (Evergreen)"
+      },
+      {
+         "id": 25828,
+         "old": "聖夜のファースペル【氷雪】",
+         "new": "Holy Night's Fir Spell (Frost)"
+      },
+      {
+         "id": 25829,
+         "old": "聖夜のファースペル【常緑】",
+         "new": "Holy Night's Fir Spell (Evergreen)"
+      },
+      {
+         "id": 25830,
+         "old": "聖夜のキャンディケイン【氷雪】",
+         "new": "Holy Night's Candy Cane (Frost)"
+      },
+      {
+         "id": 25831,
+         "old": "聖夜のキャンディケイン【常緑】",
+         "new": "Holy Night's Candy Cane (Evergreen)"
+      },
+      {
+         "id": 25832,
+         "old": "聖夜のブーツワンズ【氷雪】",
+         "new": "Holy Night's Boot Wand (Frost)"
+      },
+      {
+         "id": 25833,
+         "old": "聖夜のブーツワンズ【常緑】",
+         "new": "Holy Night's Boot Wand (Evergreen)"
+      },
+      {
+         "id": 25834,
+         "old": "聖夜のツリーランス【氷雪】",
+         "new": "Holy Night's Tree Lance (Frost)"
+      },
+      {
+         "id": 25835,
+         "old": "聖夜のツリーランス【常緑】",
+         "new": "Holy Night's Tree Lance (Evergreen)"
+      },
+      {
+         "id": 25836,
+         "old": "クリスマスオーナメントハット【氷雪】",
+         "new": "Christmas Ornament Hat (Frost)"
+      },
+      {
+         "id": 25837,
+         "old": "クリスマスオーナメントハット【常緑】",
+         "new": "Christmas Ornament Hat (Evergreen)"
+      },
+      {
+         "id": 25838,
+         "old": "サンタのローブコート【氷雪】",
+         "new": "Santa's Robe Coat (Frost)"
+      },
+      {
+         "id": 25839,
+         "old": "サンタのローブコート【常緑】",
+         "new": "Santa's Robe Coat (Evergreen)"
+      },
+      {
+         "id": 25840,
+         "old": "聖夜のスノーフレークシミター【氷雪】",
+         "new": "Holy Night's Snowflake Scimitar (Frost)"
+      },
+      {
+         "id": 25841,
+         "old": "聖夜のスノーフレークシミター【常緑】",
+         "new": "Holy Night's Snowflake Scimitar (Evergreen)"
       }
    ]
 }

@@ -131280,6 +131280,246 @@
             "IsSp": false
           }
         ]
+      },
+      {
+        "RecipeID": 11065,
+        "ItemID": 9539,
+        "GradeupItemID": 9540,
+        "Cost": 720,
+        "Exp": 10,
+        "Upgradable": 1,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 7825,
+            "Num": 1,
+            "SortNo": 1,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11066,
+        "ItemID": 9540,
+        "GradeupItemID": 9541,
+        "Cost": 720,
+        "Exp": 10,
+        "Upgradable": 1,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 7919,
+            "Num": 1,
+            "SortNo": 1,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11067,
+        "ItemID": 9541,
+        "GradeupItemID": 9542,
+        "Cost": 720,
+        "Exp": 10,
+        "Upgradable": 1,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 7919,
+            "Num": 1,
+            "SortNo": 1,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11068,
+        "ItemID": 9542,
+        "GradeupItemID": 9543,
+        "Cost": 720,
+        "Exp": 10,
+        "Upgradable": 0,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 7975,
+            "Num": 1,
+            "SortNo": 1,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11081,
+        "ItemID": 14837,
+        "GradeupItemID": 14838,
+        "Cost": 2498,
+        "Exp": 10,
+        "Upgradable": 1,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 15919,
+            "Num": 3,
+            "SortNo": 1,
+            "IsSp": false
+          },
+          {
+            "ItemId": 15921,
+            "Num": 3,
+            "SortNo": 2,
+            "IsSp": false
+          },
+          {
+            "ItemId": 15923,
+            "Num": 3,
+            "SortNo": 3,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11082,
+        "ItemID": 14838,
+        "GradeupItemID": 14839,
+        "Cost": 2498,
+        "Exp": 10,
+        "Upgradable": 1,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 15919,
+            "Num": 3,
+            "SortNo": 1,
+            "IsSp": false
+          },
+          {
+            "ItemId": 15921,
+            "Num": 3,
+            "SortNo": 2,
+            "IsSp": false
+          },
+          {
+            "ItemId": 15923,
+            "Num": 3,
+            "SortNo": 3,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11083,
+        "ItemID": 14839,
+        "GradeupItemID": 14840,
+        "Cost": 2498,
+        "Exp": 10,
+        "Upgradable": 1,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 15929,
+            "Num": 3,
+            "SortNo": 1,
+            "IsSp": false
+          },
+          {
+            "ItemId": 15931,
+            "Num": 3,
+            "SortNo": 2,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11084,
+        "ItemID": 14840,
+        "GradeupItemID": 14841,
+        "Cost": 2498,
+        "Exp": 10,
+        "Upgradable": 0,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 15929,
+            "Num": 3,
+            "SortNo": 1,
+            "IsSp": false
+          },
+          {
+            "ItemId": 15931,
+            "Num": 3,
+            "SortNo": 2,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11085,
+        "ItemID": 18199,
+        "GradeupItemID": 18200,
+        "Cost": 12950,
+        "Exp": 10,
+        "Upgradable": 1,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 18735,
+            "Num": 1,
+            "SortNo": 1,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11086,
+        "ItemID": 18200,
+        "GradeupItemID": 18201,
+        "Cost": 12950,
+        "Exp": 10,
+        "Upgradable": 1,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 18735,
+            "Num": 1,
+            "SortNo": 1,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11087,
+        "ItemID": 18201,
+        "GradeupItemID": 18202,
+        "Cost": 12950,
+        "Exp": 10,
+        "Upgradable": 1,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 18735,
+            "Num": 1,
+            "SortNo": 1,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11088,
+        "ItemID": 18202,
+        "GradeupItemID": 18203,
+        "Cost": 12950,
+        "Exp": 10,
+        "Upgradable": 0,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 18735,
+            "Num": 2,
+            "SortNo": 1,
+            "IsSp": false
+          }
+        ]
       }
     ]
   },
@@ -186706,6 +186946,226 @@
             "IsSp": false
           }
         ]
+      },
+      {
+        "RecipeID": 11069,
+        "ItemID": 9699,
+        "GradeupItemID": 9700,
+        "Cost": 1800,
+        "Exp": 10,
+        "Upgradable": 1,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 9061,
+            "Num": 1,
+            "SortNo": 1,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11070,
+        "ItemID": 9700,
+        "GradeupItemID": 9701,
+        "Cost": 1800,
+        "Exp": 10,
+        "Upgradable": 1,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 9061,
+            "Num": 1,
+            "SortNo": 1,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11071,
+        "ItemID": 9701,
+        "GradeupItemID": 9702,
+        "Cost": 1800,
+        "Exp": 10,
+        "Upgradable": 1,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 7787,
+            "Num": 1,
+            "SortNo": 1,
+            "IsSp": false
+          },
+          {
+            "ItemId": 7798,
+            "Num": 1,
+            "SortNo": 2,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11072,
+        "ItemID": 9702,
+        "GradeupItemID": 9703,
+        "Cost": 1800,
+        "Exp": 10,
+        "Upgradable": 0,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 7874,
+            "Num": 1,
+            "SortNo": 1,
+            "IsSp": false
+          },
+          {
+            "ItemId": 7840,
+            "Num": 1,
+            "SortNo": 2,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11077,
+        "ItemID": 13063,
+        "GradeupItemID": 13064,
+        "Cost": 12800,
+        "Exp": 10,
+        "Upgradable": 1,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 8031,
+            "Num": 3,
+            "SortNo": 1,
+            "IsSp": false
+          },
+          {
+            "ItemId": 7808,
+            "Num": 1,
+            "SortNo": 2,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11078,
+        "ItemID": 13064,
+        "GradeupItemID": 13065,
+        "Cost": 12800,
+        "Exp": 10,
+        "Upgradable": 1,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 7871,
+            "Num": 1,
+            "SortNo": 1,
+            "IsSp": false
+          },
+          {
+            "ItemId": 7949,
+            "Num": 1,
+            "SortNo": 2,
+            "IsSp": false
+          },
+          {
+            "ItemId": 11011,
+            "Num": 1,
+            "SortNo": 3,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11079,
+        "ItemID": 13065,
+        "GradeupItemID": 13066,
+        "Cost": 12807,
+        "Exp": 10,
+        "Upgradable": 1,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 7884,
+            "Num": 2,
+            "SortNo": 1,
+            "IsSp": false
+          },
+          {
+            "ItemId": 7911,
+            "Num": 2,
+            "SortNo": 2,
+            "IsSp": false
+          },
+          {
+            "ItemId": 11011,
+            "Num": 2,
+            "SortNo": 3,
+            "IsSp": false
+          },
+          {
+            "ItemId": 11012,
+            "Num": 1,
+            "SortNo": 4,
+            "IsSp": false
+          },
+          {
+            "ItemId": 10992,
+            "Num": 1,
+            "SortNo": 5,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11080,
+        "ItemID": 13066,
+        "GradeupItemID": 13067,
+        "Cost": 12807,
+        "Exp": 10,
+        "Upgradable": 0,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 7911,
+            "Num": 2,
+            "SortNo": 1,
+            "IsSp": false
+          },
+          {
+            "ItemId": 9442,
+            "Num": 1,
+            "SortNo": 2,
+            "IsSp": false
+          },
+          {
+            "ItemId": 11011,
+            "Num": 3,
+            "SortNo": 3,
+            "IsSp": false
+          },
+          {
+            "ItemId": 11012,
+            "Num": 1,
+            "SortNo": 4,
+            "IsSp": false
+          },
+          {
+            "ItemId": 11013,
+            "Num": 1,
+            "SortNo": 5,
+            "IsSp": false
+          },
+          {
+            "ItemId": 10992,
+            "Num": 1,
+            "SortNo": 6,
+            "IsSp": false
+          }
+        ]
       }
     ]
   },
@@ -212541,6 +213001,234 @@
             "IsSp": false
           }
         ]
+      },
+      {
+        "RecipeID": 11061,
+        "ItemID": 825,
+        "GradeupItemID": 2437,
+        "Cost": 8200,
+        "Exp": 10,
+        "Upgradable": 1,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 11803,
+            "Num": 1,
+            "SortNo": 1,
+            "IsSp": false
+          },
+          {
+            "ItemId": 11795,
+            "Num": 1,
+            "SortNo": 2,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11062,
+        "ItemID": 2437,
+        "GradeupItemID": 3460,
+        "Cost": 8200,
+        "Exp": 10,
+        "Upgradable": 1,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 11803,
+            "Num": 1,
+            "SortNo": 1,
+            "IsSp": false
+          },
+          {
+            "ItemId": 11797,
+            "Num": 1,
+            "SortNo": 2,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11063,
+        "ItemID": 3460,
+        "GradeupItemID": 4483,
+        "Cost": 8200,
+        "Exp": 10,
+        "Upgradable": 1,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 11806,
+            "Num": 1,
+            "SortNo": 1,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11064,
+        "ItemID": 4483,
+        "GradeupItemID": 5506,
+        "Cost": 8200,
+        "Exp": 10,
+        "Upgradable": 0,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 11806,
+            "Num": 1,
+            "SortNo": 1,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11073,
+        "ItemID": 12828,
+        "GradeupItemID": 12829,
+        "Cost": 14000,
+        "Exp": 10,
+        "Upgradable": 1,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 11766,
+            "Num": 2,
+            "SortNo": 1,
+            "IsSp": false
+          },
+          {
+            "ItemId": 11772,
+            "Num": 2,
+            "SortNo": 2,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11074,
+        "ItemID": 12829,
+        "GradeupItemID": 12830,
+        "Cost": 14000,
+        "Exp": 10,
+        "Upgradable": 1,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 11764,
+            "Num": 2,
+            "SortNo": 1,
+            "IsSp": false
+          },
+          {
+            "ItemId": 11772,
+            "Num": 2,
+            "SortNo": 2,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11075,
+        "ItemID": 12830,
+        "GradeupItemID": 12831,
+        "Cost": 14000,
+        "Exp": 10,
+        "Upgradable": 1,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 11775,
+            "Num": 1,
+            "SortNo": 1,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11076,
+        "ItemID": 12831,
+        "GradeupItemID": 12832,
+        "Cost": 14000,
+        "Exp": 10,
+        "Upgradable": 0,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 11775,
+            "Num": 2,
+            "SortNo": 1,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11089,
+        "ItemID": 18319,
+        "GradeupItemID": 18320,
+        "Cost": 12950,
+        "Exp": 10,
+        "Upgradable": 1,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 18735,
+            "Num": 1,
+            "SortNo": 1,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11090,
+        "ItemID": 18320,
+        "GradeupItemID": 18321,
+        "Cost": 12950,
+        "Exp": 10,
+        "Upgradable": 1,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 18735,
+            "Num": 1,
+            "SortNo": 1,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11091,
+        "ItemID": 18321,
+        "GradeupItemID": 18322,
+        "Cost": 12950,
+        "Exp": 10,
+        "Upgradable": 1,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 18735,
+            "Num": 1,
+            "SortNo": 1,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11092,
+        "ItemID": 18322,
+        "GradeupItemID": 18323,
+        "Cost": 12950,
+        "Exp": 10,
+        "Upgradable": 0,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 18735,
+            "Num": 2,
+            "SortNo": 1,
+            "IsSp": false
+          }
+        ]
       }
     ]
   },
@@ -236993,6 +237681,29 @@
             "ItemId": 25523,
             "Num": 8,
             "SortNo": 1,
+            "IsSp": false
+          }
+        ]
+      },
+      {
+        "RecipeID": 11093,
+        "ItemID": 21707,
+        "GradeupItemID": 21709,
+        "Cost": 14740,
+        "Exp": 10,
+        "Upgradable": 0,
+        "Unk1": true,
+        "CraftMaterialList": [
+          {
+            "ItemId": 11774,
+            "Num": 3,
+            "SortNo": 1,
+            "IsSp": false
+          },
+          {
+            "ItemId": 11778,
+            "Num": 3,
+            "SortNo": 2,
             "IsSp": false
           }
         ]
