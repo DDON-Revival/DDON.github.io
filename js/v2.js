@@ -57,6 +57,10 @@ const UI = {
         gatheredAt: "Gathered At",
         craftedFrom: "Crafted From",
         gradeUpFrom: "Grade Up From",
+        gradeUpTo: "Grades Up To",
+        usedToCraft: "Used To Craft",
+        usedForGradeUp: "Used For Grade Up",
+        showAll: "Show all",
         rewards: "Rewards",
         baseLevel: "Base Level",
         unknown: "Unknown",
@@ -83,6 +87,10 @@ const UI = {
         gatheredAt: "採集場所",
         craftedFrom: "素材",
         gradeUpFrom: "強化元",
+        gradeUpTo: "強化先",
+        usedToCraft: "クラフトの素材として使用",
+        usedForGradeUp: "強化の素材として使用",
+        showAll: "すべて表示",
         rewards: "報酬",
         baseLevel: "基本レベル",
         unknown: "不明",
@@ -893,8 +901,117 @@ GATHERING_CHANNELS.forEach(channel => {
         });
     });
 
+    /* =========================
+       GRADES UP TO / USED TO CRAFT / USED FOR GRADE UP
+    ========================== */
+
+    const usage = getItemUsage(id);
+
+    if (usage.gradeTo.length) {
+        body += `<br><strong>${UI[currentLanguage].gradeUpTo}</strong>`;
+        body += usageRows(usage.gradeTo.map(u => ({
+            target: u.result,
+            text: getItemName(u.result)
+        })));
+    }
+
+    if (usage.craft.length) {
+        body += `<br><strong>${UI[currentLanguage].usedToCraft} (${usage.craft.length})</strong>`;
+        body += usageRows(usage.craft.map(u => ({
+            target: u.result,
+            text: `${getItemName(u.result)} (x${u.num})`
+        })));
+    }
+
+    if (usage.grade.length) {
+        body += `<br><strong>${UI[currentLanguage].usedForGradeUp} (${usage.grade.length})</strong>`;
+        body += usageRows(usage.grade.map(u => ({
+            target: u.result,
+            text: `${getItemName(u.base)} → ${getItemName(u.result)} (x${u.num})`
+        })));
+    }
+
     document.getElementById("content").innerHTML =
         card(getItemName(id), body);
+}
+
+/* =========================================================
+   ITEM USAGE (which recipes need this item)
+   Built once from the crafting data, then looked up by item id.
+========================================================= */
+
+let ITEM_USAGE = null;
+
+function buildItemUsage() {
+
+    const map = new Map();
+
+    function entry(itemId) {
+        const key = String(itemId);
+        if (!map.has(key)) map.set(key, { craft: [], grade: [], gradeTo: [] });
+        return map.get(key);
+    }
+
+    function addOnce(list, row) {
+        const same = list.find(x =>
+            x.result === row.result && x.base === row.base && x.num === row.num);
+        if (!same) list.push(row);
+    }
+
+    DATA.Crafting?.forEach(cat => {
+        cat.RecipeList?.forEach(r => {
+            r.CraftMaterialList?.forEach(m => {
+                addOnce(entry(m.ItemId).craft,
+                    { result: r.ItemID, base: null, num: m.Num });
+            });
+        });
+    });
+
+    DATA.CraftingPlus?.forEach(cat => {
+        cat.RecipeList?.forEach(r => {
+            addOnce(entry(r.ItemID).gradeTo,
+                { result: r.GradeupItemID, base: r.ItemID, num: 1 });
+            r.CraftMaterialList?.forEach(m => {
+                addOnce(entry(m.ItemId).grade,
+                    { result: r.GradeupItemID, base: r.ItemID, num: m.Num });
+            });
+        });
+    });
+
+    return map;
+}
+
+function getItemUsage(id) {
+    if (!ITEM_USAGE) ITEM_USAGE = buildItemUsage();
+    return ITEM_USAGE.get(String(id)) || { craft: [], grade: [], gradeTo: [] };
+}
+
+function usageRows(rows) {
+
+    const LIMIT = 40;
+
+    const line = r => `
+        <div onclick="navigate('?item=${r.target}')"
+             style="cursor:pointer">
+            ${r.text}
+        </div>
+    `;
+
+    let html = rows.slice(0, LIMIT).map(line).join("");
+
+    if (rows.length > LIMIT) {
+        html += `
+            <div style="cursor:pointer;opacity:.8"
+                 onclick="this.nextElementSibling.style.display='block';this.style.display='none'">
+                ${UI[currentLanguage].showAll} (+${rows.length - LIMIT})
+            </div>
+            <div style="display:none">
+                ${rows.slice(LIMIT).map(line).join("")}
+            </div>
+        `;
+    }
+
+    return html;
 }
 
 /* =========================================================
