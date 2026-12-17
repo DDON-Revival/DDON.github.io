@@ -3,7 +3,7 @@ YEAREND.add("jp", {
  "title": "2026年最後のブログ記事",
  "subtitle": "2026年 年末",
  "back": "ニュース",
- "releaseLabel": "公開日",
+ "releaseLabel": "アップデート",
  "blocks": [
   {
    "t": "p",

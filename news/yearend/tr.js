@@ -3,7 +3,7 @@ YEAREND.add("tr", {
  "title": "2026'nın son blog yazısı",
  "subtitle": "2026 YIL SONU",
  "back": "Haberler",
- "releaseLabel": "YAYINLANDI",
+ "releaseLabel": "GÜNCELLEME",
  "blocks": [
   {
    "t": "p",

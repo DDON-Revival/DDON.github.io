@@ -232,7 +232,7 @@ function render(lang){
     document.documentElement.lang=S31.locale(lang).slice(0,2);
     document.getElementById('aTitle').textContent=d.title;
     document.getElementById('aSub').textContent=d.subtitle||'';
-    document.getElementById('relLabel').textContent=d.releaseLabel||'PUBLISHED';
+    document.getElementById('relLabel').textContent=d.releaseLabel||'UPDATE';
     document.getElementById('backLink').textContent='← '+(d.back||'News');
     document.getElementById('relDate').textContent=YEAREND.date(lang);
     document.getElementById('relRel').textContent=YEAREND.relative(lang);

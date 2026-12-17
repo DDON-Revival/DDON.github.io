@@ -3,7 +3,7 @@ YEAREND.add("kr", {
  "title": "2026년 마지막 블로그 글",
  "subtitle": "2026 연말",
  "back": "뉴스",
- "releaseLabel": "게시일",
+ "releaseLabel": "업데이트",
  "blocks": [
   {
    "t": "p",

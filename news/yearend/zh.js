@@ -3,7 +3,7 @@ YEAREND.add("zh", {
  "title": "2026年最后一篇博客",
  "subtitle": "2026 年终",
  "back": "新闻",
- "releaseLabel": "发布时间",
+ "releaseLabel": "更新",
  "blocks": [
   {
    "t": "p",

@@ -3,7 +3,7 @@ YEAREND.add("gr", {
  "title": "Η τελευταία ανάρτηση του 2026",
  "subtitle": "ΤΕΛΟΣ ΧΡΟΝΙΑΣ 2026",
  "back": "Νέα",
- "releaseLabel": "ΔΗΜΟΣΙΕΥΣΗ",
+ "releaseLabel": "ΕΝΗΜΕΡΩΣΗ",
  "blocks": [
   {
    "t": "p",

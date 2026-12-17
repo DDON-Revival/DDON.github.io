@@ -3,7 +3,7 @@ YEAREND.add("fr", {
  "title": "Le dernier article de blog de 2026",
  "subtitle": "FIN D'ANNÉE 2026",
  "back": "Actualités",
- "releaseLabel": "PUBLIÉ",
+ "releaseLabel": "MISE À JOUR",
  "blocks": [
   {
    "t": "p",

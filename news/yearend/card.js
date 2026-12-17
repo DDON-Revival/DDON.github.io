@@ -1,7 +1,7 @@
 /* Year end blog post 2026: store for the article texts, post date and the short texts for the news card on index.html */
 window.YEAREND = { content: {}, add: function (lang, data) { this.content[lang] = data; },
-  // Published 17 December 2026 19:00 German time (CET = UTC+1)
-  START: new Date('2026-12-17T18:00:00Z'),
+  // Update/maintenance: Friday 18 December 2026 22:30 German time (CET = UTC+1)
+  START: new Date('2026-12-18T21:30:00Z'),
   loc: function (lang) { return (window.S31 && S31.locale) ? S31.locale(lang) : 'en-US'; },
   // post date in the visitor's own time zone
   date: function (lang) {

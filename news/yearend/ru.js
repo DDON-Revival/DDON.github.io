@@ -3,7 +3,7 @@ YEAREND.add("ru", {
  "title": "Последний пост в блоге в 2026 году",
  "subtitle": "ИТОГИ 2026",
  "back": "Новости",
- "releaseLabel": "ОПУБЛИКОВАНО",
+ "releaseLabel": "ОБНОВЛЕНИЕ",
  "blocks": [
   {
    "t": "p",
