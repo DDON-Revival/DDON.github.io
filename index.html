@@ -98,6 +98,15 @@ const Anniversary_Design = false;
       <a href="news-s31.html" class="btn btn-ghost btn-sm">Season 3.1 →</a>
     </div>
     <div class="grid grid-3" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))">
+      <a href="news-yearend.html" class="card news-feature reveal" id="yeCard">
+        <div class="media" style="background-image:url('img/rw/rivalryschool.jpg')"></div>
+        <div class="body">
+          <span class="tag new" id="yeTag">BLOG • YEAR END</span>
+          <h3 id="yeTitle">The last blog post of 2026</h3>
+          <p id="yeText">/stuck, all courses, Treasure Lots with the Rivalry School collab, GG Shop and event codes!</p>
+          <div class="meta"><span><span id="yeDate"></span> <span id="yeRel" style="color:var(--dim)"></span></span><span class="more" id="yeMore">Read more →</span></div>
+        </div>
+      </a>
       <a href="news-newyear.html" class="card news-feature reveal" id="nyCard">
         <div class="media" style="background-image:url('img/rw/newyear.jpg')"></div>
         <div class="body">
@@ -229,6 +238,7 @@ const Anniversary_Design = false;
 <script src="news/s31/patch/card.js?v=2"></script>
 <script src="news/xmas/card.js?v=1"></script>
 <script src="news/newyear/card.js?v=1"></script>
+<script src="news/yearend/card.js?v=1"></script>
 <script src="news/s31final/card.js?v=1"></script>
 <script src="js/revival.js?v=2"></script>
 <script>
@@ -264,6 +274,9 @@ function renderS31Card(lang){
   if(window.NEWYEAR){const n=NEWYEAR.CARD[lang]||NEWYEAR.CARD.en;
     set('nyTag',n.tag); set('nyTitle',n.title); set('nyText',n.text); set('nyMore',n.more+' →');
     set('nyDate',NEWYEAR.date(lang)); set('nyRel',NEWYEAR.relative(lang));}
+  if(window.YEAREND){const y=YEAREND.CARD[lang]||YEAREND.CARD.en;
+    set('yeTag',y.tag); set('yeTitle',y.title); set('yeText',y.text); set('yeMore',y.more+' →');
+    set('yeDate',YEAREND.date(lang)); set('yeRel',YEAREND.relative(lang));}
   if(window.S31F){const f=S31F.CARD[lang]||S31F.CARD.en;
     set('s31fTag',f.tag); set('s31fTitle',f.title); set('s31fText',f.text); set('s31fMore',f.more+' →');
     set('s31fDate',S31.releaseDate(lang)); set('s31fRel',S31.releaseRelative(lang));}
