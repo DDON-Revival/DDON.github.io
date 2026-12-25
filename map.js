@@ -338,6 +338,51 @@ const leafletMap = L.map('map', {
 
 function xy(x, y) { return L.latLng(y, x); }
 
+// ── Smooth camera (2026-12-25) ─────────────────────────────────────────────────
+// The view glides (pans and zooms) to a target instead of jumping there.
+// Visitors who ask their system for reduced motion keep the instant jump.
+const _reduceMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+function _glideTo(latlng, zoom) {
+    if (_reduceMotion) { leafletMap.setView(latlng, zoom); return; }
+    leafletMap.flyTo(latlng, zoom, { duration: 0.9, easeLinearity: 0.3 });
+}
+
+function _glideToBounds(bounds) {
+    if (_reduceMotion) { leafletMap.fitBounds(bounds); return; }
+    leafletMap.flyToBounds(bounds, { duration: 0.7, easeLinearity: 0.3 });
+}
+
+// Zoom in on a point first, then run `go` (used when a door marker leads to another map).
+function _zoomThenGo(latlng, go) {
+    if (_reduceMotion) { go(); return; }
+    let done = false;
+    const run = () => { if (done) return; done = true; go(); };
+    const zoom = Math.min(leafletMap.getMaxZoom(), leafletMap.getZoom() + 1.5);
+    leafletMap.once('moveend', run);
+    leafletMap.flyTo(latlng, zoom, { duration: 0.45, easeLinearity: 0.3 });
+    setTimeout(run, 800);   // safety net: never get stuck if the flight is interrupted
+}
+
+// A freshly loaded map image fades in instead of popping in.
+function _fadeIn(overlay) {
+    if (_reduceMotion || !overlay) return;
+    const img = overlay.getElement();
+    if (!img) return;
+    overlay.setOpacity(0);
+    img.style.transition = 'opacity 0.35s ease';
+    let shown = false;
+    const show = () => {
+        if (shown) return;
+        shown = true;
+        overlay.setOpacity(1);
+        setTimeout(() => { img.style.transition = ''; }, 400);
+    };
+    overlay.once('load', show);
+    overlay.once('error', show);
+    setTimeout(show, 1500);   // safety net: the map must never stay invisible
+}
+
 // ── Reset-view control (appears below zoom +/−) ────────────────────────────────
 L.Control.ResetView = L.Control.extend({
     options: { position: 'topleft' },
@@ -1045,11 +1090,11 @@ function _navigateToResult(r) {
         navigateTo(r.mapName, r.stid || null);
         // Pan after short delay to let map load
         setTimeout(() => {
-            leafletMap.setView(L.latLng(r.cy, r.cx), 2);
+            _glideTo(L.latLng(r.cy, r.cx), 2);
             _flashPosition(r.cx, r.cy);
         }, 600);
     } else {
-        leafletMap.setView(L.latLng(r.cy, r.cx), 2);
+        _glideTo(L.latLng(r.cy, r.cx), 2);
         _flashPosition(r.cx, r.cy);
     }
 }
@@ -2195,7 +2240,7 @@ function loadConnections(mapName, info) {
         const marker = L.marker(latlng, { icon });
         marker.bindTooltip(destName, { permanent: false, direction: 'top', offset: [0, -10] });
         if (hasMap) {
-            marker.on('click', () => navigateTo(navMap));
+            marker.on('click', () => _zoomThenGo(latlng, () => navigateTo(navMap)));
         } else {
             marker.bindPopup(`No map data for Stage ${conn.to_stage}<br>${destName}`);
         }
@@ -2558,9 +2603,9 @@ function resetView() {
     const info = mapParams[_loadedMapName];
     if (!info) return;
     if (info.img_exists) {
-        leafletMap.fitBounds([xy(0, 0), xy(info.img_width, info.img_height)]);
+        _glideToBounds([xy(0, 0), xy(info.img_width, info.img_height)]);
     } else {
-        leafletMap.setView(xy(info.img_width / 2, info.img_height / 2), 0);
+        _glideTo(xy(info.img_width / 2, info.img_height / 2), 0);
     }
 }
 
@@ -2666,6 +2711,7 @@ function loadMap(mapName) {
     if (info.img_exists) {
         const bounds = [xy(0, 0), xy(info.img_width, info.img_height)];
         imageOverlay = L.imageOverlay('./maps/' + info.img_file, bounds).addTo(leafletMap);
+        _fadeIn(imageOverlay);
         if (savedView) {
             leafletMap.setView(savedView.center, savedView.zoom);
         } else {
