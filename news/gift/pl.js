@@ -123,7 +123,7 @@ GIFT.add("pl", {
      "od 1 do 4",
      "od 1 do 3",
      "3",
-     "od 2 do 4 bransolet, od 2 do 4 kolczyków, od 2 do 3 pierścieni"
+     "od 1 do 4 bransolet, od 1 do 4 kolczyków, od 1 do 3 pierścieni"
     ],
     [
      "od 3 do 4",

@@ -123,7 +123,7 @@ GIFT.add("pt", {
      "1 a 4",
      "1 a 3",
      "3",
-     "2 a 4 pulseiras, 2 a 4 brincos, 2 a 3 anéis"
+     "1 a 4 pulseiras, 1 a 4 brincos, 1 a 3 anéis"
     ],
     [
      "3 a 4",

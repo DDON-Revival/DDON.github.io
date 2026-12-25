@@ -123,7 +123,7 @@ GIFT.add("en", {
      "1 to 4",
      "1 to 3",
      "3",
-     "2 to 4 bracelets, 2 to 4 earrings, 2 to 3 rings"
+     "1 to 4 bracelets, 1 to 4 earrings, 1 to 3 rings"
     ],
     [
      "3 to 4",

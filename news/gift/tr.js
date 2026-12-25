@@ -123,7 +123,7 @@ GIFT.add("tr", {
      "1 ile 4 arası",
      "1 ile 3 arası",
      "3",
-     "2 ile 4 arası bilezik, 2 ile 4 arası küpe, 2 ile 3 arası yüzük"
+     "1 ile 4 arası bilezik, 1 ile 4 arası küpe, 1 ile 3 arası yüzük"
     ],
     [
      "3 ile 4 arası",
